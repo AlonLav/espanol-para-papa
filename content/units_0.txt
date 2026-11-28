@@ -1,0 +1,241 @@
+# Foundation unit: the most frequent basic words. Everything else in the app is built on these.
+@unit id=u12 | order=0 | title=מילות יסוד | es=Las palabras básicas | icon=🧱 | desc=המילים הכי שימושיות בספרדית. עליהן נבנים כל השיעורים, הנושאים והמשפטים באפליקציה.
+@lesson id=u12l1 | title=כן, לא ותודה | goal=בסוף השיעור תדע את חמש המילים שהכי צריך בכל שיחה | intro=מתחילים מהמילים הכי קטנות והכי חשובות. כבר אחרי השיעור הזה תוכל לענות לאורחים בנימוס.
+Sí | כן | tags=talk
+No | לא | tags=talk
+Gracias | תודה | tags=respect
+Por favor | בבקשה (כשמבקשים) | משתמשים כשמבקשים משהו | tags=respect
+Hola | שלום | ה-H שקטה: אומרים "אוֹלָה" | tags=greet
+Perdón | סליחה | אומרים כשנתקלים במישהו או כשטעית | tags=respect
+De nada | אין בעד מה | תשובה ל-Gracias | tags=respect
+Sí, gracias. | כן, תודה. | tags=talk
+No, gracias. | לא, תודה. | tags=talk
+@homework
+- היום, בכל פעם שאתה אומר "תודה", אמור בשקט גם "Gracias".
+- אמור בקול 3 פעמים: Hola, Gracias, De nada.
+
+@lesson id=u12l2 | title=אני, אתה, אנחנו | goal=בסוף השיעור תדע לומר מי מדבר ועל מי | intro=בספרדית אומרים "usted" לאורח (בכבוד) ו-"ustedes" לקבוצה. זה הכי בטוח עם לקוחות, בספרד ובאמריקה הלטינית.
+yo | אני
+usted | אתה, את (בנימוס) | הפנייה המכבדת: מתאימה לכל אורח
+tú | אתה, את (לחבר) | פנייה חברית, לא רשמית
+él | הוא
+ella | היא
+nosotros | אנחנו
+ustedes | אתם, אתן | בספרד חברים אומרים vosotros, אבל ustedes תמיד נכון ומנומס
+Yo soy el conductor. | אני הנהג.
+¿Y usted? | ואתה? | tags=talk
+@homework
+- הצבע על עצמך ואמור "yo", ועל מישהו אחר ואמור "usted".
+- אמור בקול: Yo soy el conductor.
+
+@lesson id=u12l3 | title=זה, יש וכאן | goal=בסוף השיעור תדע להצביע ולהגיד מה יש במקום | intro=שלוש מילים שמדריך משתמש בהן כל הזמן: "זה", "יש" ו"כאן". עם שלושתן כבר אפשר להסביר הרבה.
+esto | זה (הדבר הזה) | tags=site
+es | (הוא) זה, הוא | es = "הוא/זה" במשמעות "להיות"
+Esto es Jerusalén. | זאת ירושלים. | tags=site
+aquí | כאן | tags=road
+allí | שם | tags=road
+hay | יש | hay = "יש" (קיים). ה-H שקטה: "אַי"
+Aquí hay agua. | כאן יש מים. | tags=road
+No hay problema. | אין בעיה. | tags=fix
+¿Qué es esto? | מה זה? | tags=site
+@homework
+- הצבע על 3 חפצים ושאל את עצמך "¿Qué es esto?".
+- אמור "No hay problema" בפעם הבאה שמשהו מסתדר.
+
+@lesson id=u12l4 | title=מילות שאלה | goal=בסוף השיעור תדע לשאול מה, איפה, מתי, כמה ואיך | intro=עם מילות השאלה אפשר לשאול כמעט הכול. שים לב: בספרדית שאלה נפתחת בסימן ¿ הפוך.
+¿Qué? | מה?
+¿Dónde? | איפה?
+¿Cuándo? | מתי?
+¿Cuánto? | כמה? | על כסף וכמויות | tags=num
+¿Cómo? | איך?
+¿Quién? | מי? | QU נשמעת כמו ק': "קְיֶן"
+¿Por qué? | למה? | התשובה: porque = כי
+¿Dónde está? | איפה זה? | tags=road
+¿Cuánto es? | כמה זה עולה? | tags=num
+@homework
+- שאל את עצמך "¿Dónde está?" כשאתה מחפש משהו בבית.
+- אמור 7 מילות השאלה ברצף, בלי להסתכל.
+
+@lesson id=u12l5 | title=רוצה, יכול, יש לי | goal=בסוף השיעור תדע לומר מה אתה רוצה, יכול וצריך | intro=ארבעה פעלים קצרים שפותחים כמעט כל משפט. אחריהם פשוט מוסיפים מילה.
+quiero | אני רוצה
+¿Quiere? | אתה רוצה? (בנימוס) | tags=talk
+puedo | אני יכול
+¿Puedo ayudarle? | אפשר לעזור לך? | tags=fix
+tengo | יש לי
+necesito | אני צריך
+Quiero agua. | אני רוצה מים. | tags=food
+¿Quiere un café? | רוצה קפה? | tags=food
+Tengo una pregunta. | יש לי שאלה. | tags=talk
+@homework
+- אמור 3 דברים שאתה רוצה: Quiero agua, Quiero café, Quiero…
+- שאל את בן המשפחה הראשון שאתה רואה "¿Quiere un café?".
+
+@lesson id=u12l6 | title=הולכים ורואים | goal=בסוף השיעור תדע לומר "בואו נלך" ו"בואו נראה" | intro=המבנה "Vamos a…" (בואו נ…) הוא הכלי הכי חזק של מדריך. אחריו שמים כל פעולה.
+voy | אני הולך, אני נוסע
+vamos | בואו, אנחנו הולכים | tags=road
+Vamos a ver. | בואו נראה. | tags=site
+Vamos a comer. | בואו נאכל. | tags=food
+ver | לראות
+comer | לאכול
+ir | ללכת, לנסוע
+Voy al hotel. | אני נוסע למלון. | al = a + el | tags=road
+Vamos a ver el mercado. | בואו נראה את השוק. | tags=site
+@homework
+- לפני שאתה עושה משהו, אמור "Vamos a…" עם הפעולה (ver, comer).
+- תאר בקול את התוכנית למחר: Vamos a ver…
+
+@lesson id=u12l7 | title=ו, אבל, כי, מאוד | goal=בסוף השיעור תדע לחבר מילים למשפט ארוך יותר | intro=מילות קישור קטנות הופכות שתי מילים למשפט שלם. נלמד את החשובות.
+y | ו- (וגם) | נשמעת "אִי"
+pero | אבל
+porque | כי
+también | גם
+muy | מאוד
+más | יותר, עוד
+un poco | קצת
+mucho | הרבה
+Es muy bonito. | זה יפה מאוד. | tags=site
+Un poco más, por favor. | עוד קצת, בבקשה. | tags=food
+@homework
+- חבר שני משפטים עם "y" או "pero" ואמור בקול.
+- אמור "Es muy bonito" על משהו יפה שאתה רואה היום.
+
+@lesson id=u12l8 | title=ה-, אחד ואחת (זכר ונקבה) | goal=בסוף השיעור תבין את el, la, un, una | intro=בספרדית לכל שם עצם יש מין: זכר או נקבה. el ו-un לזכר, la ו-una לנקבה. אל דאגה, גם אם תתבלבל, יבינו אותך.
+el | ה- (זכר) | el carro, el hotel
+la | ה- (נקבה) | la calle, la ciudad
+los | ה- (רבים, זכר) | los turistas, los carros
+las | ה- (רבים, נקבה) | las calles
+un | אחד, איזשהו (זכר) | un café
+una | אחת, איזושהי (נקבה) | una pregunta
+el hotel | המלון | tags=hotel
+la calle | הרחוב
+un café | קפה אחד | tags=food
+una foto | תמונה אחת | foto היא נקבה למרות שנגמרת ב-o | tags=site
+@homework
+- אמור 5 מילים שאתה כבר מכיר עם el או la לפניהן.
+- נסה: "Quiero un café" ו-"Tengo una pregunta".
+
+@dialog id=u12d1 | title=היכרות ראשונה עם מילות יסוד | situation=אורח עולה למונית ומדבר איתך בפעם הראשונה
+T: Hola, buenos días. | שלום, בוקר טוב.
+D: Hola. Yo soy el conductor. | שלום. אני הנהג.
+T: ¿Dónde está el hotel? | איפה המלון?
+D: Aquí, muy cerca. | כאן, קרוב מאוד.
+T: ¿Hay agua? | יש מים?
+D: Sí, aquí hay agua. ¿Quiere? | כן, כאן יש מים. רוצה?
+T: Sí, gracias. | כן, תודה.
+D: De nada. Vamos. | אין בעד מה. יוצאים.
+
+@lesson id=u12l9 | title=להיות: אני, זה, אנחנו | goal=בסוף השיעור תדע לומר מי ומה (soy, es, somos, son) | intro=הפועל "להיות" (ser) משמש לתאר מי אתה, מאיפה ומה זה. ארבע צורות מספיקות כדי להתחיל.
+soy | אני (להיות) | Soy israelí = אני ישראלי
+es | (הוא) זה, הוא | es = "הוא/זה" במשמעות "להיות"
+somos | אנחנו (להיות)
+son | הם, אתם (להיות)
+Soy israelí. | אני ישראלי. | tags=talk
+Somos amigos. | אנחנו חברים. | tags=talk
+¿Ustedes son de Argentina? | אתם מארגנטינה? | tags=talk
+Es mi trabajo. | זאת העבודה שלי. | tags=talk
+Es un placer. | העונג כולו שלי. | tags=greet
+@homework
+- אמור בקול: Soy israelí. Somos amigos.
+- שאל בדמיון אורח: ¿Ustedes son de Argentina?
+
+@lesson id=u12l10 | title=איפה ואיך: estar | goal=בסוף השיעור תדע לומר איפה משהו נמצא ואיך מרגישים | intro=יש בספרדית פועל שני של "להיות": estar. משתמשים בו למקום (איפה) ולמצב (איך מרגישים).
+estoy | אני (נמצא, מרגיש)
+está | (הוא) נמצא, מרגיש
+estamos | אנחנו (נמצאים)
+están | הם, אתם (נמצאים)
+Estoy bien. | אני בסדר. | tags=talk
+¿Cómo está usted? | מה שלומך? | tags=greet
+Está cerca. | זה קרוב. | tags=road
+Estamos en Jerusalén. | אנחנו בירושלים. | tags=site
+¿Están cansados? | אתם עייפים? | tags=talk
+@homework
+- אמור איפה אתה עכשיו: Estoy en…
+- שאל את עצמך "¿Cómo está usted?" וענה "Estoy bien".
+
+@lesson id=u12l11 | title=שמות עצם שבכל יום | goal=בסוף השיעור תכיר עשר מילים שמופיעות כל הזמן | intro=מילים פשוטות שחוזרות בכל שיחה: מים, אוכל, כסף, יום, לילה. שים לב ל-el (זכר) ול-la (נקבה).
+el agua | המים | נקבה, אבל אומרים el agua
+la comida | האוכל
+el dinero | הכסף
+el día | היום (יממה) | נגמרת ב-a אבל זכר: el día
+la noche | הלילה
+la casa | הבית
+el lugar | המקום
+la persona | האדם
+el hombre | הגבר
+la mujer | האישה
+@homework
+- הצבע על 5 דברים בבית ואמור את שמם בספרדית עם el או la.
+- אמור: Buenos días y buenas noches.
+
+@lesson id=u12l12 | title=טוב, גדול, חדש | goal=בסוף השיעור תדע לתאר דברים במילים פשוטות | intro=תארים בספרדית באים אחרי המילה: un carro nuevo (רכב חדש). בנקבה ה-o הופכת ל-a.
+bueno | טוב
+malo | רע
+grande | גדול
+pequeño | קטן
+nuevo | חדש
+viejo | ישן, זקן
+caliente | חם (חפץ, אוכל) | למזג אוויר: hace calor
+frío | קר
+La comida es buena. | האוכל טוב. | comida נקבה, לכן buena | tags=food
+Es un lugar muy grande. | זה מקום גדול מאוד. | tags=site
+@homework
+- תאר 3 דברים בבית: Es grande, es nuevo…
+- אמור על הארוחה הבאה: La comida es buena.
+
+@lesson id=u12l13 | title=עם, בלי, בשביל | goal=בסוף השיעור תדע מילות יחס קטנות וחשובות | intro=מילים קטנות שמחברות: עם, בלי, בשביל, מ-, ב-. איתן אפשר לבקש ולהסביר בדיוק.
+con | עם
+sin | בלי
+para | בשביל, ל-
+de | של, מ-
+en | ב- (בתוך)
+a | ל-, אל
+Con mucho gusto. | בשמחה רבה. | tags=respect
+Un café sin azúcar. | קפה בלי סוכר. | tags=food
+Esto es para usted. | זה בשבילך. | tags=talk
+Somos de Israel. | אנחנו מישראל. | tags=talk
+@homework
+- הזמן בדמיון קפה: Un café con leche, sin azúcar.
+- תן משהו למישהו ואמור: Esto es para usted.
+
+@lesson id=u12l14 | title=מתי: היום, מחר, תמיד | goal=בסוף השיעור תדע מילות זמן בסיסיות | intro=מילות זמן עוזרות לתאם עם האורחים: היום, מחר, עכשיו, מוקדם, מאוחר.
+hoy | היום
+mañana | מחר | אותה מילה גם אומרת "בוקר" | tags=time
+ayer | אתמול
+ahora | עכשיו
+siempre | תמיד
+nunca | אף פעם
+temprano | מוקדם
+tarde | מאוחר
+Hasta mañana | להתראות מחר | נוח לומר בסוף יום סיור כשממשיכים מחר | tags=bye
+Mañana temprano. | מחר מוקדם. | tags=time
+@homework
+- אמור מה תעשה מחר: Mañana…
+- בסוף היום אמור לבני הבית: Hasta mañana.
+
+@lesson id=u12l15 | title=לדבר, להבין, לחכות | goal=בסוף השיעור תדע פעלים שעוזרים לנהל שיחה | intro=פעלים שעוזרים כשהשיחה קשה: לדבר, להבין, לדעת, לחכות. הם מצילים כל שיחה.
+hablar | לדבר | נגמרת ב-r, לכן הטעם באחרונה
+entender | להבין
+saber | לדעת (עובדה)
+esperar | לחכות (וגם: לקוות)
+llegar | להגיע
+¿Habla inglés? | אתה מדבר אנגלית? | ליחיד. לקבוצה: ¿hablan inglés? | tags=fix
+No sé. | אני לא יודע. | tags=fix
+Espere un momento, por favor. | חכה רגע, בבקשה. | tags=fix
+Ya llegamos. | הגענו. | tags=road
+@homework
+- כשלא יודעים משהו היום, אמור בשקט: No sé.
+- אמור: Espere un momento, por favor.
+
+@lesson id=u12l16 | title=מילים מנומסות | goal=בסוף השיעור תדבר בנימוס כמו מקומי | intro=נימוס פותח לבבות. אלה המילים שהאורחים הכי ישמחו לשמוע.
+Disculpe | סלח לי, סליחה | צורה מנומסת פנייה אל "usted" | tags=respect
+Con permiso | ברשותך, סליחה (כדי לעבור) | אומרים כשרוצים לעבור או להיכנס | tags=respect
+Lo siento. | אני מצטער. | tags=respect
+Mucho gusto | נעים מאוד | tags=greet
+Encantado | נעים מאוד, שמח להכיר | אתה גבר, ולכן "encantado". אישה אומרת "encantada" | tags=greet
+Claro | ברור | tags=talk
+Perfecto | מצוין | tags=talk
+¡Bienvenidos! | ברוכים הבאים! | tags=greet
+Muy amable. | אדיב מאוד מצידך. | tags=respect
+@homework
+- אמור "Muy amable" כשמישהו עוזר לך היום.
+- תרגל: ¡Bienvenidos! Mucho gusto. Encantado.

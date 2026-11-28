@@ -1,0 +1,70 @@
+# Numbers unit: counting up to 1000 (placed right after unit 4)
+@unit id=u13 | order=55 | title=מספרים עד 1000 | es=Los números hasta mil | icon=🔢 | desc=לספור ולומר כל מספר עד אלף: עשרות, מאות, מחירים, מרחקים ושנים.
+@lesson id=u13l1 | title=העשרות: 20 עד 90 | goal=בסוף השיעור תדע לומר כל מספר מ-20 עד 99 | intro=העשרות הן הבסיס. מ-31 והלאה פשוט מחברים: עשרות + y + יחידות. למשל treinta y cinco = שלושים וחמש.
+veinte | עשרים | tags=num
+treinta | שלושים | tags=num
+cuarenta | ארבעים | tags=num
+cincuenta | חמישים | tags=num
+sesenta | שישים | tags=num
+setenta | שבעים | tags=num
+ochenta | שמונים | tags=num
+noventa | תשעים | tags=num
+veintiuno | עשרים ואחד | מעשרים עד תשעה ועשרים כותבים מילה אחת: veintidós, veintitrés. מ-31 כותבים בנפרד: treinta y uno | tags=num
+treinta y cinco | 35 (שלושים וחמש) | עשרות + y + יחידות | tags=num
+sesenta y ocho | 68 (שישים ושמונה) | tags=num
+noventa y nueve | 99 (תשעים ותשע) | tags=num
+@homework
+- ספור בקול בעשרות: veinte, treinta… עד noventa, ואחורה.
+- הסתכל על לוחיות רישוי בדרך ואמור את שתי הספרות האחרונות בספרדית.
+
+@lesson id=u13l2 | title=המאות: 100 עד 1000 | goal=בסוף השיעור תדע את כל המאות עד אלף | intro=רוב המאות בנויות פשוט: מספר + cientos (doscientos = מאתיים). שלוש יוצאות מן הכלל: quinientos (500), setecientos (700), novecientos (900).
+cien | מאה | בדיוק 100 אומרים cien. מעל 100 אומרים ciento: ciento uno | tags=num
+ciento | מאה (כשממשיכים: ciento veinte) | tags=num
+doscientos | מאתיים | tags=num
+trescientos | שלוש מאות | tags=num
+cuatrocientos | ארבע מאות | tags=num
+quinientos | חמש מאות | יוצא מן הכלל: לא "cincocientos" | tags=num
+seiscientos | שש מאות | tags=num
+setecientos | שבע מאות | יוצא מן הכלל: לא "sietecientos" | tags=num
+ochocientos | שמונה מאות | tags=num
+novecientos | תשע מאות | יוצא מן הכלל: לא "nuevecientos" | tags=num
+mil | אלף | tags=num
+@homework
+- ספור בקול במאות: cien, doscientos… עד mil.
+- אמור שלוש פעמים את היוצאים מן הכלל: quinientos, setecientos, novecientos.
+
+@lesson id=u13l3 | title=מרכיבים כל מספר | goal=בסוף השיעור תדע לומר מספרים כמו 120, 360 ו-520 | intro=מרכיבים מימין לשמאל כמו בעברית: מאות, ואז עשרות ויחידות. שים לב: y בא רק בין העשרות ליחידות, לא אחרי המאות.
+ciento veinte | 120 (מאה ועשרים) | בלי y אחרי המאות: ciento veinte, לא ciento y veinte | tags=num
+doscientos cincuenta | 250 (מאתיים וחמישים) | tags=num
+trescientos sesenta | 360 (שלוש מאות ושישים) | tags=num
+quinientos veinte | 520 (חמש מאות ועשרים) | tags=num
+setecientos setenta y siete | 777 (שבע מאות שבעים ושבע) | tags=num
+novecientos noventa y nueve | 999 (תשע מאות תשעים ותשע) | tags=num
+ciento uno | 101 (מאה ואחד) | tags=num
+trescientos sesenta y cinco | 365 (שלוש מאות שישים וחמש) | tags=num
+mil quinientos | 1500 (אלף וחמש מאות) | tags=num
+dos mil | 2000 (אלפיים) | tags=num
+@homework
+- בחר שלושה מספרים בין 100 ל-999 ואמור אותם בקול. בדוק במחשבון המספרים באפליקציה.
+- אמור בספרדית את מספר הימים בשנה: trescientos sesenta y cinco.
+
+@lesson id=u13l4 | title=מספרים בעבודה | goal=בסוף השיעור תדע לומר מחירים, מרחקים, זמנים ושנים | intro=כך נשמעים מספרים בשיחה עם אורחים: כמה עולה, כמה רחוק, כמה זמן ובאיזו שנה.
+Son doscientos shekels. | זה מאתיים שקל. | tags=num
+Cuesta trescientos sesenta shekels. | זה עולה 360 שקל. | tags=num
+Son ciento veinte kilómetros. | זה 120 קילומטר. | tags=road,num
+Faltan veinte minutos. | נשארו עשרים דקות. | tags=road,time
+La muralla tiene quinientos años. | לחומה יש חמש מאות שנה. | tags=story,num
+Jerusalén tiene más de tres mil años. | לירושלים יש יותר משלושת אלפים שנה. | tags=story,num
+El Mar Muerto está a más de cuatrocientos metros bajo el nivel del mar. | ים המלח נמצא יותר מ-400 מטר מתחת לפני הים. | tags=story,num
+En mil novecientos cuarenta y ocho. | בשנת 1948. | שנים אומרים כמו מספר רגיל: mil novecientos… | tags=story,num
+@homework
+- תרגם בראש מחיר של משהו שקנית היום לספרדית ואמור בקול.
+- אמור בקול כמה קילומטרים יש מירושלים לתל אביב (בערך sesenta).
+
+@dialog id=u13d1 | title=כמה עולה וכמה רחוק | situation=אורחים שואלים על מחיר הסיור ועל המרחק
+T: ¿Cuánto cuesta el viaje al Mar Muerto? | כמה עולה הנסיעה לים המלח?
+D: Son quinientos veinte shekels. | זה 520 שקל.
+T: ¿Y cuántos kilómetros son? | וכמה קילומטרים זה?
+D: Más o menos ciento veinte kilómetros. | בערך 120 קילומטר.
+T: ¿Cuánto tiempo? | כמה זמן?
+D: Una hora y media, más o menos. | שעה וחצי, בערך.

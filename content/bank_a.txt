@@ -1,0 +1,297 @@
+# Vocabulary banks, part A. Each @bank is a themed word library (learnable, searchable, used by "my topics").
+@bank id=b01 | title=משפחה ואנשים | es=La familia y la gente | icon=👨‍👩‍👧 | kw=משפחה,אנשים,ילדים,הורים,familia,niños,זוג,חברים
+la familia | המשפחה
+el padre | האבא
+la madre | האמא
+los padres | ההורים | "padres" זה גם "אבות" וגם "הורים"
+el hijo | הבן
+la hija | הבת
+los hijos | הילדים (של מישהו) | גם בנים וגם בנים ובנות יחד
+el hermano | האח
+la hermana | האחות
+el abuelo | הסבא
+la abuela | הסבתא
+los nietos | הנכדים
+el esposo | הבעל
+la esposa | האישה (רעיה)
+el amigo | החבר
+la amiga | החברה
+el niño | הילד
+la niña | הילדה
+el bebé | התינוק
+el señor | האדון
+la señora | הגברת
+los jóvenes | הצעירים
+la gente | האנשים | מילה ביחיד: "la gente es simpática"
+¿Viajan con sus hijos? | אתם נוסעים עם הילדים שלכם? | tags=talk
+¿Cuántos hijos tienen? | כמה ילדים יש לכם? | tags=talk
+Es mi amigo. | הוא חבר שלי.
+
+@bank id=b02 | title=גוף ובריאות | es=El cuerpo y la salud | icon=🩺 | kw=גוף,בריאות,רופא,כאב,חולה,תרופה,salud,médico,בית מרקחת,דוקטור
+la cabeza | הראש
+los ojos | העיניים
+la boca | הפה
+la mano | היד (כף היד) | נקבה למרות שנגמרת ב-o: la mano
+el brazo | הזרוע
+la pierna | הרגל
+el pie | כף הרגל
+la espalda | הגב
+el estómago | הבטן, הקיבה
+el corazón | הלב
+el médico | הרופא | אפשר גם el doctor
+la farmacia | בית המרקחת
+la medicina | התרופה
+el dolor | הכאב
+Me duele la cabeza. | כואב לי הראש. | duele = כואב
+¿Le duele algo? | כואב לך משהו? | tags=fix
+¿Se siente bien? | אתה מרגיש טוב? | tags=talk
+Estoy enfermo. | אני חולה.
+Tengo calor. | חם לי. | מילולית "יש לי חום", אבל הכוונה: חם לי (לא מחלה)
+Tengo frío. | קר לי.
+Necesita agua. | אתה צריך מים.
+Hay una farmacia cerca. | יש בית מרקחת קרוב.
+¿Quiere ir al médico? | אתה רוצה ללכת לרופא?
+Tome agua, hace mucho calor. | שתה מים, חם מאוד.
+
+@bank id=b03 | title=מזג אוויר ועונות | es=El tiempo y las estaciones | icon=🌤️ | kw=מזג אוויר,חם,קר,גשם,שמש,עונה,tiempo,clima,רוח,שלג
+el tiempo | מזג האוויר (וגם: הזמן)
+el sol | השמש
+la lluvia | הגשם
+el viento | הרוח
+la nieve | השלג
+la nube | הענן
+el calor | החום
+el frío | הקור
+la primavera | האביב
+el verano | הקיץ
+el otoño | הסתיו
+el invierno | החורף
+Hace calor. | חם. | מזג אוויר: hace + calor/frío/sol/viento
+Hace frío. | קר.
+Hace sol. | שמשי.
+Hace viento. | יש רוח.
+Está lloviendo. | יורד גשם.
+Está nublado. | מעונן.
+¿Qué tiempo hace hoy? | מה מזג האוויר היום?
+En Jerusalén a veces nieva. | בירושלים לפעמים יורד שלג.
+En verano no llueve en Israel. | בקיץ לא יורד גשם בישראל.
+Lleve un sombrero, hay mucho sol. | קח כובע, יש הרבה שמש. | tags=respect
+
+@bank id=b04 | title=צבעים וצורות | es=Los colores | icon=🎨 | kw=צבע,צבעים,colores,לבן,שחור,אדום,כחול
+el color | הצבע
+blanco | לבן
+negro | שחור
+rojo | אדום
+azul | כחול
+verde | ירוק
+amarillo | צהוב
+dorado | זהוב | כיפת הסלע: la Cúpula Dorada
+gris | אפור
+marrón | חום | ברוב אמריקה הלטינית גם café
+rosado | ורוד
+naranja | כתום
+claro | בהיר
+oscuro | כהה
+grande | גדול
+pequeño | קטן
+redondo | עגול
+alto | גבוה
+La piedra de Jerusalén es clara. | אבן ירושלים בהירה.
+La cúpula es dorada. | הכיפה מוזהבת.
+El mar es muy azul. | הים כחול מאוד.
+El taxi es blanco. | המונית לבנה. | בספרדית el taxi זכר, לכן blanco
+
+@bank id=b05 | title=חפצים אישיים ובגדים | es=Las cosas y la ropa | icon=🎒 | kw=בגדים,חפצים,דרכון,ארנק,טלפון,תיק,ropa,כובע,משקפיים,מטען
+la ropa | הבגדים
+el sombrero | הכובע (רחב שוליים) | כובע מצחייה: la gorra
+la gorra | כובע מצחייה
+los lentes de sol | משקפי השמש | בספרד: las gafas de sol
+la chaqueta | המעיל, הז'קט
+los zapatos | הנעליים
+la camisa | החולצה
+los pantalones | המכנסיים
+la falda | החצאית
+el pañuelo | המטפחת, הצעיף
+el pasaporte | הדרכון
+la cartera | הארנק | גם la billetera
+el bolso | התיק
+la mochila | התרמיל
+la maleta | המזוודה | בארגנטינה גם la valija
+el celular | הטלפון הנייד | בספרד: el móvil
+el cargador | המטען
+la llave | המפתח
+el paraguas | המטרייה
+la botella de agua | בקבוק המים
+¿Tiene todo? | יש לך הכול? | tags=bye
+¿Olvidó algo en el taxi? | שכחת משהו במונית? | tags=road,bye
+Aquí está su celular. | הנה הטלפון שלך.
+Hombros y rodillas cubiertos, por favor. | כתפיים וברכיים מכוסות, בבקשה. | tags=respect
+
+@bank id=b06 | title=פירות וירקות | es=Frutas y verduras | icon=🍊 | kw=פירות,ירקות,שוק,frutas,verduras,אוכל,תפוז,רימון,תמרים
+la fruta | הפרי
+las verduras | הירקות
+la naranja | התפוז | גם הצבע: naranja
+el limón | הלימון
+la manzana | התפוח
+la uva | הענב
+el higo | התאנה
+la granada | הרימון
+el dátil | התמר
+la sandía | האבטיח
+el plátano | הבננה | בארגנטינה: la banana
+el tomate | העגבנייה
+el pepino | המלפפון
+la cebolla | הבצל
+el ajo | השום
+la papa | תפוח האדמה | בספרד: la patata
+la aceituna | הזית (הפרי) | העץ: el olivo
+la berenjena | החציל
+la pimienta | הפלפל השחור
+fresco | טרי
+Los dátiles de Israel son muy dulces. | התמרים של ישראל מתוקים מאוד.
+La granada es una fruta de la Biblia. | הרימון הוא פרי מהתנ״ך.
+¿Quiere probar? | רוצה לטעום? | tags=food
+
+@bank id=b07 | title=אוכל ישראלי ומסעדה | es=Comida y restaurante | icon=🥙 | kw=אוכל,מסעדה,ארוחה,חומוס,פלאפל,comida,restaurante,כשר,ארוחת בוקר,צמחוני
+la comida | האוכל
+el desayuno | ארוחת הבוקר
+el almuerzo | ארוחת הצהריים
+la cena | ארוחת הערב
+el pan | הלחם
+el queso | הגבינה
+el huevo | הביצה
+la carne | הבשר
+el pollo | העוף
+el pescado | הדג (כאוכל) | דג חי: el pez
+el arroz | האורז
+la ensalada | הסלט
+la sopa | המרק
+el postre | הקינוח
+picante | חריף
+dulce | מתוק
+salado | מלוח
+vegetariano | צמחוני
+la cuenta | החשבון
+la propina | הטיפ
+El hummus es de garbanzos. | החומוס עשוי מגרגירי חומוס. | garbanzos = גרגירי חומוס
+El falafel es muy popular aquí. | הפלאפל פופולרי מאוד כאן.
+La shakshuka es huevos con tomate. | שקשוקה זה ביצים עם עגבניות.
+¿Es usted vegetariano? | אתה צמחוני? | tags=food
+¿Quiere comida picante? | רוצה אוכל חריף? | tags=food
+La cuenta, por favor. | את החשבון, בבקשה. | tags=food
+
+@bank id=b08 | title=שתייה וקפה | es=Bebidas | icon=☕ | kw=שתייה,קפה,מים,תה,bebida,café,מיץ,יין
+la bebida | המשקה
+el agua | המים | נקבה, אבל אומרים el agua
+el agua fría | מים קרים
+el café | הקפה
+el té | התה
+el té de menta | תה נענע
+el jugo de naranja | מיץ תפוזים | בספרד: el zumo
+la leche | החלב
+el azúcar | הסוכר
+el vino | היין
+la cerveza | הבירה
+el hielo | הקרח
+el vaso | הכוס
+la taza | הספל
+sin azúcar | בלי סוכר
+con leche | עם חלב
+¿Quiere un café? | רוצה קפה? | tags=food
+¿Con o sin azúcar? | עם או בלי סוכר? | tags=food
+Un café con leche, por favor. | קפה עם חלב, בבקשה. | tags=food
+Hay agua fría en el carro. | יש מים קרים ברכב. | tags=road
+
+@bank id=b09 | title=מקומות בעיר | es=Lugares en la ciudad | icon=🏙️ | kw=עיר,מקום,בנק,כספומט,דואר,שוק,מוזיאון,ciudad,lugar,בית חולים,משטרה,קניון,שירותים
+la ciudad | העיר
+el centro | המרכז
+la calle | הרחוב
+la plaza | הכיכר
+el mercado | השוק
+el museo | המוזיאון
+el parque | הפארק
+el banco | הבנק
+el cajero automático | הכספומט
+la oficina de correos | סניף הדואר
+el hospital | בית החולים
+la policía | המשטרה
+la tienda | החנות
+el centro comercial | הקניון
+el supermercado | הסופרמרקט
+el restaurante | המסעדה
+el baño | השירותים | גם los servicios
+la estación de tren | תחנת הרכבת
+la parada de autobús | תחנת האוטובוס | במקסיקו גם el camión
+el barrio | השכונה
+la Ciudad Vieja | העיר העתיקה
+¿Dónde hay un cajero automático? | איפה יש כספומט? | tags=num
+El baño está a la derecha. | השירותים מימין. | tags=site
+El mercado está cerrado hoy. | השוק סגור היום. | tags=time
+
+@bank id=b10 | title=נהיגה ותחבורה | es=Manejar y transporte | icon=🚦 | kw=נהיגה,רכב,כביש,פקק,חניה,דלק,תחבורה,manejar,carro,coche,רמזור,מונית,אוטובוס
+el carro | הרכב | בספרד: el coche, בארגנטינה: el auto
+el taxi | המונית
+el conductor | הנהג
+manejar | לנהוג | בספרד: conducir
+el camino | הדרך
+la carretera | הכביש (בין-עירוני)
+la autopista | הכביש המהיר
+el semáforo | הרמזור
+la rotonda | הכיכר (בכביש)
+el puente | הגשר
+el túnel | המנהרה
+el tráfico | התנועה, העומס
+el estacionamiento | החניה | בספרד: el aparcamiento
+la gasolinera | תחנת הדלק
+el cinturón de seguridad | חגורת הבטיחות
+el kilómetro | הקילומטר
+la salida | היציאה
+la entrada | הכניסה
+a la izquierda | שמאלה
+a la derecha | ימינה
+todo recto | ישר | גם derecho באמריקה הלטינית
+Hay mucho tráfico hoy. | יש הרבה תנועה היום. | tags=road
+Póngase el cinturón, por favor. | חגור את החגורה, בבקשה. | tags=road
+Vamos a parar en la gasolinera. | נעצור בתחנת הדלק. | tags=road
+Llegamos en diez minutos. | נגיע בעוד עשר דקות. | tags=road,time
+No se puede estacionar aquí. | אי אפשר לחנות כאן. | tags=road
+
+@bank id=b11 | title=שדה תעופה ונסיעות | es=Aeropuerto y viajes | icon=✈️ | kw=שדה תעופה,טיסה,מזוודה,דרכון,נסיעה,aeropuerto,vuelo,viaje,נתב״ג,טרמינל
+el aeropuerto | שדה התעופה
+el vuelo | הטיסה
+el avión | המטוס
+el viaje | הנסיעה, הטיול
+la llegada | ההגעה, הנחיתה
+la salida del vuelo | ההמראה, יציאת הטיסה
+la terminal | הטרמינל
+el equipaje | המטען, המזוודות
+el control de pasaportes | ביקורת הדרכונים
+la seguridad | הבידוק הביטחוני (וגם: הביטחון)
+el boleto | הכרטיס | בספרד: el billete
+el horario | לוח הזמנים
+temprano | מוקדם
+tarde | מאוחר
+¿A qué hora sale su vuelo? | באיזו שעה הטיסה שלכם? | tags=time
+Hay que llegar tres horas antes. | צריך להגיע שלוש שעות לפני. | tags=time
+¿Cuántas maletas tienen? | כמה מזוודות יש לכם? | tags=road
+Yo pongo las maletas en el carro. | אני אשים את המזוודות ברכב. | tags=road
+¿Fue bueno el vuelo? | הטיסה הייתה טובה? | tags=greet,talk
+Bienvenidos a Israel. | ברוכים הבאים לישראל. | tags=greet
+
+@bank id=b12 | title=מלון ולינה | es=El hotel | icon=🛎️ | kw=מלון,חדר,קבלה,לינה,hotel,habitación,ארוחת בוקר,מעלית
+el hotel | המלון
+la habitación | החדר
+la recepción | הקבלה
+el ascensor | המעלית
+la toalla | המגבת
+la cama | המיטה
+la piscina | הבריכה
+el piso | הקומה (וגם: הדירה)
+la reserva | ההזמנה
+la llave de la habitación | מפתח החדר
+El desayuno está incluido. | ארוחת הבוקר כלולה.
+Lo espero en la recepción. | אני מחכה לך בקבלה. | tags=hotel
+Lo recojo a las ocho. | אני אוסף אותך בשמונה. | tags=hotel,time
+¿A qué hora es el desayuno? | באיזו שעה ארוחת הבוקר? | tags=hotel,time
+Su hotel está cerca del centro. | המלון שלכם קרוב למרכז. | tags=hotel
+Descansen bien. | תנוחו טוב. | tags=bye,hotel

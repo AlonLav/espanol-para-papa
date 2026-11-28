@@ -1,0 +1,65 @@
+name: Build & release (Windows + Android)
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Build the app (single HTML file)
+        run: |
+          mkdir -p out
+          python3 build/build.py 2>&1 | tee -a out/build.log
+      - name: Windows package
+        run: python3 tools/package_windows.py out/EspanolParaPapa-Windows.zip
+      - name: Put the same app inside the Android project
+        run: |
+          mkdir -p android/app/src/main/assets/app
+          cp dist/espanol-para-papa.html android/app/src/main/assets/app/index.html
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '17' }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: '8.9' }
+      - name: Build APK
+        working-directory: android
+        env:
+          KEYSTORE_PATH: ${{ github.workspace }}/android/keystore/release.jks
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD || 'PmE8qWviSJsBGm9DgE5z1WMsLwCdeLQ_' }}
+          VERSION_CODE: ${{ github.run_number }}
+          VERSION_NAME: ${{ github.ref_type == 'tag' && github.ref_name || '1.6.0' }}
+        run: |
+          set -o pipefail
+          gradle assembleRelease --no-daemon --stacktrace 2>&1 | tee -a ../out/build.log
+      - name: Collect
+        run: cp android/app/build/outputs/apk/release/app-release.apk out/EspanolParaPapa-Android.apk && ls -la out
+      - uses: actions/upload-artifact@v4
+        with: { name: EspanolParaPapa, path: out/ }
+      - name: Publish release
+        if: github.ref_type == 'tag'
+        uses: softprops/action-gh-release@v2
+        with:
+          files: out/*
+          make_latest: true
+          name: Español para Papá ${{ github.ref_name }}
+          body: |
+            **להורדה:**
+            - 💻 מחשב (Windows): EspanolParaPapa-Windows.zip ← לחלץ ולהריץ INSTALL.cmd
+            - 📱 אנדרואיד: EspanolParaPapa-Android.apk ← לפתוח בטלפון ולאשר התקנה
+      - name: Save build log to branch ci-log (readable without Actions access)
+        if: always()
+        run: |
+          mkdir -p /tmp/log && cp out/build.log /tmp/log/ 2>/dev/null || echo "no log" > /tmp/log/build.log
+          echo "${{ job.status }} run=${{ github.run_number }} ref=${{ github.ref_name }} sha=${{ github.sha }}" > /tmp/log/status.txt
+          ls -la out >> /tmp/log/status.txt 2>&1 || true
+          cd /tmp/log && git init -q && git checkout -q -b ci-log
+          git config user.name ci && git config user.email ci@users.noreply.github.com
+          git add -A && git commit -qm "ci log ${{ github.run_number }}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" ci-log

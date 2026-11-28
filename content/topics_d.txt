@@ -1,0 +1,332 @@
+# Topics t01-t13: Jerusalem
+@topic id=t01 | title=העיר העתיקה בירושלים | es=La Ciudad Vieja de Jerusalén | icon=🏰 | tags=jerusalem,history,culture | blurb=העיר העתיקה, חומותיה, שעריה וארבעת הרובעים שלה.
+@core
+la Ciudad Vieja | העיר העתיקה | "Vieja" נשמע "ביֶיחַ" – ה-V נהגית כמו ב'
+la muralla | החומה | tags=site
+la puerta | השער | tags=site
+la Puerta de Jaffa | שער יפו | tags=site | tr=לַ ˈפּוּוֶר·טַ דֶ ˈחַ·פַ
+la Puerta de Damasco | שער שכם (דמשק) | בעברית קוראים לו שער שכם; בספרדית "שער דמשק" | tags=site
+la Puerta de los Leones | שער האריות | tags=site
+los cuatro barrios | ארבעת הרובעים | tags=site
+el barrio armenio | הרובע הארמני
+el barrio cristiano | הרובע הנוצרי
+@extra
+Bienvenidos a la Ciudad Vieja. | ברוכים הבאים לעיר העתיקה. | tags=greet,site
+Hay cuatro barrios: judío, cristiano, musulmán y armenio. | יש ארבעה רובעים: יהודי, נוצרי, מוסלמי וארמני. | tags=site,story
+Las murallas tienen casi quinientos años. | לחומות כמעט חמש מאות שנה. | tags=story
+Entramos por la Puerta de Jaffa. | נכנסים דרך שער יפו. | tags=site | tr=אֶן·ˈטְרַ·מוֹס פּוֹר לַ ˈפּוּוֶר·טַ דֶ ˈחַ·פַ
+Dentro de la Ciudad Vieja caminamos a pie. | בתוך העיר העתיקה הולכים ברגל. | tags=site
+Aquí hay lugares sagrados para tres religiones. | כאן יש מקומות קדושים לשלוש דתות. | tags=site,story
+La Puerta de los Leones está cerca de la Vía Dolorosa. | שער האריות קרוב לוויה דולורוזה. | tags=site
+La Ciudad Vieja es Patrimonio de la Humanidad. | העיר העתיקה היא אתר מורשת עולמית. | tags=story
+@explain
+Q: איך תגיד לאורחים כמה רובעים יש בעיר העתיקה? | Hay cuatro barrios en la Ciudad Vieja. | יש ארבעה רובעים בעיר העתיקה.
+Q: איך תגיד מאיפה נכנסים לעיר העתיקה? | Entramos por la Puerta de Jaffa. | נכנסים דרך שער יפו. | tr=אֶן·ˈטְרַ·מוֹס פּוֹר לַ ˈפּוּוֶר·טַ דֶ ˈחַ·פַ
+Q: איך תגיד שהחומות עתיקות? | Las murallas tienen casi quinientos años. | לחומות כמעט חמש מאות שנה.
+Q: איך תגיד שבעיר יש מקומות קדושים לדתות רבות? | Aquí hay lugares sagrados para tres religiones. | כאן יש מקומות קדושים לשלוש דתות.
+@simplify
+S: En la Ciudad Vieja de Jerusalén hay cuatro barrios, el judío, el cristiano, el musulmán y el armenio, todos dentro de las murallas. | בעיר העתיקה בירושלים יש ארבעה רובעים, היהודי, הנוצרי, המוסלמי והארמני, כולם בתוך החומות. => Hay cuatro barrios dentro de las murallas. | יש ארבעה רובעים בתוך החומות.
+S: Las murallas actuales de la Ciudad Vieja fueron construidas hace casi quinientos años y tienen varias puertas por donde entra la gente. | החומות של העיר העתיקה נבנו לפני כמעט חמש מאות שנה ויש בהן כמה שערים שדרכם נכנסים אנשים. => Las murallas tienen varias puertas. | לחומות יש כמה שערים.
+S: Si usted quiere empezar su visita a pie, podemos entrar por la Puerta de Jaffa, que está muy cerca de la Torre de David. | אם אתה רוצה להתחיל את הביקור ברגל, אפשר להיכנס בשער יפו, שקרוב מאוד למגדל דוד. => Entramos por la Puerta de Jaffa. | נכנסים דרך שער יפו. | tr=
+
+@topic id=t02 | title=הכותל המערבי | es=El Muro Occidental | icon=🕍 | tags=jerusalem,judaism | blurb=המקום שבו מתפללים יהודים, שריד מקיר התמך של הר הבית.
+@core
+el Muro Occidental | הכותל המערבי | בספרדית מכנים אותו גם "Muro de los Lamentos" (כותל הדמעות) | tags=site
+la plaza | הרחבה, הכיכר | tags=site
+la oración | התפילה
+rezar | להתפלל | tags=site
+la kipá | הכיפה | tags=respect
+la nota | הפתק | אנשים מכניסים פתקים עם משאלות בין האבנים
+las piedras | האבנים
+sagrado | קדוש
+@extra
+Este es el Muro Occidental. | זה הכותל המערבי. | tags=site
+Es un lugar sagrado para los judíos. | זה מקום קדוש ליהודים. | tags=story
+Aquí mucha gente viene a rezar. | כאן אנשים רבים באים להתפלל. | tags=site
+Los hombres y las mujeres rezan en lugares separados. | גברים ונשים מתפללים בנפרד. | tags=respect
+Los hombres deben cubrirse la cabeza. | גברים צריכים לכסות את הראש. | tags=respect
+Algunas personas dejan una nota entre las piedras. | יש אנשים שמשאירים פתק בין האבנים. | tags=site
+Es una parte del muro del antiguo Templo. | זה חלק מקיר המקדש הקדום. | tags=story
+@explain
+Q: איך תגיד מהו הכותל? | Es un muro sagrado en Jerusalén. | זו חומה קדושה בירושלים.
+Q: איך תסביר למה אנשים באים לכותל? | Mucha gente viene a rezar. | אנשים רבים באים להתפלל.
+Q: איך תבקש מגברים לכסות את הראש? | Los hombres deben cubrirse la cabeza. | גברים צריכים לכסות את הראש.
+@simplify
+S: El Muro Occidental es una parte del muro que rodeaba el antiguo Templo y hoy es un lugar de oración muy importante para los judíos. | הכותל המערבי הוא חלק מהחומה שהקיפה את המקדש הקדום והיום הוא מקום תפילה חשוב מאוד ליהודים. => Es un lugar de oración para los judíos. | זה מקום תפילה ליהודים.
+S: Muchas personas escriben un deseo en una nota pequeña y la ponen entre las piedras del muro. | אנשים רבים כותבים משאלה על פתק קטן ומניחים אותו בין אבני הכותל. => La gente deja notas entre las piedras. | אנשים משאירים פתקים בין האבנים.
+
+@topic id=t03 | title=הר הבית / רחבת המסגדים | es=El Monte del Templo | icon=⛰️ | tags=jerusalem,judaism,islam,history | blurb=הרחבה הקדושה ליהודים ולמוסלמים, מעל הכותל.
+@core
+el Monte del Templo | הר הבית | בספרדית אומרים גם "la Explanada de las Mezquitas" (רחבת המסגדים) – כך מכנים אותו המוסלמים
+la explanada | הרחבה
+el Templo | בית המקדש
+la mezquita | המסגד
+el visitante | המבקר
+el acceso | הכניסה, הגישה | tags=site
+estar limitado | להיות מוגבל
+la historia | ההיסטוריה
+@extra
+Estamos en el lugar más sagrado del judaísmo. | אנחנו במקום הקדוש ביותר ליהדות. | tags=story
+Para los musulmanes también es un lugar sagrado. | גם למוסלמים זה מקום קדוש. | tags=story
+Aquí estuvo el antiguo Templo de Jerusalén. | כאן עמד בית המקדש הקדום בירושלים. | tags=story
+Los musulmanes lo llaman la Explanada de las Mezquitas. | המוסלמים קוראים לו רחבת המסגדים. | tags=story
+El acceso para los visitantes está limitado. | הכניסה למבקרים מוגבלת. | tags=respect
+Hay que vestirse con respeto. | צריך להתלבש בצניעות. | tags=respect
+@explain
+Q: איך תגיד שזה מקום קדוש ליהודים? | Es un lugar sagrado para los judíos. | זה מקום קדוש ליהודים.
+Q: איך תגיד שגם המוסלמים רואים בו מקום קדוש? | Para los musulmanes también es sagrado. | גם למוסלמים הוא קדוש.
+Q: איך תגיד שכאן עמד בית המקדש? | Aquí estuvo el antiguo Templo. | כאן עמד המקדש הקדום.
+@simplify
+S: Este lugar es sagrado para los judíos, que recuerdan aquí el antiguo Templo, y también para los musulmanes, que tienen aquí dos mezquitas importantes. | המקום קדוש ליהודים, שמזכירים כאן את בית המקדש, וגם למוסלמים, שיש להם כאן שני מסגדים חשובים. => Es un lugar sagrado para dos religiones. | זה מקום קדוש לשתי דתות.
+S: Las visitas a la explanada están reguladas y los horarios pueden cambiar, por eso conviene preguntar antes de ir. | הביקורים ברחבה מוסדרים והשעות עשויות להשתנות, ולכן כדאי לשאול לפני שהולכים. => Los horarios de visita pueden cambiar. | שעות הביקור יכולות להשתנות.
+
+@topic id=t04 | title=כיפת הסלע ומסגד אל-אקצא | es=La Cúpula de la Roca y Al-Aqsa | icon=🕌 | tags=jerusalem,islam | blurb=המבנים המוסלמיים המפורסמים על הר הבית.
+@core
+la Cúpula de la Roca | כיפת הסלע | tags=site
+la roca | הסלע
+dorado | מוזהב | tags=site
+la cúpula | הכיפה
+la mezquita de Al-Aqsa | מסגד אל-אקצא | tags=site
+el islam | האסלאם
+musulmán | מוסלמי
+la oración | התפילה
+@extra
+Mire la cúpula dorada. | תסתכלו על הכיפה המוזהבת. | tags=site
+Es el símbolo de Jerusalén. | זה הסמל של ירושלים. | tags=story
+La Cúpula de la Roca se construyó hace más de mil trescientos años. | כיפת הסלע נבנתה לפני יותר מאלף ושלוש מאות שנה. | tags=story
+Al-Aqsa es una mezquita muy importante para los musulmanes. | אל-אקצא הוא מסגד חשוב מאוד למוסלמים. | tags=story
+Los musulmanes rezan aquí cinco veces al día. | המוסלמים מתפללים כאן חמש פעמים ביום. | tags=story
+El acceso a los edificios está limitado. | הכניסה למבנים מוגבלת. | tags=respect
+@explain
+Q: איך תגיד שהכיפה מוזהבת? | La cúpula es dorada. | הכיפה מוזהבת.
+Q: איך תגיד שאל-אקצא חשוב למוסלמים? | Al-Aqsa es importante para los musulmanes. | אל-אקצא חשוב למוסלמים.
+Q: איך תגיד שהכיפה נבנתה לפני זמן רב? | Se construyó hace mucho tiempo. | היא נבנתה לפני זמן רב.
+@simplify
+S: La Cúpula de la Roca tiene un techo dorado que se ve desde muchos lugares de la ciudad, y es uno de los símbolos más conocidos de Jerusalén. | לכיפת הסלע יש גג מוזהב שנראה ממקומות רבים בעיר, והיא אחד הסמלים המוכרים ביותר של ירושלים. => La cúpula dorada es un símbolo de Jerusalén. | הכיפה המוזהבת היא סמל של ירושלים.
+S: La mezquita de Al-Aqsa está en el mismo lugar y es uno de los lugares más sagrados del islam. | מסגד אל-אקצא נמצא באותו מקום והוא אחד המקומות הקדושים ביותר לאסלאם. => Al-Aqsa es sagrada para los musulmanes. | אל-אקצא קדוש למוסלמים.
+
+@topic id=t05 | title=כנסיית הקבר | es=La Iglesia del Santo Sepulcro | icon=⛪ | tags=jerusalem,christianity | blurb=הכנסייה שבה לפי המסורת הנוצרית נצלב ונקבר ישו.
+@core
+el Santo Sepulcro | הקבר הקדוש | tags=site
+la iglesia | הכנסייה | tags=site
+la tumba | הקבר
+la cruz | הצלב
+Jesús | ישו
+el peregrino | העולה לרגל
+la Piedra de la Unción | אבן המשיחה | tags=site
+la vela | הנר
+@extra
+Esta es la Iglesia del Santo Sepulcro. | זו כנסיית הקבר. | tags=site
+Según la tradición, aquí está el lugar de la crucifixión de Jesús. | לפי המסורת, כאן מקום צליבתו של ישו. | tags=story
+Según la tradición, aquí está también su tumba. | לפי המסורת, כאן גם קברו. | tags=story
+Los cristianos creen que Jesús resucitó aquí. | הנוצרים מאמינים שישו קם לתחייה כאן. | tags=story
+Varias comunidades cristianas cuidan la iglesia. | כמה קהילות נוצריות מטפלות בכנסייה. | tags=story
+La iglesia se construyó en el siglo cuarto. | הכנסייה נבנתה במאה הרביעית. | tags=story
+Por favor, hablen en voz baja. | בבקשה, דברו בשקט. | tags=respect
+@explain
+Q: איך תגיד שזו כנסיית הקבר? | Esta es la Iglesia del Santo Sepulcro. | זו כנסיית הקבר.
+Q: איך תגיד מה מאמינים הנוצרים? | Los cristianos creen que Jesús resucitó aquí. | הנוצרים מאמינים שישו קם לתחייה כאן.
+Q: איך תבקש לדבר בשקט? | Por favor, hablen en voz baja. | בבקשה, דברו בשקט.
+@simplify
+S: Según la tradición cristiana, en este lugar Jesús fue crucificado, sepultado y resucitó, y por eso llegan peregrinos de todo el mundo. | לפי המסורת הנוצרית, במקום הזה ישו נצלב, נקבר וקם לתחייה, ולכן מגיעים עולי רגל מכל העולם. => Es el lugar más importante para los cristianos. | זה המקום החשוב ביותר לנוצרים.
+S: Varias comunidades cristianas comparten el cuidado de la iglesia desde hace muchos siglos. | כמה קהילות נוצריות חולקות את הטיפול בכנסייה כבר מאות שנים. => Varias comunidades cuidan la iglesia. | כמה קהילות מטפלות בכנסייה.
+
+@topic id=t06 | title=הוויה דולורוזה | es=La Vía Dolorosa | icon=✝️ | tags=jerusalem,christianity | blurb=הדרך שלפי המסורת עבר בה ישו אל הצליבה.
+@core
+la Vía Dolorosa | הוויה דולורוזה, דרך הייסורים | tags=site
+la estación | התחנה
+el camino | הדרך
+la procesión | התהלכות, תהלוכה
+la cruz | הצלב
+el Viernes Santo | יום שישי הקדוש
+los franciscanos | הפרנציסקנים
+rezar | להתפלל
+@extra
+Esta es la Vía Dolorosa. | זו הוויה דולורוזה. | tags=site
+Según la tradición, Jesús caminó por este camino. | לפי המסורת, ישו הלך בדרך הזו. | tags=story
+Tiene catorce estaciones. | יש בה ארבע עשרה תחנות. | tags=story
+Las últimas estaciones están dentro del Santo Sepulcro. | התחנות האחרונות נמצאות בתוך כנסיית הקבר. | tags=site
+Los viernes hay una procesión de los franciscanos. | בימי שישי יש תהלוכה של הפרנציסקנים. | tags=site
+Es una calle con tiendas y mucha gente. | זה רחוב עם חנויות והמון אנשים. | tags=site
+@explain
+Q: איך תגיד כמה תחנות יש? | Tiene catorce estaciones. | יש בה ארבע עשרה תחנות.
+Q: איך תגיד שזה הרחוב של ישו לפי המסורת? | Jesús caminó por este camino. | ישו הלך בדרך הזו.
+Q: איך תגיד איפה התחנות מסתיימות? | Terminan en el Santo Sepulcro. | הן מסתיימות בכנסיית הקבר.
+@simplify
+S: La Vía Dolorosa es el camino que, según la tradición, siguió Jesús con la cruz desde el lugar de su juicio hasta el lugar de su crucifixión. | הוויה דולורוזה היא הדרך שלפי המסורת הלך בה ישו עם הצלב ממקום משפטו עד מקום צליבתו. => Es el camino de Jesús con la cruz. | זו הדרך של ישו עם הצלב.
+S: Los viernes, un grupo de peregrinos camina por la calle y reza en cada estación. | בימי שישי קבוצת עולי רגל הולכת ברחוב ומתפללת בכל תחנה. => Los peregrinos rezan en cada estación. | עולי הרגל מתפללים בכל תחנה.
+
+@topic id=t07 | title=הר הזיתים וגת שמנים | es=El Monte de los Olivos y Getsemaní | icon=🫒 | tags=jerusalem,christianity,judaism,nature | blurb=נקודת התצפית על העיר העתיקה והגן שבו ישו התפלל.
+@core
+el Monte de los Olivos | הר הזיתים
+el olivo | עץ הזית
+el huerto | הגן, הפרדס
+Getsemaní | גת שמנים
+la vista | הנוף
+panorámico | פנורמי
+el cementerio | בית הקברות
+la basílica | הבזיליקה
+@extra
+Desde aquí hay una vista panorámica de la Ciudad Vieja. | מכאן יש נוף פנורמי של העיר העתיקה. | tags=site
+Mire la cúpula dorada y las murallas. | תסתכלו על הכיפה המוזהבת ועל החומות. | tags=site
+Aquí hay un cementerio judío muy antiguo. | כאן יש בית קברות יהודי עתיק מאוד. | tags=site
+Getsemaní es el huerto donde, según el Evangelio, Jesús rezó. | גת שמנים הוא הגן שבו, לפי הבשורה, ישו התפלל. | tags=story
+Hay olivos muy antiguos en el huerto. | יש בגן עצי זית עתיקים מאוד. | tags=site
+Junto al huerto está la Iglesia de Todas las Naciones. | ליד הגן נמצאת כנסיית כל העמים. | tags=site
+@explain
+Q: איך תגיד שיש מכאן נוף יפה? | Desde aquí hay una vista hermosa. | מכאן יש נוף יפה.
+Q: איך תגיד מהו גת שמנים? | Getsemaní es un huerto de olivos. | גת שמנים הוא גן של עצי זית.
+Q: איך תגיד שיש כאן בית קברות עתיק? | Aquí hay un cementerio antiguo. | כאן יש בית קברות עתיק.
+@simplify
+S: Desde el Monte de los Olivos se ve toda la Ciudad Vieja, y por eso es un lugar muy bueno para sacar fotos. | מהר הזיתים רואים את כל העיר העתיקה, ולכן זה מקום מצוין לצילום. => Es un buen lugar para las fotos. | זה מקום טוב לצילומים.
+S: En el huerto de Getsemaní hay olivos muy viejos y, según la tradición cristiana, Jesús rezó aquí antes de ser arrestado. | בגן גת שמנים יש עצי זית עתיקים מאוד, ולפי המסורת הנוצרית ישו התפלל כאן לפני שנעצר. => Jesús rezó aquí, según la tradición. | ישו התפלל כאן, לפי המסורת.
+
+@topic id=t08 | title=הר ציון | es=El Monte Sión | icon=🏛️ | tags=jerusalem,christianity,judaism,history | blurb=הר מחוץ לחומות עם חדר הסעודה האחרונה וקבר דוד המלך לפי המסורת.
+@core
+el Monte Sión | הר ציון
+el Cenáculo | חדר הסעודה האחרונה
+la Última Cena | הסעודה האחרונה
+la Tumba del rey David | קבר דוד המלך
+la abadía | המנזר
+la Puerta de Sion | שער ציון | tags=site
+el rey | המלך
+la tradición | המסורת
+@extra
+Estamos fuera de las murallas de la Ciudad Vieja. | אנחנו מחוץ לחומות העיר העתיקה. | tags=site
+Según la tradición, aquí está la tumba del rey David. | לפי המסורת, כאן קברו של דוד המלך. | tags=story
+Según la tradición, aquí Jesús celebró la Última Cena. | לפי המסורת, כאן ישו ערך את הסעודה האחרונה. | tags=story
+Cerca está la Abadía de la Dormición. | קרוב אל כאן נמצא מנזר הדורמיציון. | tags=site
+Muchos peregrinos y turistas visitan este lugar. | עולי רגל ותיירים רבים מבקרים במקום הזה. | tags=site
+Entramos por la Puerta de Sion. | נכנסים דרך שער ציון. | tags=site
+@explain
+Q: איך תגיד שזה קבר דוד המלך לפי המסורת? | Según la tradición, es la tumba del rey David. | לפי המסורת, זה קברו של דוד המלך.
+Q: איך תגיד מה קרה בחדר הסעודה? | Aquí Jesús celebró la Última Cena. | כאן ישו ערך את הסעודה האחרונה.
+Q: איך תגיד שהמקום מחוץ לחומות? | Estamos fuera de las murallas. | אנחנו מחוץ לחומות.
+@simplify
+S: En el Monte Sión están el Cenáculo, donde según la tradición se celebró la Última Cena, y un lugar que se considera la tumba del rey David. | בהר ציון נמצאים חדר הסעודה האחרונה, שבו לפי המסורת נערכה הסעודה האחרונה, ומקום שנחשב לקברו של דוד המלך. => Hay lugares importantes para judíos y cristianos. | יש כאן מקומות חשובים ליהודים ולנוצרים.
+S: Este monte está justo al lado de la Ciudad Vieja, pero fuera de las murallas, y se llega por la Puerta de Sion. | ההר נמצא ממש ליד העיר העתיקה, אבל מחוץ לחומות, ומגיעים אליו דרך שער ציון. => Está fuera de las murallas. | הוא מחוץ לחומות.
+
+@topic id=t09 | title=עיר דוד ומנהרת חזקיהו | es=La Ciudad de David | icon=⛏️ | tags=jerusalem,archaeology,history | blurb=האתר הארכיאולוגי ששם החלה ירושלים העתיקה.
+@core
+la Ciudad de David | עיר דוד
+la excavación | החפירה
+el arqueólogo | הארכיאולוג
+el túnel | המנהרה
+el agua | המים
+el rey Ezequías | המלך חזקיהו
+el estanque | הבריכה
+la fuente | המעיין
+@extra
+Aquí empezó la antigua Jerusalén. | כאן התחילה ירושלים הקדומה. | tags=story
+Los arqueólogos excavan aquí desde hace mucho tiempo. | ארכיאולוגים חופרים כאן כבר זמן רב. | tags=story
+Según la Biblia, el rey David vivió aquí. | לפי התנ"ך, דוד המלך חי כאן. | tags=story
+El túnel tiene unos dos mil setecientos años. | למנהרה כאלפיים ושבע מאות שנה. | tags=story
+Se puede caminar por el túnel con agua. | אפשר ללכת במנהרה בתוך המים. | tags=site
+Lleven ropa y calzado cómodos. | הביאו בגדים ונעליים נוחות. | tags=site
+@explain
+Q: איך תגיד שכאן התחילה ירושלים? | Aquí empezó la antigua Jerusalén. | כאן התחילה ירושלים הקדומה.
+Q: איך תגיד שאפשר ללכת במנהרה? | Se puede caminar por el túnel. | אפשר ללכת במנהרה.
+Q: איך תבקש שיבואו עם נעליים נוחות? | Lleven calzado cómodo. | הביאו נעליים נוחות.
+@simplify
+S: La Ciudad de David es la parte más antigua de Jerusalén, y los arqueólogos todavía encuentran aquí objetos de hace miles de años. | עיר דוד היא החלק העתיק ביותר של ירושלים, וארכיאולוגים עדיין מוצאים כאן חפצים בני אלפי שנים. => Es la parte más antigua de la ciudad. | זה החלק העתיק ביותר של העיר.
+S: El túnel del rey Ezequías llevaba el agua de una fuente hasta un estanque dentro de la ciudad. | מנהרת חזקיהו הובילה מים ממעיין אל בריכה בתוך העיר. => El túnel llevaba agua a la ciudad. | המנהרה הובילה מים לעיר.
+
+@topic id=t10 | title=שוק מחנה יהודה | es=El mercado Mahané Yehudá | icon=🍇 | tags=jerusalem,food,culture | blurb=השוק הצבעוני של ירושלים: פירות, תבלינים, לחם וקפה.
+@core
+el mercado | השוק | tags=food
+la fruta | הפרי | tags=food
+la verdura | הירק | tags=food
+las especias | התבלינים | tags=food
+el pan | הלחם | tags=food
+el café | הקפה | tags=food
+la halva | החלווה | tags=food
+probar | לטעום, לנסות | tags=food
+@extra
+Este es el mercado Mahané Yehudá. | זה שוק מחנה יהודה. | tags=site
+Aquí venden fruta, verdura, pan y especias. | כאן מוכרים פירות, ירקות, לחם ותבלינים. | tags=food
+¿Quieren probar la halva? | רוצים לטעום חלווה? | tags=food
+Los viernes hay mucha gente. | בימי שישי יש הרבה אנשים. | tags=site
+Muchas tiendas cierran antes del Shabat. | חנויות רבות נסגרות לפני השבת. | tags=food
+Por la noche hay restaurantes y bares. | בערב יש מסעדות וברים. | tags=food
+@explain
+Q: איך תגיד מה מוכרים בשוק? | Aquí venden fruta y verdura. | כאן מוכרים פירות וירקות.
+Q: איך תציע לאורחים לטעום? | ¿Quieren probar? | רוצים לטעום?
+Q: איך תגיד שבימי שישי השוק עמוס? | Los viernes hay mucha gente. | בימי שישי יש הרבה אנשים.
+@simplify
+S: En el mercado se venden frutas, verduras, pan, especias y dulces, y los viernes, antes del Shabat, está lleno de gente. | בשוק מוכרים פירות, ירקות, לחם, תבלינים וממתקים, ובימי שישי לפני השבת הוא מלא אנשים. => Es un mercado con mucha gente. | זה שוק עם הרבה אנשים.
+S: Si tienen hambre, pueden probar el pan, el café o los dulces que venden en los puestos. | אם אתם רעבים, אפשר לטעום את הלחם, הקפה או הממתקים שמוכרים בדוכנים. => Aquí pueden comer algo rico. | כאן אפשר לאכול משהו טעים.
+
+@topic id=t11 | title=מוזיאון ישראל והיכל הספר | es=El Museo de Israel | icon=🏺 | tags=jerusalem,archaeology,history | blurb=המוזיאון שבו נשמרים מגילות ים המלח ודגם ירושלים.
+@core
+el museo | המוזיאון | tags=site
+los Rollos del Mar Muerto | מגילות ים המלח
+el Santuario del Libro | היכל הספר
+la maqueta | הדגם
+el arte | האמנות
+la arqueología | הארכיאולוגיה
+antiguo | עתיק
+el techo blanco | הגג הלבן
+@extra
+Este es el Museo de Israel. | זה מוזיאון ישראל. | tags=site
+Aquí se guardan los Rollos del Mar Muerto. | כאן שמורות מגילות ים המלח. | tags=story
+Los rollos tienen más de dos mil años. | למגילות יותר משנתיים אלף שנה. | tags=story
+El techo blanco del Santuario tiene una forma especial. | לגג הלבן של היכל הספר צורה מיוחדת. | tags=site
+Esta maqueta muestra Jerusalén hace dos mil años. | הדגם הזה מראה את ירושלים לפני אלפיים שנה. | tags=story
+El museo tiene arte y arqueología. | במוזיאון יש אמנות וארכיאולוגיה. | tags=site
+@explain
+Q: איך תגיד מה שמור כאן? | Aquí se guardan los Rollos del Mar Muerto. | כאן שמורות מגילות ים המלח.
+Q: איך תגיד מה הדגם מראה? | La maqueta muestra Jerusalén antigua. | הדגם מראה את ירושלים העתיקה.
+Q: איך תגיד שהמגילות עתיקות? | Los rollos son muy antiguos. | המגילות עתיקות מאוד.
+@simplify
+S: Los Rollos del Mar Muerto son textos muy antiguos que se encontraron en unas cuevas cerca del Mar Muerto, y hoy se guardan en este museo. | מגילות ים המלח הן טקסטים עתיקים מאוד שנמצאו במערות ליד ים המלח, והיום הן שמורות במוזיאון הזה. => Los rollos antiguos están en este museo. | המגילות העתיקות נמצאות במוזיאון הזה.
+S: La maqueta de Jerusalén permite ver cómo era la ciudad en la época del Segundo Templo. | הדגם של ירושלים מאפשר לראות איך הייתה העיר בתקופת בית שני. => La maqueta muestra la ciudad antigua. | הדגם מראה את העיר העתיקה.
+
+@topic id=t12 | title=יד ושם | es=Yad Vashem | icon=🕯️ | tags=jerusalem,history,judaism,modern | blurb=מוזיאון ומרכז הזיכרון לשואה, מקום לשקט ולכבוד.
+@core
+Yad Vashem | יד ושם
+el Holocausto | השואה
+el museo | המוזיאון
+el recuerdo | הזיכרון
+el silencio | השקט
+la memoria | הזיכרון
+los Justos entre las Naciones | חסידי אומות העולם
+el respeto | הכבוד | tags=respect
+@extra
+Este es Yad Vashem, el museo del Holocausto. | זה יד ושם, מוזיאון השואה. | tags=site
+Aquí recordamos a los seis millones de judíos asesinados. | כאן אנו זוכרים את ששת מיליוני היהודים שנרצחו. | tags=story
+En el Jardín de los Justos honramos a quienes ayudaron. | בגן החסידים אנו מכבדים את מי שעזרו. | tags=story
+Es un lugar de silencio y respeto. | זה מקום של שקט וכבוד. | tags=respect
+La visita lleva varias horas. | הביקור לוקח כמה שעות. | tags=time
+Si quieren, puedo esperarlos aquí. | אם תרצו, אני יכול לחכות לכם כאן. | tags=site
+@explain
+Q: איך תגיד מהו יד ושם? | Es el museo del Holocausto. | זה מוזיאון השואה.
+Q: איך תבקש שקט וכבוד? | Aquí pedimos silencio y respeto. | כאן מבקשים שקט וכבוד.
+Q: איך תציע להמתין לאורחים? | Puedo esperarlos aquí. | אני יכול לחכות לכם כאן.
+@simplify
+S: Yad Vashem es el museo y memorial del Holocausto, donde se recuerda a los seis millones de judíos que fueron asesinados por los nazis. | יד ושם הוא המוזיאון ומרכז הזיכרון לשואה, שבו מזכירים את ששת מיליוני היהודים שנרצחו בידי הנאצים. => Es el museo que recuerda el Holocausto. | זה המוזיאון שמנציח את השואה.
+S: El Jardín de los Justos entre las Naciones honra a las personas que arriesgaron su vida para ayudar a los judíos. | גן חסידי אומות העולם מכבד אנשים שסיכנו את חייהם כדי לעזור ליהודים. => Honra a quienes ayudaron a los judíos. | מכבד את מי שעזרו ליהודים.
+
+@topic id=t13 | title=הרובע היהודי והקרדו | es=El Barrio Judío y el Cardo | icon=🧱 | tags=jerusalem,judaism,sephardic,history | blurb=הרובע היהודי בעיר העתיקה והרחוב הרומי העתיק, הקרדו.
+@core
+el Barrio Judío | הרובע היהודי
+el Cardo | הקרדו | רחוב ראשי בעיר הרומית
+la calle | הרחוב
+la sinagoga | בית הכנסת
+la tienda | החנות
+la escalera | המדרגות
+romano | רומי
+bizantino | ביזנטי
+@extra
+Estamos en el Barrio Judío. | אנחנו ברובע היהודי. | tags=site
+Aquí hay muchas sinagogas antiguas. | כאן יש הרבה בתי כנסת עתיקים. | tags=site
+El Cardo era la calle principal de la Jerusalén romana y bizantina. | הקרדו היה הרחוב הראשי של ירושלים הרומית והביזנטית. | tags=story
+Hoy hay tiendas y galerías en el Cardo. | היום יש בקרדו חנויות וגלריות. | tags=site
+Muchas casas fueron reconstruidas en el siglo veinte. | בתים רבים נבנו מחדש במאה העשרים. | tags=story
+Hay varias sinagogas sefardíes en el barrio. | יש כמה בתי כנסת ספרדיים ברובע. | tags=sephardic
+@explain
+Q: איך תגיד שכאן הרובע היהודי? | Estamos en el Barrio Judío. | אנחנו ברובע היהודי.
+Q: איך תגיד מה היה הקרדו? | El Cardo era una calle romana. | הקרדו היה רחוב רומי.
+Q: איך תגיד שיש כאן חנויות? | Hoy hay tiendas en el Cardo. | היום יש חנויות בקרדו.
+@simplify
+S: El Cardo era la calle principal de la ciudad en la época romana y bizantina, y hoy es una calle con columnas antiguas, tiendas y galerías. | הקרדו היה הרחוב הראשי של העיר בתקופה הרומית והביזנטית, והיום הוא רחוב עם עמודים עתיקים, חנויות וגלריות. => El Cardo era una calle romana. | הקרדו היה רחוב רומי.
+S: En el Barrio Judío hay sinagogas de diferentes comunidades, entre ellas algunas sinagogas sefardíes muy antiguas. | ברובע היהודי יש בתי כנסת של קהילות שונות, ביניהן כמה בתי כנסת ספרדיים עתיקים מאוד. => Hay sinagogas antiguas en el barrio. | יש בתי כנסת עתיקים ברובע.

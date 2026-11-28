@@ -1,0 +1,299 @@
+# Vocabulary banks, part B.
+@bank id=b13 | title=קניות וכסף | es=Compras y dinero | icon=🛍️ | kw=קניות,כסף,מחיר,שקל,כרטיס אשראי,הנחה,compras,dinero,precio,שוק,מזכרות,קבלה
+el dinero | הכסף
+el precio | המחיר
+el shekel | השקל
+los dólares | הדולרים
+el efectivo | מזומן
+la tarjeta de crédito | כרטיס האשראי
+el recibo | הקבלה
+el descuento | ההנחה
+el cambio | העודף (וגם: החלפת כסף)
+caro | יקר
+barato | זול
+el regalo | המתנה
+el recuerdo | המזכרת (וגם: הזיכרון)
+la joyería | חנות התכשיטים
+¿Cuánto cuesta? | כמה זה עולה? | tags=num
+Es muy caro. | זה יקר מאוד. | tags=num
+¿Aceptan tarjeta? | מקבלים כרטיס אשראי? | tags=num
+Se puede pagar en efectivo. | אפשר לשלם במזומן. | tags=num
+Aquí se puede regatear. | כאן אפשר להתמקח. | regatear = להתמקח, נהוג בשוק
+¿Quiere comprar recuerdos? | רוצים לקנות מזכרות? | tags=site
+Es un buen precio. | זה מחיר טוב. | tags=num
+
+@bank id=b14 | title=זמן, ימים וחודשים | es=Días, meses y horas | icon=📅 | kw=זמן,יום,ימים,שבוע,חודש,שעה,מחר,היום,días,semana,hora,לוח שנה,תאריך
+hoy | היום
+mañana | מחר | por la mañana = בבוקר
+ayer | אתמול
+ahora | עכשיו
+después | אחר כך
+antes | לפני כן
+la semana | השבוע
+el mes | החודש
+el año | השנה
+el lunes | יום שני
+el martes | יום שלישי
+el miércoles | יום רביעי
+el jueves | יום חמישי
+el viernes | יום שישי
+el sábado | שבת | בספרדית השבוע מתחיל ביום שני
+el domingo | יום ראשון
+el fin de semana | סוף השבוע
+por la mañana | בבוקר
+por la tarde | אחר הצהריים
+por la noche | בלילה, בערב
+el mediodía | הצהריים (12:00)
+enero | ינואר
+abril | אפריל
+septiembre | ספטמבר
+diciembre | דצמבר
+¿Qué hora es? | מה השעה? | tags=time
+Son las tres. | השעה שלוש. | tags=time
+Es la una. | השעה אחת. | ביחיד: es la una, ברבים: son las dos
+En una hora. | בעוד שעה. | tags=time
+El viernes por la tarde empieza el Shabat. | ביום שישי אחר הצהריים מתחילה השבת. | tags=time,respect
+
+@bank id=b15 | title=פעלים חשובים | es=Verbos útiles | icon=⚡ | kw=פעלים,פעולה,ללכת,לבוא,לראות,verbos,לרצות,לאכול,לשתות,לקנות
+ir | ללכת, לנסוע
+venir | לבוא
+ver | לראות
+mirar | להסתכל
+comer | לאכול
+beber | לשתות | ברוב אמריקה הלטינית גם tomar
+querer | לרצות
+poder | יכול, להיות מסוגל
+tener | שיש לי (להחזיק)
+hacer | לעשות
+decir | לומר
+saber | לדעת (עובדה)
+conocer | להכיר (מקום, אדם)
+llegar | להגיע
+salir | לצאת
+esperar | לחכות (וגם: לקוות)
+ayudar | לעזור
+buscar | לחפש
+comprar | לקנות
+pagar | לשלם
+visitar | לבקר
+caminar | ללכת ברגל
+subir | לעלות
+bajar | לרדת
+abrir | לפתוח
+cerrar | לסגור
+empezar | להתחיל
+terminar | לסיים
+descansar | לנוח
+entender | להבין
+Vamos a caminar un poco. | נלך קצת ברגל. | tags=site
+¿Puedo ayudarle? | אפשר לעזור לך? | tags=fix
+No entiendo, más despacio, por favor. | אני לא מבין, יותר לאט בבקשה. | tags=fix
+Quiero mostrarles algo especial. | אני רוצה להראות לכם משהו מיוחד. | tags=site,story
+
+@bank id=b16 | title=תארים ותיאורים | es=Cómo es | icon=✨ | kw=תיאור,תארים,יפה,גדול,קטן,ישן,חדש,descripción,עתיק,קרוב,רחוק
+bonito | יפה | גם lindo באמריקה הלטינית
+hermoso | יפהפה
+antiguo | עתיק
+viejo | ישן, זקן
+nuevo | חדש
+moderno | מודרני
+famoso | מפורסם
+importante | חשוב
+especial | מיוחד
+interesante | מעניין
+tranquilo | שקט, רגוע
+lleno de gente | מלא אנשים
+abierto | פתוח
+cerrado | סגור
+cerca | קרוב
+lejos | רחוק
+fácil | קל
+difícil | קשה
+caliente | חם (חפץ, אוכל) | למזג אוויר: hace calor
+frío | קר
+largo | ארוך
+corto | קצר
+Es un lugar muy antiguo. | זה מקום עתיק מאוד. | tags=site,story
+Hoy está lleno de gente. | היום מלא אנשים. | tags=site
+Está cerca, a cinco minutos. | זה קרוב, חמש דקות. | tags=road
+
+@bank id=b17 | title=רגשות ותגובות | es=Emociones y reacciones | icon=😊 | kw=רגשות,תגובה,שמח,עייף,מעולה,emociones,הרגשה,מעניין,יפה
+contento | שמח, מרוצה
+feliz | מאושר
+cansado | עייף
+emocionado | נרגש
+sorprendido | מופתע
+preocupado | מודאג
+tranquilo, no pasa nada | רגוע, אין בעיה
+¡Qué bonito! | כמה יפה!
+¡Qué interesante! | כמה מעניין!
+¡Increíble! | מדהים!
+¡Qué bien! | איזה יופי!
+¡Claro que sí! | בטח, בוודאי! | tags=talk
+¡Qué pena! | חבל!
+¡Felicidades! | מזל טוב! | גם ליום הולדת וגם לאירוע שמח
+¡Buen provecho! | בתיאבון! | tags=food
+¡Salud! | לחיים! (וגם: לבריאות, אחרי עיטוש)
+¿Están cansados? | אתם עייפים? | tags=talk
+Estoy muy contento de conocerlos. | אני מאוד שמח להכיר אתכם. | tags=greet,talk
+Me alegra mucho. | זה משמח אותי מאוד. | tags=talk
+
+@bank id=b18 | title=טבע ונוף | es=Naturaleza y paisaje | icon=🏜️ | kw=טבע,נוף,מדבר,הר,ים,נחל,עץ,naturaleza,paisaje,שקיעה,מעיין,גליל,נגב
+la naturaleza | הטבע
+el paisaje | הנוף
+la vista | התצפית, הנוף
+el desierto | המדבר
+la montaña | ההר
+el monte | ההר (בשמות: Monte de los Olivos)
+el valle | העמק
+el mar | הים
+el lago | האגם
+el río | הנהר
+el arroyo | הנחל
+el manantial | המעיין
+la cascada | המפל
+la playa | החוף
+la arena | החול
+la piedra | האבן
+el árbol | העץ
+el olivo | עץ הזית
+la palmera | עץ הדקל
+la flor | הפרח
+la puesta de sol | השקיעה
+el amanecer | הזריחה
+el cráter | המכתש
+Desde aquí hay una vista muy bonita. | מכאן יש נוף יפה מאוד. | tags=site
+El desierto es muy grande y tranquilo. | המדבר גדול ושקט מאוד. | tags=site
+Vamos a ver la puesta de sol. | נראה את השקיעה. | tags=site
+
+@bank id=b19 | title=בנייה וארכיאולוגיה | es=Arquitectura y arqueología | icon=🏛️ | kw=ארכיאולוגיה,חפירות,חומה,שער,מגדל,כיפה,עמוד,arqueología,מבנה,עתיקות,מערה,קבר,מבצר,פסיפס
+el muro | החומה, הקיר
+la muralla | חומת העיר
+la puerta | השער (וגם: הדלת) | שער שכם: la Puerta de Damasco
+la torre | המגדל
+la cúpula | הכיפה
+el arco | הקשת
+la columna | העמוד
+las escaleras | המדרגות
+las ruinas | ההריסות, השרידים
+la excavación | החפירה (הארכיאולוגית)
+el mosaico | הפסיפס
+la cueva | המערה
+la tumba | הקבר
+la fortaleza | המבצר
+el palacio | הארמון
+el patio | החצר
+el túnel antiguo | המנהרה העתיקה
+la piedra antigua | האבן העתיקה
+el arqueólogo | הארכיאולוג
+Aquí encontraron un mosaico muy antiguo. | כאן מצאו פסיפס עתיק מאוד. | tags=site,story
+Estas piedras tienen dos mil años. | לאבנים האלה אלפיים שנה. | tags=story
+Cuidado con las escaleras. | זהירות במדרגות. | tags=site
+
+@bank id=b20 | title=דת ומסורת | es=Religión y tradición | icon=🕯️ | kw=דת,תפילה,קדוש,מסורת,חג,כנסייה,בית כנסת,מסגד,religión,fe,צליינים,כומר,רב,אמונה
+la religión | הדת
+la fe | האמונה
+la oración | התפילה
+rezar | להתפלל
+sagrado | קדוש
+santo | קדוש (בשמות: el Santo Sepulcro)
+el peregrino | הצליין
+la peregrinación | העלייה לרגל
+la tradición | המסורת
+la fiesta | החג (וגם: המסיבה)
+la vela | הנר
+la bendición | הברכה
+la iglesia | הכנסייה
+la sinagoga | בית הכנסת
+la mezquita | המסגד
+el monasterio | המנזר
+el sacerdote | הכומר
+el rabino | הרב
+el imán | האימאם
+el monje | הנזיר
+la Biblia | התנ״ך, הביבליה | לנוצרים כוללת גם את הברית החדשה
+el Evangelio | הבשורה (הברית החדשה)
+el Corán | הקוראן
+la Torá | התורה
+Es un lugar de oración. | זה מקום תפילה. | tags=site,respect
+Aquí rezan judíos de todo el mundo. | כאן מתפללים יהודים מכל העולם. | tags=site,story
+Por favor, silencio dentro de la iglesia. | בבקשה, שקט בתוך הכנסייה. | tags=respect
+
+@bank id=b21 | title=היסטוריה ותקופות | es=Historia y épocas | icon=📜 | kw=היסטוריה,תקופה,מלך,אימפריה,מלחמה,שנה,מאה,historia,רומאים,צלבנים,עות׳מאנים,עתיק,בית שני
+la historia | ההיסטוריה
+la época | התקופה
+el siglo | המאה (100 שנה)
+antes de Cristo | לפני הספירה
+después de Cristo | לספירה
+el rey | המלך
+la reina | המלכה
+el reino | הממלכה
+el imperio | האימפריה
+la guerra | המלחמה
+la paz | השלום
+los romanos | הרומאים
+los cruzados | הצלבנים
+los otomanos | העות׳מאנים
+los británicos | הבריטים
+el Templo | בית המקדש
+el Segundo Templo | בית המקדש השני
+el rey David | דוד המלך
+el rey Salomón | שלמה המלך
+la independencia | העצמאות
+hace dos mil años | לפני אלפיים שנה | tags=story
+Esta muralla es de la época otomana. | החומה הזאת מהתקופה העות׳מאנית. | tags=story
+Los romanos destruyeron el Templo. | הרומאים החריבו את בית המקדש. | tags=story
+El Estado de Israel nació en 1948. | מדינת ישראל קמה ב-1948. | tags=story
+
+@bank id=b22 | title=בטיחות וחירום | es=Seguridad y emergencias | icon=🚑 | kw=חירום,עזרה,משטרה,אמבולנס,בית חולים,אבוד,emergencia,ayuda,זהירות,סכנה,פציעה
+¡Ayuda! | הצילו! עזרה!
+¡Cuidado! | זהירות!
+la emergencia | מקרה החירום
+la ambulancia | האמבולנס
+el accidente | התאונה
+la herida | הפצע
+perdido | אבוד, הלך לאיבוד
+peligroso | מסוכן
+seguro | בטוח
+No se preocupe. | אל תדאג. | tags=fix
+Todo está bien. | הכול בסדר. | tags=fix
+Voy a llamar a una ambulancia. | אני אזמין אמבולנס.
+Quédese aquí, vuelvo enseguida. | חכה כאן, אני חוזר מיד.
+¿Está bien? | אתה בסדר?
+Es seguro, no hay problema. | זה בטוח, אין בעיה. | tags=fix
+Si se pierden, llámenme. | אם אתם הולכים לאיבוד, תתקשרו אליי. | tags=site
+
+@bank id=b23 | title=טלפון, תמונות ותקשורת | es=Teléfono y fotos | icon=📱 | kw=טלפון,תמונה,צילום,מפה,הודעה,אינטרנט,foto,teléfono,סוללה,מטען,וואטסאפ
+el teléfono | הטלפון
+la foto | התמונה
+el mensaje | ההודעה
+la llamada | שיחת הטלפון
+la batería | הסוללה
+el mapa | המפה
+la dirección | הכתובת (וגם: הכיוון)
+la contraseña | הסיסמה
+la red | הרשת
+¿Le tomo una foto? | לצלם אותך? | tags=site
+¿Una foto de los dos? | תמונה של שניכם? | tags=site
+Aquí no se permiten fotos. | כאן אסור לצלם. | tags=respect
+Le mando un mensaje. | אני אשלח לך הודעה. | tags=time
+¿Necesita cargar el celular? | אתה צריך להטעין את הטלפון? | tags=road
+Tengo un cargador en el carro. | יש לי מטען ברכב. | tags=road
+
+@bank id=b24 | title=חיות | es=Animales | icon=🐪 | kw=חיות,בעלי חיים,גמל,ציפור,animales,חתול,כלב,יעל
+el animal | החיה
+el camello | הגמל
+el burro | החמור
+el caballo | הסוס
+la cabra | העז
+la oveja | הכבשה
+el gato | החתול
+el perro | הכלב
+el pájaro | הציפור
+el pez | הדג (חי) | דג כאוכל: el pescado
+la cabra montés | היעל
+el zorro | השועל
+la paloma | היונה
+En el desierto hay camellos. | במדבר יש גמלים. | tags=site
+En Ein Guedi hay cabras monteses. | בעין גדי יש יעלים. | tags=site
+Millones de pájaros pasan por Israel. | מיליוני ציפורים עוברות דרך ישראל. | tags=story

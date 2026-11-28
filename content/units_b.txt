@@ -1,0 +1,282 @@
+# Units u4-u7 (agent B)
+@unit id=u4 | title=מספרים, כסף וזמן | es=Números, dinero y hora | icon=🔢 | desc=מספרים, מחירים, שעות וימי השבוע – הבסיס לכל שיחה עם לקוח.
+@lesson id=u4l1 | title=מספרים 0–10 | goal=בסוף השיעור תדע לספור מאפס עד עשר ולומר כמה אנשים יש ברכב | intro=מספרים הם הכלי הכי שימושי בנהיגה. נתחיל מאפס עד עשר ונסיים בשני משפטים קצרים.
+cero | אפס | tags=num
+uno | אחד | tags=num
+dos | שניים | tags=num
+tres | שלושה | tags=num
+cuatro | ארבעה | ה-u ב-cuatro נשמעת כמו "ו" קצרה: קְוַטרו | tags=num
+cinco | חמישה | tags=num
+seis | שישה | tags=num
+siete | שבעה | tags=num
+ocho | שמונה | הצירוף ch נהגה כמו צ': אוֹצ'ו | tags=num
+nueve | תשעה | tags=num
+diez | עשרה | tags=num
+Somos cuatro | אנחנו ארבעה | tags=num,talk
+Son tres personas | הם שלושה אנשים | tags=num,talk
+@homework
+- ספור בקול מאפס עד עשר שלוש פעמים, בלי להסתכל.
+- בנסיעה הבאה ספור בספרדית את מספר הנוסעים ברכב.
+- קרא בספרדית את מספרי הלוחיות של שלוש מכוניות שאתה רואה.
+@lesson id=u4l2 | title=11 עד 100 | goal=בסוף השיעור תדע לומר מספרים עד מאה, למחירים ולגילאים | intro=אחרי עשר באים המספרים המיוחדים 11–15, ואחר כך העשרות. הם יעזרו לך במחירים ובגילאים.
+once | אחד עשר | tags=num
+doce | שנים עשר | tags=num
+quince | חמישה עשר | tags=num
+veinte | עשרים | tags=num
+treinta | שלושים | tags=num
+cuarenta | ארבעים | tags=num
+cincuenta | חמישים | tags=num
+sesenta | שישים | tags=num
+setenta | שבעים | tags=num
+ochenta | שמונים | tags=num
+noventa | תשעים | tags=num
+cien | מאה | tags=num
+veintiuno | עשרים ואחד | מעשרים עד תשעה ועשרים כותבים מילה אחת: veintidós, veintitrés. מ-31 כותבים בנפרד: treinta y uno | tags=num
+Tengo cuarenta y cinco años | אני בן ארבעים וחמש | tags=num
+@homework
+- אמור בקול את העשרות מעשרים עד מאה, בסדר עולה ויורד.
+- בחר שלושה מספרים בין 20 ל-99 ואמור אותם בספרדית.
+- שאל את עצמך בקול בספרדית מה גילו של חבר, וענה במספר.
+@lesson id=u4l3 | title=מחירים וכסף | goal=בסוף השיעור תדע לשאול ולומר מחיר ולשאול איך משלמים | intro=מאות ואלפים, ומשפטים שתשמע ותגיד על כסף. לא נדבר על תעריפים, רק על המילים.
+doscientos | מאתיים | tags=num
+quinientos | חמש מאות | tags=num
+mil | אלף | tags=num
+¿Cuánto cuesta? | כמה זה עולה? | tags=num
+Cuesta cien dólares | זה עולה מאה דולר | tags=num
+Son cien euros | זה מאה אירו | tags=num
+Es gratis | זה בחינם | tags=num
+El precio es mil | המחיר הוא אלף | tags=num
+efectivo | מזומן | tags=num
+tarjeta | כרטיס אשראי | tags=num
+¿Efectivo o tarjeta? | מזומן או כרטיס? | tags=num
+@homework
+- אמור בקול "cien, doscientos, quinientos, mil" חמש פעמים.
+- בחר חפץ ברכב או בבית וצור משפט: "Cuesta ... dólares".
+- בפעם הבאה שתשלם על משהו, שאל את עצמך בספרדית "¿Efectivo o tarjeta?".
+@lesson id=u4l4 | title=שעה וימים | goal=בסוף השיעור תדע לשאול מהי השעה, לקבוע שעה ולומר את ימי השבוע | intro=שעות וימים חשובים לתיאום סיורים. נלמד לשאול, לענות ולקבוע.
+¿Qué hora es? | מה השעה? | tags=time
+Es la una | השעה אחת | עם אחת אומרים "es la", מכל השאר "son las" | tags=time
+Son las dos | השעה שתיים | tags=time
+A las nueve | בתשע | tags=time
+y media | וחצי | tags=time
+y cuarto | ורבע | tags=time
+hoy | היום | tags=time
+mañana | מחר | אותה מילה גם אומרת "בוקר" | tags=time
+ayer | אתמול | tags=time
+lunes | יום שני | tags=time
+martes | יום שלישי | tags=time
+miércoles | יום רביעי | tags=time
+jueves | יום חמישי | tags=time
+viernes | יום שישי | tags=time
+sábado | שבת | בספרדית sábado הוא יום השבת. את המילה "Shabat" היהודית לא כל אחד מכיר, ולכן אפשר להסביר | tags=time
+domingo | יום ראשון | tags=time
+Mañana a las nueve y media | מחר בתשע וחצי | tags=time
+@homework
+- אמור בקול את שבעת ימי השבוע בסדר, מ-lunes עד domingo.
+- הסתכל בשעון ואמור "Son las ..." בספרדית שלוש פעמים ביום.
+- תאם בקול סיור דמיוני: "Mañana a las nueve".
+@dialog id=u4d1 | title=קובעים שעה ומחיר | situation=לקוחות שואלים מתי נפגשים וכמה זה עולה
+T: Buenos días. ¿A qué hora salimos mañana? | בוקר טוב. באיזו שעה יוצאים מחר?
+D: Mañana a las nueve y media. | מחר בתשע וחצי.
+T: Perfecto. ¿Cuánto cuesta el viaje? | מצוין. כמה עולה הנסיעה?
+D: Cuesta cien dólares. | זה עולה מאה דולר.
+T: ¿Podemos pagar con tarjeta? | אפשר לשלם בכרטיס?
+D: Sí, efectivo o tarjeta. | כן, מזומן או כרטיס.
+@unit id=u5 | title=במונית | es=En el taxi | icon=🚕 | desc=המילים והמשפטים שאתה אומר לאורחים כשהם עולים לרכב.
+@lesson id=u5l1 | title=הרכב וחפצים | goal=בסוף השיעור תדע לקרוא בשם לרכב ולחפצים שבתוכו | intro=נתחיל במילים: הרכב, המזוודה, החגורה ועוד. זה מה שהאורחים רואים ברגע שהם עולים.
+el coche | המכונית | באמריקה הלטינית אומרים לרוב el auto או el carro (קולומביה, מקסיקו ועוד). בספרד אומרים coche | tags=road
+el auto | הרכב | נפוץ בארגנטינה, צ'ילה ופרו | tags=road
+el carro | המכונית | נפוץ בקולומביה ובמקסיקו | tags=road
+la maleta | המזוודה | בארגנטינה אומרים גם la valija | tags=road
+el maletero | תא המטען | tags=road
+el cinturón de seguridad | חגורת הבטיחות | tags=road
+el aire acondicionado | המזגן | tags=road
+la puerta | הדלת | tags=road
+la ventana | החלון | tags=road
+el agua | המים | אף שהמילה נקבה, אומרים el agua. אבל: el agua fría | tags=road,food
+Este es mi coche | זו המכונית שלי | tags=road
+@homework
+- הצבע על חמישה חפצים ברכב ואמור את שמם בספרדית.
+- אמור "el coche, el auto, el carro" שלוש פעמים ושים לב להבדל.
+- אמור בקול משפט: "El aire acondicionado está aquí".
+@lesson id=u5l2 | title=בקשות מנומסות | goal=בסוף השיעור תדע לבקש מאורחים בנימוס ולשאול אם נוח להם | intro=כאן הצורה היא usted לאדם אחד ו-ustedes לקבוצה. משפטים קצרים שאתה תגיד בכל נסיעה.
+Suba, por favor | תעלה, בבקשה | tags=road,greet
+Abróchese el cinturón | חגור את החגורה | לקבוצה: Abróchense el cinturón | tags=road
+Cuidado con la puerta | זהירות עם הדלת | tags=road
+Pueden dejar las maletas aquí | אתם יכולים להניח את המזוודות כאן | tags=road
+¿Están cómodos? | האם נוח לכם? | tags=road,talk
+¿Tienen frío o calor? | קר לכם או חם? | tags=road,talk
+¿Abro la ventana? | לפתוח את החלון? | tags=road
+¿Quieren agua? | רוצים מים? | tags=road,food
+Siéntense, por favor | שבו, בבקשה | tags=road
+@homework
+- אמור "Suba, por favor" בקול כשאתה פותח דלת, גם כשאין איש.
+- שאל את הלקוח הבא "¿Están cómodos?" ובדוק את התגובה.
+- תרגל "¿Tienen frío o calor?" שלוש פעמים לפני הנסיעה.
+@lesson id=u5l3 | title=נוסעים למקומות | goal=בסוף השיעור תדע לומר לאן נוסעים, לשאול לאן ולהגיד שתחכה | intro=עכשיו נלמד לומר לאן אתה לוקח אותם ומתי תגיע.
+¿A dónde vamos? | לאן נוסעים? | tags=road
+Vamos al hotel | אנחנו נוסעים למלון | tags=road,hotel
+¿A qué hotel? | לאיזה מלון? | tags=road,hotel
+el aeropuerto | שדה התעופה | tags=road
+la estación | התחנה | tags=road
+Voy a llevarlos al hotel | אני אקח אתכם למלון | tags=road,hotel
+Llegamos en diez minutos | נגיע בעוד עשר דקות | tags=road,time
+Espero aquí | אני מחכה כאן | tags=road
+Los espero | אני מחכה לכם | tags=road
+@homework
+- אמור "¿A dónde vamos?" בכל פעם שאתה מתניע את הרכב השבוע.
+- בחר שלושה מקומות בעיר ואמור "Vamos a..." עם כל אחד.
+- אמור "Llegamos en diez minutos" במקום משפט עברי אחד ביום.
+@lesson id=u5l4 | title=תנועה ומרחק | goal=בסוף השיעור תדע לדבר על תנועה, מרחק וזמן נסיעה | intro=כמו תמיד בירושלים: תנועה, מרחק וזמן. אלה המשפטים ששואלים אותך הכי הרבה.
+Hay mucho tráfico | יש הרבה תנועה | tags=road
+Es un viaje corto | זו נסיעה קצרה | tags=road
+Es un viaje largo | זו נסיעה ארוכה | tags=road
+Está cerca | זה קרוב | tags=road
+Está lejos | זה רחוק | tags=road
+¿Cuánto tiempo? | כמה זמן? | tags=road,time
+Quince minutos | רבע שעה | tags=road,time
+estacionar | לחנות | בספרד אומרים aparcar | tags=road
+Un momento, por favor | רגע, בבקשה | tags=road,fix
+Ya llegamos | כבר הגענו | tags=road
+@homework
+- אמור "Hay mucho tráfico" בפעם הבאה שאתה תקוע בפקק.
+- אמור "Está cerca" או "Está lejos" על שלושה מקומות בעיר.
+- שאל "¿Cuánto tiempo?" ובחר בספרדית מספר דקות לתשובה.
+@dialog id=u5d1 | title=עולים לרכב | situation=קבוצת אורחים עולה למונית בדרך למלון
+T: Buenos días. ¿Es usted nuestro conductor? | בוקר טוב. אתה הנהג שלנו?
+D: Sí. Suba, por favor. | כן. תעלו, בבקשה.
+T: Gracias. ¿Dónde dejamos las maletas? | תודה. איפה נשים את המזוודות?
+D: Pueden dejarlas en el maletero. | אפשר להניח אותן בתא המטען.
+T: ¿Está lejos el hotel? | המלון רחוק?
+D: No, llegamos en diez minutos. | לא, נגיע בעוד עשר דקות.
+T: Perfecto. Gracias. | מצוין. תודה.
+D: Abróchense el cinturón, por favor. | חגרו את החגורה, בבקשה.
+@unit id=u6 | title=תוכנית ודרכים | es=Plan y direcciones | icon=🧭 | desc=להסביר לאן הולכים, מה התוכנית ואיפה נפגשים.
+@lesson id=u6l1 | title=כיוונים | goal=בסוף השיעור תדע לתת הוראות כיוון פשוטות | intro=ימינה, שמאלה, ישר. עם המילים האלה תסביר לאורחים לאן ללכת.
+a la derecha | ימינה | tags=road
+a la izquierda | שמאלה | tags=road
+todo recto | ישר | בכמה מדינות אומרים todo derecho | tags=road
+aquí | כאן | tags=road
+allí | שם | tags=road
+cerca | קרוב | tags=road
+lejos | רחוק | tags=road
+al lado de | ליד | tags=road
+enfrente de | מול | tags=road
+la calle | הרחוב | tags=road
+la esquina | הפינה | tags=road
+Todo recto y a la derecha | ישר ואז ימינה | tags=road
+@homework
+- בדרך הביתה אמור בקול "a la derecha" או "a la izquierda" לפני כל פנייה.
+- אמור "al lado de" ו-"enfrente de" על שני דברים בחדר.
+- תאר בספרדית את הדרך מהבית אליך לקרוב: "Todo recto y a la derecha".
+@lesson id=u6l2 | title=תוכנית היום | goal=בסוף השיעור תדע להציג לאורחים את תוכנית היום | intro=הצגת תוכנית ברורה מעלה את האמון בך. נתחיל במילות סדר ובשאלה אם זה מתאים להם.
+Hoy vamos a... | היום נלך ל... | tags=time
+Primero | קודם | tags=time
+Después | אחר כך | tags=time
+Luego | אחרי זה | tags=time
+Al final | בסוף | tags=time
+¿Les parece bien? | זה מתאים לכם? | tags=time,talk
+Tenemos tiempo | יש לנו זמן | tags=time
+No hay prisa | אין לחץ | tags=time
+¿Están listos? | אתם מוכנים? | tags=time
+Mañana a las nueve | מחר בתשע | tags=time
+Primero el hotel, después el museo | קודם המלון, אחר כך המוזיאון | tags=time
+@homework
+- אמור בקול תוכנית של יום: "Primero..., después..., al final...".
+- שאל "¿Les parece bien?" בכל פעם שאתה מציע משהו, אפילו לעצמך.
+- אמור "No hay prisa" לפני כל פנייה בנסיעה הבאה.
+@lesson id=u6l3 | title=בכניסה לאתר | goal=בסוף השיעור תדע להסביר מה קורה בכניסה לאתר ואיפה נפגשים | intro=כניסה, תור, בידוק ושעות פתיחה. ומשפטים כדי לתאם עם אורחים מתי חוזרים.
+la entrada | הכניסה | וגם הכרטיס בספרד. באמריקה הלטינית הכרטיס הוא el boleto | tags=site
+la fila | התור | tags=site
+la seguridad | הביטחון | tags=site
+el horario | שעות הפעילות | tags=site,time
+abierto | פתוח | tags=site
+cerrado | סגור | tags=site
+el boleto | הכרטיס | באמריקה הלטינית boleto, בספרד entrada | tags=site
+el guía | המדריך | tags=site
+Los espero aquí | אני מחכה לכם כאן | tags=site
+Tienen una hora | יש לכם שעה | tags=site,time
+Nos vemos en el coche | ניפגש ברכב | tags=site,time
+@homework
+- בפעם הבאה שאתה ליד אתר אמור "la entrada" ו-"la fila" בקול.
+- תרגל בקול "Los espero aquí. Tienen una hora".
+- אמור "abierto" או "cerrado" על שלושה בתי עסק בדרך.
+@dialog id=u6d1 | title=תוכנית ליום הסיור | situation=אתה מציג תוכנית ליום מלא לאורחים
+T: Buenos días. ¿Qué vamos a hacer hoy? | בוקר טוב. מה נעשה היום?
+D: Primero vamos al museo. | קודם נלך למוזיאון.
+T: ¿Y después? | ואחר כך?
+D: Después comemos y luego visitamos la Ciudad Vieja. | אחר כך נאכל ואז נבקר בעיר העתיקה.
+T: ¿Cuánto tiempo tenemos en el museo? | כמה זמן יש לנו במוזיאון?
+D: Tienen una hora. Los espero aquí. | יש לכם שעה. אני מחכה לכם כאן.
+@unit id=u7 | title=מתארים מה רואים | es=Describir lo que vemos | icon=👀 | desc=לתאר לאורחים בניינים, צבעים, נוף ומזג אוויר.
+@lesson id=u7l1 | title=תארים | goal=בסוף השיעור תדע לתאר דברים במילה אחת ובמשפט קצר | intro=תארים הם הדרך המהירה ביותר לתאר אתר. הם משתנים לפי מין ומספר.
+grande | גדול | אותו דבר בזכר ובנקבה | tags=site
+pequeño | קטן | נקבה: pequeña | tags=site
+antiguo | עתיק | נקבה: antigua, רבים: antiguos, antiguas | tags=site
+nuevo | חדש | נקבה: nueva | tags=site
+hermoso | יפהפה | נקבה: hermosa | tags=site
+famoso | מפורסם | נקבה: famosa | tags=site
+sagrado | קדוש | נקבה: sagrada | tags=site,story
+importante | חשוב | אותו דבר בזכר ובנקבה | tags=site
+La ciudad es antigua | העיר עתיקה | tags=site
+El museo es famoso | המוזיאון מפורסם | tags=site
+@homework
+- בחר שלושה אתרים בירושלים ותאר כל אחד במילה אחת בספרדית.
+- אמור "es antiguo" וגם "es antigua" והסבר לעצמך למה.
+- תאר את הרכב שלך בשני תארים.
+@lesson id=u7l2 | title=מצביעים על דברים | goal=בסוף השיעור תדע להפנות את תשומת הלב של האורחים למה שרואים | intro=משפטים קצרים להצביע ולומר מה זה. שימוש בהם משמש בכל סיור.
+Esto es... | זה... | tags=site
+Aquí está... | כאן נמצא... | tags=site
+Mire a la derecha | תסתכלו ימינה | tags=site,road
+Hay... | יש... | tags=site
+¿Ven aquella torre? | רואים את המגדל ההוא? | tags=site
+este | זה, הזה | לזכר. לנקבה: esta | tags=site
+ese | ההוא | לזכר. לנקבה: esa | tags=site
+Este es el museo | זה המוזיאון | tags=site
+Esta es la plaza | זו הכיכר | tags=site
+Hay una torre muy antigua | יש מגדל עתיק מאוד | tags=site
+@homework
+- אמור "Mire a la derecha" ו-"Mire a la izquierda" בפעם הבאה שאתה מצביע על משהו.
+- הצבע על שלושה חפצים ואמור "Este es...", "Esta es...".
+- אמור "¿Ven aquella torre?" כשאתה רואה מגדל.
+@lesson id=u7l3 | title=בניינים וצבעים | goal=בסוף השיעור תדע לתאר בניין, חומר וצבע | intro=חלקי בניין, חומרים וצבעים. בהם מתארים את מה שהאורחים רואים.
+la torre | המגדל | tags=site
+el muro | החומה | tags=site
+la cúpula | הכיפה | tags=site
+el techo | הגג | tags=site
+la plaza | הכיכר | tags=site
+la piedra | האבן | tags=site
+el oro | הזהב | tags=site
+dorado | מוזהב | נקבה: dorada | tags=site
+blanco | לבן | נקבה: blanca | tags=site
+azul | כחול | אותו דבר בזכר ובנקבה | tags=site
+La cúpula es dorada | הכיפה מוזהבת | tags=site
+El muro es de piedra | החומה עשויה אבן | tags=site
+@homework
+- אמור שלושה צבעים ברכב או בסביבה: "blanco", "azul", "dorado".
+- תאר בניין שאתה מכיר: "La torre es...".
+- אמור "es de piedra" על שלושה בניינים.
+@lesson id=u7l4 | title=נוף ומזג אוויר | goal=בסוף השיעור תדע לתאר נוף ולהגיד איך מזג האוויר | intro=המדבר, הים, ההרים ומזג האוויר. אלה הדברים שהאורחים אוהבים לשמוע עליהם.
+el desierto | המדבר | tags=site
+el mar | הים | tags=site
+la montaña | ההר | tags=site
+el valle | העמק | tags=site
+el río | הנהר | tags=site
+el lago | האגם | tags=site
+el cielo | השמיים | tags=site
+el sol | השמש | tags=site
+Hace calor | חם | tags=talk
+Hace frío | קר | tags=talk
+Hace viento | יש רוח | tags=talk
+Hay sol | יש שמש | tags=talk
+@homework
+- אמור "Hace calor" או "Hace frío" כל בוקר לפי מזג האוויר.
+- תאר בספרדית את הנוף שאתה רואה מהחלון: "Hay una montaña".
+- אמור את ארבע המילים el desierto, el mar, el valle, el cielo.
+@dialog id=u7d1 | title=מה רואים מהחלון | situation=אורחים שואלים על מה שהם רואים בדרך
+T: ¿Qué es eso a la derecha? | מה זה שם בצד ימין?
+D: Es la Ciudad Vieja. Es muy antigua. | זו העיר העתיקה. היא עתיקה מאוד.
+T: ¿Y aquella torre? | ומה המגדל ההוא?
+D: Es una torre famosa. Mire, la cúpula es dorada. | זה מגדל מפורסם. תראו, הכיפה מוזהבת.
+T: Qué hermoso. Hace mucho sol hoy. | איזה יפה. יש הרבה שמש היום.
+D: Sí, hace calor, pero hay viento. | כן, חם, אבל יש רוח.

@@ -1,0 +1,248 @@
+@unit id=u8 | title=שיחת חולין עם האורחים | es=Conversar con los huéspedes | icon=💬 | desc=שאלות, רגשות, משפחה ומזג אוויר – הדרך ליצור חברות בנסיעה.
+@lesson id=u8l1 | title=שאלות על הטיול | goal=בסוף השיעור תדע לשאול אורחים על הנסיעה שלהם | intro=שיחה טובה מתחילה בשאלה פשוטה. נלמד את השאלות שנהגים ומדריכים שואלים כל יום.
+¿De dónde vienen? | מאיפה אתם? | "De dónde" נכתב בנפרד עם טעמים; Ustedes = אתם | tags=talk
+¿Es su primera vez en Israel? | זו הפעם הראשונה שלכם בישראל? | "Su" = שלכם (בפנייה מכבדת) | tags=talk
+¿Cómo fue el viaje? | איך היה הטיול / הנסיעה? | tags=talk
+¿Cómo fue el vuelo? | איך היה הטיסה? | tags=talk
+¿Dónde se alojan? | איפה אתם מתאכסנים? | tags=talk,hotel
+¿Cuánto tiempo se quedan? | כמה זמן אתם נשארים? | tags=talk
+¿Cuántos días se quedan en Jerusalén? | כמה ימים אתם נשארים בירושלים? | tags=talk
+¿Qué les parece Jerusalén? | מה דעתכם על ירושלים? | "Les parece" = נראה להם / מה דעתכם | tags=talk
+¿Ya conocen la Ciudad Antigua? | כבר הכרתם את העיר העתיקה? | tags=talk,site
+@homework
+- בנסיעה הבאה שאל את הלקוח "¿De dónde vienen?" ונסה להבין את התשובה.
+- אמור בקול חמש פעמים "¿Cuánto tiempo se quedan?" עד שזה זורם.
+- שאל לפחות שאלה אחת מהשיעור בכל נסיעה השבוע.
+@lesson id=u8l2 | title=מה אוהבים ואיך מרגישים | goal=בסוף השיעור תדע להגיב בהתלהבות ולשאול על מצב רוח | intro=אנשים אוהבים לשמוע שאתה שמח איתם. נלמד מילות התפעלות ושאלות על מצב האורחים.
+Es increíble | זה מדהים | tags=talk
+Es hermoso | זה יפהפה | "Hermoso" לגבר או דבר ממין זכר; "hermosa" למין נקבה: la vista es hermosa | tags=talk
+Es impresionante | זה מרשים | tags=talk,site
+Me gusta mucho | אני אוהב את זה מאוד | tags=talk
+¿Les gusta la ciudad? | אתם אוהבים את העיר? | "Les gusta" = מוצא חן בעיניכם | tags=talk
+Estoy contento | אני שמח | הדובר גבר ולכן contento; אישה תאמר contenta | tags=talk
+¿Están cansados? | אתם עייפים? | tags=talk
+¿Quieren descansar un poco? | רוצים לנוח קצת? | tags=talk
+¿Qué les gustaría ver? | מה הייתם רוצים לראות? | "Les gustaría" = היו רוצים, ניסוח מנומס | tags=talk,site
+Me gusta mi trabajo | אני אוהב את העבודה שלי | tags=talk
+@homework
+- הסתכל על נוף יפה ואמור בקול "Es hermoso" ואחר כך "Es impresionante".
+- בנסיעה הבאה שאל לקוח "¿Están cansados?" לפני עצירה.
+@lesson id=u8l3 | title=משפחה וסוג הטיול | goal=בסוף השיעור תדע לשאול על המשפחה ועל מטרת הטיול | intro=רוב האורחים אוהבים לדבר על המשפחה ועל הסיבה לטיול. נשאל בנימוס ובקצרה.
+¿Tienen hijos? | יש לכם ילדים? | tags=talk
+¿Viajan en familia? | אתם מטיילים עם המשפחה? | tags=talk
+¿Viajan con amigos? | אתם מטיילים עם חברים? | tags=talk
+¿Cuántos son en el grupo? | כמה אתם בקבוצה? | tags=talk,num
+¿Es un viaje de peregrinación? | זה טיול עלייה לרגל? | "Peregrinación" = עלייה לרגל | tags=talk
+¿Es un viaje de negocios? | זה טיול עסקים? | tags=talk
+¿Han estado antes en Israel? | כבר הייתם בישראל בעבר? | "Han estado" = הייתם (עבר מושלם) | tags=talk
+¿Es su primer viaje juntos? | זה הטיול המשותף הראשון שלכם? | tags=talk
+Qué bonita familia | איזו משפחה יפה | tags=talk
+@homework
+- שאל לקוח "¿Viajan en familia?" והקשב לתשובה.
+- אמור בקול "¿Han estado antes en Israel?" וחשוב מה תענה אם יגידו "sí".
+@lesson id=u8l4 | title=מזג אוויר ועונות | goal=בסוף השיעור תדע לדבר על מזג האוויר ולסיים שיחה בנימוס | intro=מזג האוויר הוא הנושא הכי בטוח בשיחת חולין. נלמד גם כמה משפטי סיום מנומסים.
+Hace calor | חם | בספרדית אומרים "hace calor" ולא "es caliente" | tags=talk
+Hace frío | קר | tags=talk
+Llueve | יורד גשם | tags=talk
+Hoy hace mucho sol | היום יש הרבה שמש | tags=talk
+En verano hace mucho calor | בקיץ חם מאוד | tags=talk
+En invierno llueve | בחורף יורד גשם | tags=talk
+¿Tienen calor? | חם לכם? | tags=talk
+¿Tienen agua? | יש לכם מים? | tags=talk,food
+Que tengan un buen día | שיהיה לכם יום טוב | tags=talk,bye
+Que disfruten el paseo | שתהנו מהטיול | tags=talk
+@homework
+- בכל בוקר השבוע אמור בקול משפט אחד על מזג האוויר בספרדית.
+- שאל לקוח "¿Tienen agua?" כשחם.
+@dialog id=u8d1 | title=שיחה בדרך מהשדה | situation=אתה נוסע עם זוג אורחים מצ'ילה מהשדה לירושלים
+T: Buenas tardes. Es nuestra primera vez en Israel. | ערב טוב. זו הפעם הראשונה שלנו בישראל.
+D: Bienvenidos. ¿Cómo fue el vuelo? | ברוכים הבאים. איך היה הטיסה?
+T: Fue largo, pero estamos contentos. | היה ארוך, אבל אנחנו שמחים.
+D: ¿Cuánto tiempo se quedan en Jerusalén? | כמה זמן אתם נשארים בירושלים?
+T: Nos quedamos cinco días. | אנחנו נשארים חמישה ימים.
+D: Muy bien. ¿Dónde se alojan? | מצוין. איפה אתם מתאכסנים?
+@dialog id=u8d2 | title=חם היום | situation=אתה מדבר עם משפחה מספרד באמצע היום
+T: Hace mucho calor hoy. | חם מאוד היום.
+D: Sí, hoy hace mucho sol. ¿Tienen agua? | כן, היום יש הרבה שמש. יש לכם מים?
+T: Sí, gracias. ¿Y en invierno? | כן, תודה. ומה בחורף?
+D: En invierno hace frío y llueve. | בחורף קר וגשום.
+T: Tenemos dos hijos. Están cansados. | יש לנו שני ילדים. הם עייפים.
+D: ¿Quieren descansar un poco? | רוצים לנוח קצת?
+@unit id=u9 | title=אוכל, מנוחה ומלון | es=Comida, descanso y hotel | icon=🍽️ | desc=אוכל, מסעדות, מלון ועצירות בדרך.
+@lesson id=u9l1 | title=אוכל ושתייה | goal=בסוף השיעור תדע לקרוא בשמות אוכל ושתייה בסיסיים | intro=אורחים תמיד שואלים מה לאכול. נתחיל במילים הבסיסיות.
+el agua | המים | "Agua" היא נקבה אבל עם el: el agua, אבל "la ensalada" | tags=food
+el café | הקפה | טעם על ה-é האחרונה | tags=food
+el té | התה | tags=food
+el jugo | המיץ | בספרד אומרים "zumo"; ה-j נשמעת כמו ח | tags=food
+el pan | הלחם | tags=food
+la ensalada | הסלט | tags=food
+el pollo | העוף | ה-ll נשמעת כמו י | tags=food
+la carne | הבשר | tags=food
+el pescado | הדג | tags=food
+el vino y la cerveza | היין והבירה | tags=food
+@homework
+- בפעם הבאה שאתה בבית קפה, אמור לעצמך את שמות כל מה שעל השולחן בספרדית.
+- אמור בקול "el agua, el café, el té" חמש פעמים.
+@lesson id=u9l2 | title=במסעדה ובשוק | goal=בסוף השיעור תדע להמליץ על אוכל ולשאול מה הם רוצים | intro=כאן תהיה המדריך הקולינרי. נלמד לשאול, להמליץ ולדבר על חשבון.
+¿Tienen hambre? | רעבים? | tags=food
+¿Tienen sed? | צמאים? | tags=food
+Es delicioso | זה טעים מאוד | tags=food
+Es picante | זה חריף | tags=food
+Es vegetariano | זה צמחוני | tags=food
+Hay comida kosher | יש אוכל כשר | tags=food
+la cuenta | החשבון | tags=food
+la propina | הטיפ | tags=food,num
+¿Qué quieren comer? | מה תרצו לאכול? | tags=food
+Les recomiendo el falafel con hummus | אני ממליץ לכם על פלאפל עם חומוס | "Les recomiendo" = אני ממליץ לכם | tags=food
+@homework
+- שאל לקוח "¿Tienen hambre?" לפני הצהריים.
+- בחר מסעדה אחת בירושלים ואמור "Les recomiendo..." עם שם המנה.
+@lesson id=u9l3 | title=במלון | goal=בסוף השיעור תדע לעזור לאורחים בצ'ק-אין ובתיאום איסוף | intro=ברוב הסיורים אתה מלווה אורחים למלון. נלמד את המילים ואת המשפטים החשובים.
+el hotel | המלון | ה-h אינה נשמעת | tags=hotel
+la habitación | החדר | tags=hotel
+la reserva | ההזמנה | במקסיקו ובמקומות אחרים אומרים גם "la reservación" | tags=hotel
+la llave | המפתח | ll נשמעת י | tags=hotel
+la recepción | הקבלה | tags=hotel
+el desayuno | ארוחת הבוקר | tags=hotel,food
+el ascensor | המעלית | tags=hotel
+¿A qué hora es el desayuno? | באיזו שעה ארוחת הבוקר? | tags=hotel,time
+Su habitación está lista | החדר שלכם מוכן | tags=hotel
+Los recojo mañana a las ocho | אני אאסוף אתכם מחר בשמונה | "Los recojo" = אני אוסף אתכם | tags=hotel,time
+@homework
+- חשוב על מלון בירושלים שאתה מכיר ואמור "Los recojo mañana a las ocho" כאילו זה לקוח אמיתי.
+- אמור "la reserva, la llave, la recepción" שלוש פעמים.
+@lesson id=u9l4 | title=הפסקות ושירותים | goal=בסוף השיעור תדע להציע עצירה, שירותים וצילום | intro=בין אתר לאתר יש עצירות. נלמד להציע הפסקה ולשאול אם הם צריכים משהו.
+el baño | השירותים | בספרד אומרים גם "el servicio" או "el aseo" | tags=food
+un descanso | הפסקה | tags=time
+una parada | עצירה | tags=road
+la tienda | החנות | tags=site
+comprar | לקנות | tags=site
+los recuerdos | המזכרות | "Recuerdo" גם אומר זיכרון | tags=site
+la foto | התמונה | "Foto" היא נקבה למרות שהיא מסתיימת ב-o | tags=site
+¿Quieren una foto? | רוצים תמונה? | tags=site
+¿Necesitan algo? | אתם צריכים משהו? | tags=talk
+Hacemos una parada de diez minutos | אנחנו עושים עצירה של עשר דקות | tags=road,time
+@homework
+- בנסיעה הבאה אמור "Hacemos una parada" לפני עצירה.
+- הצע ללקוח לצלם אותו עם "¿Quieren una foto?".
+@dialog id=u9d1 | title=הגעה למלון | situation=אתה מביא אורחים מצ'ילה למלון בירושלים
+T: Por fin llegamos. Tenemos mucha hambre. | סוף סוף הגענו. אנחנו רעבים מאוד.
+D: Su habitación está lista. Es en el tercer piso. | החדר שלכם מוכן. הוא בקומה השלישית.
+T: ¿A qué hora es el desayuno? | באיזו שעה ארוחת הבוקר?
+D: Es a las siete. Hay comida kosher. | בשבע. יש אוכל כשר.
+T: Perfecto. ¿Y mañana? | מצוין. ומחר?
+D: Los recojo mañana a las ocho. | אני אוסף אתכם מחר בשמונה.
+@unit id=u10 | title=לספר היסטוריה | es=Contar la historia | icon=📜 | desc=ביטויי זמן, עבר פשוט ומבנים שמדריך משתמש בהם.
+@lesson id=u10l1 | title=ביטויי זמן | goal=בסוף השיעור תדע לדבר על זמנים בהיסטוריה | intro=מדריך טוב יודע לשים דברים בזמן. נלמד מילים קטנות שעושות הרבה.
+la historia | ההיסטוריה | tags=story
+el pasado | העבר | tags=story
+antes | לפני / קודם | tags=story
+después | אחר כך | tags=story
+durante | במהלך | tags=story
+hoy en día | כיום | tags=story
+mucha gente | הרבה אנשים | tags=story
+Hace dos mil años | לפני אלפיים שנה | "Hace" + זמן = לפני זמן מה | tags=story,num
+Hace casi dos mil años | לפני כמעט אלפיים שנה | tags=story,num
+Hoy en día mucha gente visita Jerusalén | כיום הרבה אנשים מבקרים בירושלים | tags=story
+@homework
+- אמור "Hace dos mil años" ואחר כך משפט על מקום בירושלים.
+- אמור בקול "antes" ו-"después" וחשוב על שני אירועים.
+@lesson id=u10l2 | title=עבר פשוט למדריך | goal=בסוף השיעור תדע לספר על מה שקרה בעבר במשפטים קצרים | intro=מדריך משתמש בעבר שוב ושוב. נלמד כמה צורות חשובות ונחזור עליהן.
+Era una ciudad pequeña | היא הייתה עיר קטנה | tags=story
+Fue una ciudad muy importante | היא הייתה עיר חשובה מאוד | tags=story
+Fueron años difíciles | אלה היו שנים קשות | "Fueron" – רבים של "fue" | tags=story
+El rey construyó una muralla | המלך בנה חומה | tags=story
+Construyeron una iglesia aquí | הם בנו כאן כנסייה | tags=story
+Aquí vivió un rey importante | כאן חי מלך חשוב | tags=story
+Vivieron muchos pueblos aquí | כאן חיו עמים רבים | tags=story
+Llegaron muchos peregrinos | הגיעו עולי רגל רבים | tags=story
+Los romanos destruyeron el templo | הרומאים החריבו את בית המקדש | tags=story
+Aquí pasó algo importante | כאן קרה משהו חשוב | tags=story
+@homework
+- בחר אתר אחד ואמור עליו "Fue..." ועוד משפט אחד עם "construyeron".
+- אמור בקול "Aquí pasó algo importante" בשלושה אתרים שונים.
+@lesson id=u10l3 | title=איך מסבירים | goal=בסוף השיעור תדע להציג אתר ואמונה בצורה נייטרלית | intro=מדריך אינו אומר מה נכון. הוא אומר מה אנשים מאמינים. נלמד מבנים שעושים את זה.
+Se llama la Vía Dolorosa | קוראים לה ויה דולורוסה | "Se llama" = נקרא | tags=story
+Se construyó hace mucho tiempo | זה נבנה לפני הרבה זמן | tags=story
+Se dice que es muy antiguo | אומרים שזה עתיק מאוד | tags=story
+Según la tradición, es un lugar muy antiguo | לפי המסורת זה מקום עתיק מאוד | tags=story
+Los creyentes vienen a rezar aquí | המאמינים באים להתפלל כאן | tags=story,site
+Es un lugar muy importante para muchos | זה מקום חשוב מאוד לרבים | tags=story,site
+Para los judíos es un lugar sagrado | ליהודים זה מקום קדוש | tags=story,respect
+Según los cristianos, Jesús nació en Belén | לפי הנוצרים, ישו נולד בבית לחם | tags=story
+Aquí hay tres religiones | כאן יש שלוש דתות | tags=story
+@homework
+- אמור "Según la tradición..." והוסף שם של אתר.
+- חשוב על אתר אחד ואמור "Es un lugar muy importante para..." עם קבוצה אחת.
+@lesson id=u10l4 | title=אוצר מילים היסטורי | goal=בסוף השיעור תדע שמות בסיסיים להיסטוריה ולאתרים קדומים | intro=אלה המילים שחוזרות בכל סיור. נחבר אותן עם מה שלמדנו כבר.
+el rey | המלך | tags=story
+el imperio | האימפריה | tags=story
+el templo | בית המקדש / המקדש | tags=story,site
+la guerra | המלחמה | tags=story
+la paz | השלום | tags=story
+la Ciudad Antigua | העיר העתיקה | tags=story,site
+los peregrinos | עולי הרגל | tags=story,site
+la tumba | הקבר | tags=story,site
+Hace mucho tiempo | לפני הרבה זמן | tags=story
+Hace dos mil años | לפני אלפיים שנה | tags=story,num
+@homework
+- אמור "el rey, el templo, la guerra, la paz" בקול ארבע פעמים.
+- בחר שלושה אתרים ותאר כל אחד ב-"Hace mucho tiempo..." ועוד מילה אחת.
+@dialog id=u10d1 | title=בעיר העתיקה | situation=אתה מראה לאורחים מארגנטינה את העיר העתיקה
+T: ¿Qué es este lugar? ¿Es muy antiguo? | מה זה המקום הזה? הוא עתיק מאוד?
+D: Sí, se construyó hace mucho tiempo. | כן, הוא נבנה לפני הרבה זמן.
+T: ¿Quién vivió aquí? | מי חי כאן?
+D: Vivieron muchos pueblos aquí. | חיו כאן עמים רבים.
+T: ¿Es importante para los creyentes? | זה חשוב למאמינים?
+D: Sí, aquí hay tres religiones. | כן, כאן יש שלוש דתות.
+T: Qué interesante. | כמה מעניין.
+D: Hoy en día mucha gente visita la Ciudad Antigua. | כיום הרבה אנשים מבקרים בעיר העתיקה.
+@unit id=u11 | title=כבוד, מנהגים ופרידה | es=Respeto, costumbres y despedida | icon=🤝 | desc=הדרכה מכבדת באתרים קדושים, שבת וחגים, ופרידה חמה.
+@lesson id=u11l1 | title=כבוד באתרים קדושים | goal=בסוף השיעור תדע להנחות אורחים בנימוס באתר קדוש | intro=באתר קדוש מדברים בשקט ובנימוס. נלמד בקשות קצרות ומכבדות.
+Por favor, cubran los hombros | בבקשה, כסו את הכתפיים | "Cubran" = כסו (פנייה לרבים) | tags=respect
+Por favor, cubran las rodillas | בבקשה, כסו את הברכיים | tags=respect
+Silencio, por favor | שקט, בבקשה | tags=respect
+Quítense los zapatos | הסירו את הנעליים | tags=respect
+No se permite fotografiar aquí | אסור לצלם כאן | tags=respect
+Con respeto | בכבוד | tags=respect
+Esperen aquí, por favor | חכו כאן, בבקשה | tags=respect
+Sigan las instrucciones | עקבו אחרי ההוראות | tags=respect
+Es un lugar sagrado, por favor | זה מקום קדוש, בבקשה | tags=respect
+@homework
+- אמור בקול "Silencio, por favor" בטון רך שלוש פעמים.
+- לפני אתר קדוש אמור ללקוחות "Por favor, cubran los hombros".
+@lesson id=u11l2 | title=שבת וחגים | goal=בסוף השיעור תדע להסביר אילו מקומות סגורים בשבת ובחגים | intro=בשבת ובחגים הרבה דברים סגורים. נלמד להסביר זאת בקצרה ובנייטרליות.
+el Shabat | השבת | tags=time
+Hoy es Shabat | היום שבת | tags=time
+Está cerrado | סגור | tags=time
+Abre mañana | פותח מחר | tags=time
+la fiesta | החג / המסיבה | tags=time
+el día de fiesta | יום החג | tags=time
+Los viernes cierran temprano | בימי שישי סוגרים מוקדם | tags=time
+Desde el viernes por la tarde hasta el sábado por la noche | מיום שישי אחר הצהריים עד מוצאי שבת | tags=time,respect
+Hay comida kosher | יש אוכל כשר | tags=food
+@homework
+- הסבר בקול לעצמך "Hoy es Shabat. Está cerrado".
+- אמור "Desde el viernes por la tarde hasta el sábado por la noche" פעמיים.
+@lesson id=u11l3 | title=פרידה ומשוב | goal=בסוף השיעור תדע להיפרד מאורחים ולבקש משוב | intro=הרושם האחרון נשאר. נלמד להיפרד בחמימות ולשאול מה אהבו.
+Fue un placer | היה לי תענוג | tags=bye
+Gracias por todo | תודה על הכול | tags=bye
+Que tengan buen viaje | שתהיה לכם נסיעה טובה | tags=bye
+Buen viaje | נסיעה טובה | tags=bye
+Vuelvan pronto | חזרו בקרוב | tags=bye
+¿Les gustó? | אהבתם? | tags=bye,talk
+¿Qué fue lo que más les gustó? | מה הכי אהבתם? | tags=bye,talk
+Adiós y mucha suerte | להתראות ובהצלחה | tags=bye
+Si necesitan algo, llámenme | אם תצטרכו משהו, התקשרו אליי | "Llámenme" = התקשרו אליי | tags=bye
+@homework
+- אמור "Fue un placer" ו-"Gracias por todo" בסוף הנסיעה הבאה.
+- שאל לקוח "¿Qué fue lo que más les gustó?" והקשב.
+@dialog id=u11d1 | title=פרידה בשדה | situation=אתה נפרד מאורחים בסוף סיור של שלושה ימים
+T: Muchas gracias por todo. | תודה רבה על הכול.
+D: Fue un placer. ¿Les gustó el viaje? | היה לי תענוג. אהבתם את הטיול?
+T: Mucho. Jerusalén es increíble. | מאוד. ירושלים מדהימה.
+D: ¿Qué fue lo que más les gustó? | מה הכי אהבתם?
+T: La Ciudad Antigua. | העיר העתיקה.
+D: Qué bueno. Vuelvan pronto. | כמה טוב. חזרו בקרוב.
+T: Sí, claro. Adiós. | כן, בטח. להתראות.
+D: Que tengan buen viaje. Adiós y mucha suerte. | שתהיה לכם נסיעה טובה. להתראות ובהצלחה.

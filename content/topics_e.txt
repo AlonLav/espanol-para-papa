@@ -1,0 +1,424 @@
+# Topics t14-t27: sites and regions outside Jerusalem
+@topic id=t14 | title=בית לחם וכנסיית המולד | es=Belén y la Iglesia de la Natividad | icon=⭐ | tags=christianity,history | blurb=העיר שבה לפי המסורת הנוצרית נולד ישו, והכנסייה שנבנתה מעל המערה.
+@core
+Belén | בית לחם | Belén es el nombre en español de Bet Lejem | tags=site
+la Iglesia de la Natividad | כנסיית המולד | tags=site
+la gruta | המערה | "Gruta" = מערה קטנה | tags=site
+la estrella | הכוכב | tags=site
+el nacimiento | הלידה | tags=story
+el peregrino | עולה הרגל | הג' ב-"peregrino" נשמעת כמו ג', לא ח'
+la puerta baja | הפתח הנמוך | tags=site
+el pasaporte | הדרכון | tags=road
+Cisjordania | הגדה המערבית | ה-j נשמעת כמו ח' | tags=road
+@extra
+Belén está en Cisjordania. | בית לחם נמצאת בגדה המערבית. | tags=road
+Necesitamos los pasaportes para cruzar. | אנחנו צריכים את הדרכונים כדי לעבור. | tags=road
+Según la tradición, Jesús nació en esta gruta. | לפי המסורת, ישו נולד במערה הזו. | tags=site,story
+Es un lugar muy importante para los cristianos. | זה מקום חשוב מאוד לנוצרים. | tags=site,story
+La puerta de la iglesia es muy baja. | הפתח של הכנסייה נמוך מאוד. | tags=site
+Dentro de la gruta hay una estrella. | בתוך המערה יש כוכב. | tags=site
+Muchos peregrinos vienen en Navidad. | הרבה עולי רגל באים בחג המולד. | tags=site
+La iglesia es una de las más antiguas. | הכנסייה היא מהעתיקות ביותר. | tags=story
+@explain
+Q: איך תסביר במשפט אחד למה בית לחם חשובה לנוצרים? | Según la tradición, Jesús nació aquí. | לפי המסורת, ישו נולד כאן.
+Q: איך תאמר לאורחים מה יש בתוך המערה? | Dentro de la gruta hay una estrella. | בתוך המערה יש כוכב.
+Q: איך תגיד איפה נמצאת בית לחם? | Belén está en Cisjordania. | בית לחם נמצאת בגדה המערבית.
+Q: איך תבקש מהאורחים להכין דרכונים? | Necesitamos los pasaportes para cruzar. | אנחנו צריכים דרכונים כדי לעבור.
+@simplify
+S: Según la tradición cristiana, Jesús nació en una pequeña gruta en Belén, y sobre ese lugar se construyó una iglesia muy antigua. | לפי המסורת הנוצרית, ישו נולד במערה קטנה בבית לחם, ומעליה נבנתה כנסייה עתיקה מאוד. => Jesús nació en esta gruta. | ישו נולד במערה הזו.
+S: Para visitar Belén necesitamos pasar un control en el camino, y por eso es necesario llevar los pasaportes de todos. | כדי לבקר בבית לחם צריך לעבור בדיקה בדרך, ולכן צריך לקחת את הדרכונים של כולם. => Llevamos los pasaportes. | לוקחים את הדרכונים.
+S: Cada año muchos peregrinos de todo el mundo vienen a Belén para rezar en la Iglesia de la Natividad, sobre todo en Navidad. | בכל שנה הרבה עולי רגל מכל העולם באים לבית לחם להתפלל בכנסיית המולד, בעיקר בחג המולד. => Vienen peregrinos para rezar. | עולי רגל באים להתפלל.
+
+@topic id=t15 | title=תל אביב: העיר המודרנית | es=Tel Aviv: la ciudad moderna | icon=🏖️ | tags=modern,culture,food | blurb=עיר החוף הצעירה: חופים, בנייני באוהאוס, הייטק ולילות ארוכים.
+@core
+la playa | החוף | tags=site
+el paseo marítimo | הטיילת | tags=site
+la Ciudad Blanca | העיר הלבנה | tags=site
+el edificio | הבניין | tags=site
+la tecnología | הטכנולוגיה | tags=story
+la vida nocturna | חיי הלילה | tags=talk
+el mercado Carmel | שוק הכרמל | tags=food
+el café | בית הקפה | tags=food
+la arquitectura | האדריכלות | tags=story
+@extra
+Tel Aviv es una ciudad moderna junto al mar. | תל אביב היא עיר מודרנית ליד הים. | tags=site
+Aquí hay muchas playas. | יש כאן הרבה חופים. | tags=site
+Tel Aviv se fundó en 1909. | תל אביב נוסדה ב-1909. | tags=story
+Muchos edificios son de estilo Bauhaus. | הרבה בניינים הם בסגנון באוהאוס. | tags=story
+Por eso la llaman la Ciudad Blanca. | בגלל זה קוראים לה העיר הלבנה. | tags=story
+La Ciudad Blanca es Patrimonio de la Humanidad. | העיר הלבנה היא אתר מורשת עולמית. | tags=story
+Hay muchas empresas de tecnología. | יש הרבה חברות הייטק. | tags=talk
+Vamos a caminar por el paseo marítimo. | בואו נטייל בטיילת. | tags=site
+@explain
+Q: איך תסביר במשפט אחד למה קוראים לתל אביב העיר הלבנה? | Muchos edificios son de estilo Bauhaus. | הרבה בניינים הם בסגנון באוהאוס.
+Q: איך תגיד לאורחים מה עושים בטיילת? | Vamos a caminar por el paseo marítimo. | בואו נטייל בטיילת.
+Q: איך תגיד מתי נוסדה תל אביב? | Tel Aviv se fundó en 1909. | תל אביב נוסדה ב-1909.
+Q: איך תתאר את תל אביב במשפט קצר? | Es una ciudad moderna junto al mar. | זו עיר מודרנית ליד הים.
+@simplify
+S: En Tel Aviv hay muchos edificios blancos de estilo Bauhaus, construidos hace casi cien años, y por eso la llaman la Ciudad Blanca. | בתל אביב יש הרבה בניינים לבנים בסגנון באוהאוס, שנבנו לפני כמעט מאה שנה, ולכן קוראים לה העיר הלבנה. => Son edificios blancos de Bauhaus. | אלה בניינים לבנים של באוהאוס.
+S: De día la gente va a la playa y al mercado, y de noche la ciudad se llena de bares, música y restaurantes abiertos hasta tarde. | ביום אנשים הולכים לחוף ולשוק, ובלילה העיר מתמלאת בברים, מוזיקה ומסעדות פתוחות עד מאוחר. => De noche hay mucha vida. | בלילה יש הרבה חיים.
+S: Tel Aviv es una ciudad joven, fundada a principios del siglo XX, y hoy es un centro importante de tecnología y empresas nuevas. | תל אביב היא עיר צעירה, שנוסדה בתחילת המאה העשרים, והיום היא מרכז חשוב של טכנולוגיה וחברות חדשות. => Es un centro de tecnología. | זה מרכז של טכנולוגיה.
+
+@topic id=t16 | title=יפו: הנמל העתיק | es=Jaffa (Yafo): el puerto antiguo | icon=⚓ | tags=history,culture,modern | blurb=עיר נמל עתיקה עם סמטאות אבן, אמנים, שוק פשפשים ומגדלור.
+@core
+Jaffa | יפו | ה-J נשמעת כמו ח', והמילה נשמעת "חאפה" | tags=site
+el puerto antiguo | הנמל העתיק | tags=site
+el callejón | הסמטה | ה-ll נשמעת כמו י' | tags=site
+la piedra | האבן | tags=site
+el artista | האמן | tags=talk
+el mercado de pulgas | שוק הפשפשים | tags=site,food
+el faro | המגדלור | tags=site
+el barco | הספינה | tags=site
+el pescador | הדייג | tags=site
+@extra
+Jaffa es un puerto muy antiguo. | יפו היא נמל עתיק מאוד. | tags=story
+Hoy Jaffa es parte de Tel Aviv. | היום יפו היא חלק מתל אביב. | tags=story
+Los callejones son de piedra. | הסמטאות עשויות אבן. | tags=site
+Muchos artistas tienen aquí su taller. | לאמנים רבים יש כאן סטודיו. | tags=site
+En el mercado de pulgas hay cosas antiguas. | בשוק הפשפשים יש דברים עתיקים. | tags=site
+Desde el puerto se ve el mar y Tel Aviv. | מהנמל רואים את הים ואת תל אביב. | tags=site
+Vamos a caminar por los callejones. | בואו נטייל בסמטאות. | tags=site
+Aquí hay un café con vista al mar. | יש כאן בית קפה עם נוף לים. | tags=food
+@explain
+Q: איך תסביר במשפט אחד מהי יפו? | Jaffa es un puerto muy antiguo. | יפו היא נמל עתיק מאוד.
+Q: איך תגיד לאורחים מה רואים מהנמל? | Desde el puerto se ve el mar y Tel Aviv. | מהנמל רואים את הים ואת תל אביב.
+Q: איך תאמר מה יש בשוק הפשפשים? | En el mercado de pulgas hay cosas antiguas. | בשוק הפשפשים יש דברים עתיקים.
+Q: איך תגיד מהי הסמטה בעיר העתיקה? | Los callejones son de piedra. | הסמטאות עשויות אבן.
+@simplify
+S: Jaffa es una de las ciudades portuarias más antiguas de la región, y hoy es un barrio de Tel Aviv con artistas y restaurantes. | יפו היא עיר נמל מהעתיקות באזור, והיום היא שכונה של תל אביב עם אמנים ומסעדות. => Jaffa es un puerto antiguo. | יפו היא נמל עתיק.
+S: Los callejones de piedra de Jaffa están llenos de galerías, talleres de artistas y pequeñas tiendas donde se puede caminar tranquilamente. | סמטאות האבן של יפו מלאות גלריות, סטודיואים של אמנים וחנויות קטנות שאפשר לטייל בהן ברוגע. => Hay artistas en los callejones. | יש אמנים בסמטאות.
+S: En el mercado de pulgas se venden muebles, ropa y objetos antiguos, y es un buen lugar para buscar un recuerdo especial. | בשוק הפשפשים מוכרים רהיטים, בגדים וחפצים ישנים, וזה מקום טוב לחפש מזכרת מיוחדת. => Venden cosas antiguas aquí. | מוכרים כאן דברים ישנים.
+
+@topic id=t17 | title=קיסריה | es=Cesarea | icon=🏛️ | tags=archaeology,history,christianity | blurb=עיר הנמל שבנה הורדוס על שפת הים, עם תיאטרון רומי ואמת מים.
+@core
+Cesarea | קיסריה | ה-C לפני E נשמעת כמו ס' | tags=site
+el puerto | הנמל | tags=site
+el rey Herodes | המלך הורדוס | ה-H שותקת | tags=story
+el emperador | הקיסר | tags=story
+el teatro romano | התיאטרון הרומי | tags=site
+el acueducto | אמת המים | tags=site
+las ruinas | החורבות | tags=site
+el mar | הים | tags=site
+romano | רומי | tags=story
+@extra
+Cesarea es una ciudad muy antigua. | קיסריה היא עיר עתיקה מאוד. | tags=story
+El rey Herodes construyó este puerto. | המלך הורדוס בנה את הנמל הזה. | tags=story
+Eso fue hace más de dos mil años. | זה היה לפני יותר משני אלפי שנה. | tags=story
+La ciudad se llama así por el emperador César Augusto. | העיר נקראת כך על שם הקיסר אוגוסטוס. | tags=story
+Este es un teatro romano. | זה תיאטרון רומי. | tags=site
+Hoy hay conciertos en el teatro. | היום יש קונצרטים בתיאטרון. | tags=site
+El acueducto lleva agua a la ciudad. | אמת המים מביאה מים לעיר. | tags=site
+Según el Nuevo Testamento, Pablo estuvo preso en Cesarea. | לפי הברית החדשה, פאולוס היה כלוא בקיסריה. | tags=story
+@explain
+Q: איך תסביר במשפט אחד מי בנה את הנמל בקיסריה? | El rey Herodes construyó este puerto. | המלך הורדוס בנה את הנמל הזה.
+Q: איך תגיד לאורחים מה זה המבנה הגדול? | Este es un teatro romano. | זה תיאטרון רומי.
+Q: איך תגיד כמה זמן עברו מאז? | Eso fue hace más de dos mil años. | זה היה לפני יותר משני אלפי שנה.
+Q: איך תסביר מה עושה אמת המים? | El acueducto lleva agua a la ciudad. | אמת המים מביאה מים לעיר.
+@simplify
+S: Herodes construyó en Cesarea un puerto enorme y una ciudad moderna para su época, y le dio el nombre del emperador romano. | הורדוס בנה בקיסריה נמל ענק ועיר מודרנית לתקופתו, ונתן לה את שם הקיסר הרומי. => Herodes construyó una ciudad romana. | הורדוס בנה עיר רומית.
+S: En el teatro romano de Cesarea se hacen conciertos hoy, y desde los asientos se ve el mar Mediterráneo. | בתיאטרון הרומי בקיסריה מקיימים היום קונצרטים, ומהמושבים רואים את הים התיכון. => Es un teatro con vista al mar. | זה תיאטרון עם נוף לים.
+S: El acueducto, que corre junto a la playa, llevaba agua dulce desde las montañas hasta la ciudad hace casi dos mil años. | אמת המים, שעוברת ליד החוף, הובילה מים מתוקים מההרים אל העיר לפני כמעט אלפיים שנה. => El acueducto traía agua. | אמת המים הביאה מים.
+
+@topic id=t18 | title=חיפה וגני הבהאים | es=Haifa y los Jardines Bahaíes | icon=🌿 | tags=nature,culture,modern | blurb=עיר על הר הכרמל, עם גנים מדורגים, כיפה זהובה ונוף לנמל ולים.
+@core
+Haifa | חיפה | ה-H שותקת, ה-ai נשמע "אי" | tags=site
+el monte Carmelo | הר הכרמל | tags=site
+los jardines | הגנים | ה-j נשמעת כמו ח' | tags=site
+las terrazas | המדרגות הגדולות, הטרסות | tags=site
+la cúpula dorada | הכיפה הזהובה | tags=site
+el santuario | המקדש, המבנה הקדוש | tags=site
+el puerto | הנמל | tags=site
+la vista | הנוף | tags=site
+bahaí | בהאי | המילה "bahaí" נשמעת "בַּאַאִי" | tags=talk
+@extra
+Haifa está en el monte Carmelo. | חיפה נמצאת על הר הכרמל. | tags=site
+Desde aquí hay una vista preciosa del puerto y del mar. | מכאן יש נוף יפהפה של הנמל ושל הים. | tags=site
+Los jardines tienen diecinueve terrazas. | בגנים יש תשע עשרה טרסות. | tags=site
+La cúpula dorada es del Santuario del Báb. | הכיפה הזהובה שייכת למקדש הבאב. | tags=site
+El Báb es una figura muy importante para los bahaíes. | הבאב הוא דמות חשובה מאוד לבהאים. | tags=story
+Los bahaíes tienen aquí su centro mundial. | לבהאים יש כאן את המרכז העולמי שלהם. | tags=story
+Los jardines son Patrimonio de la Humanidad. | הגנים הם אתר מורשת עולמית. | tags=story
+Hay que caminar un poco, pero vale la pena. | צריך ללכת קצת, אבל זה שווה את זה. | tags=site
+@explain
+Q: איך תגיד לאורחים מה הם רואים מהגנים? | Hay una vista preciosa del puerto y del mar. | יש נוף יפהפה של הנמל ושל הים.
+Q: איך תסביר מהי הכיפה הזהובה? | La cúpula dorada es del Santuario del Báb. | הכיפה הזהובה שייכת למקדש הבאב.
+Q: איך תגיד איפה נמצאת חיפה? | Haifa está en el monte Carmelo. | חיפה נמצאת על הר הכרמל.
+Q: איך תגיד כמה טרסות יש בגנים? | Los jardines tienen diecinueve terrazas. | בגנים יש תשע עשרה טרסות.
+@simplify
+S: Los Jardines Bahaíes bajan por la ladera del monte Carmelo en terrazas, y en el centro está el santuario con su cúpula dorada. | הגנים הבהאיים יורדים במורד הר הכרמל בטרסות, ובמרכזם המקדש עם הכיפה הזהובה. => Hay un santuario con cúpula dorada. | יש מקדש עם כיפה זהובה.
+S: Para los bahaíes, Haifa es una ciudad muy importante porque aquí está el Santuario del Báb y el centro mundial de su fe. | עבור הבהאים חיפה חשובה מאוד כי כאן נמצא מקדש הבאב והמרכז העולמי של אמונתם. => Haifa es importante para los bahaíes. | חיפה חשובה לבהאים.
+S: Desde lo alto del monte Carmelo se ve toda la bahía de Haifa, con el puerto, los barcos y el mar azul. | מראש הר הכרמל רואים את כל מפרץ חיפה, עם הנמל, הספינות והים הכחול. => Se ve el puerto desde arriba. | רואים את הנמל מלמעלה.
+
+@topic id=t19 | title=עכו: עיר הצלבנים | es=Acre (Akko): la ciudad cruzada | icon=🏰 | tags=history,archaeology,culture | blurb=עיר נמל עתיקה עם מבצר צלבני, מנהרות, מסגד ושוק שוקק חיים.
+@core
+Acre | עכו | tags=site
+la fortaleza | המבצר | tags=site
+los cruzados | הצלבנים | tags=story
+el puerto | הנמל | tags=site
+la mezquita | המסגד | tags=site
+el túnel | המנהרה | tags=site
+el mercado | השוק | tags=food
+la muralla | החומה | tags=site
+las especias | התבלינים | tags=food
+@extra
+Acre es una ciudad antigua junto al mar. | עכו היא עיר עתיקה ליד הים. | tags=site
+Los cruzados vinieron aquí hace casi mil años. | הצלבנים הגיעו לכאן לפני כמעט אלף שנה. | tags=story
+Fue una ciudad muy importante para los cruzados. | היא הייתה עיר חשובה מאוד עבור הצלבנים. | tags=story
+Esta es la fortaleza de los cruzados. | זה המבצר של הצלבנים. | tags=site
+Hay un túnel antiguo bajo la ciudad. | יש מנהרה עתיקה מתחת לעיר. | tags=site
+La mezquita de Al-Jazzar es del siglo dieciocho. | המסגד של אל-ג'זאר הוא מהמאה השמונה עשרה. | tags=site
+En el mercado hay especias, café y dulces. | בשוק יש תבלינים, קפה וממתקים. | tags=food
+Acre es Patrimonio de la Humanidad. | עכו היא אתר מורשת עולמית. | tags=story
+@explain
+Q: איך תסביר במשפט אחד מי בנו את המבצר בעכו? | Los cruzados construyeron esta fortaleza. | הצלבנים בנו את המבצר הזה.
+Q: איך תגיד לאורחים מה יש מתחת לעיר? | Hay un túnel antiguo bajo la ciudad. | יש מנהרה עתיקה מתחת לעיר.
+Q: איך תגיד מה מוכרים בשוק? | En el mercado hay especias, café y dulces. | בשוק יש תבלינים, קפה וממתקים.
+Q: איך תתאר את עכו במשפט אחד? | Acre es una ciudad antigua junto al mar. | עכו היא עיר עתיקה ליד הים.
+@simplify
+S: Acre fue una ciudad muy importante para los cruzados, y hoy se pueden visitar sus grandes salas de piedra bajo la ciudad. | עכו הייתה עיר חשובה מאוד לצלבנים, והיום אפשר לבקר באולמות האבן הגדולים שלה מתחת לעיר. => Los cruzados vivieron aquí. | הצלבנים חיו כאן.
+S: En el puerto de Acre salen barcos de pescadores, y desde la muralla se ve el mar y toda la ciudad vieja. | מנמל עכו יוצאות ספינות דייגים, ומהחומה רואים את הים ואת כל העיר העתיקה. => Desde la muralla se ve el mar. | מהחומה רואים את הים.
+S: En el mercado de Acre se vende pescado fresco, especias, café y dulces, y el olor es muy agradable. | בשוק של עכו מוכרים דגים טריים, תבלינים, קפה וממתקים, והריח נעים מאוד. => El mercado huele a especias. | בשוק יש ריח של תבלינים.
+
+@topic id=t20 | title=נצרת | es=Nazaret | icon=⛪ | tags=christianity | blurb=העיר שבה לפי המסורת הנוצרית גדל ישו, ובה כנסיית הבשורה.
+@core
+Nazaret | נצרת | tags=site
+la Basílica de la Anunciación | כנסיית הבשורה | tags=site
+la anunciación | הבשורה | tags=story
+el ángel | המלאך | tags=story
+María | מרים | tags=story
+José | יוסף | ה-j נשמעת כמו ח' | tags=story
+la infancia | הילדות | tags=story
+la ciudad árabe | העיר הערבית | tags=talk
+el carpintero | הנגר | tags=story
+@extra
+Nazaret es una ciudad árabe. | נצרת היא עיר ערבית. | tags=talk
+Allí viven cristianos y musulmanes. | שם חיים נוצרים ומוסלמים. | tags=talk
+Según la tradición, Jesús pasó aquí su infancia. | לפי המסורת, ישו עבר כאן את ילדותו. | tags=story
+Según el Evangelio, el ángel Gabriel habló con María en Nazaret. | לפי הבשורה, המלאך גבריאל דיבר עם מרים בנצרת. | tags=story
+Esta es la Basílica de la Anunciación. | זו כנסיית הבשורה. | tags=site
+Según la tradición, José era carpintero. | לפי המסורת, יוסף היה נגר. | tags=story
+Muchos peregrinos visitan esta iglesia. | הרבה עולי רגל מבקרים בכנסייה הזו. | tags=site
+Vamos a caminar por el mercado. | בואו נטייל בשוק. | tags=site
+@explain
+Q: איך תסביר במשפט אחד למה נצרת חשובה לנוצרים? | Según la tradición, Jesús pasó aquí su infancia. | לפי המסורת, ישו עבר כאן את ילדותו.
+Q: איך תגיד לאורחים איזו כנסייה זו? | Esta es la Basílica de la Anunciación. | זו כנסיית הבשורה.
+Q: איך תגיד מי חי בנצרת? | Allí viven cristianos y musulmanes. | שם חיים נוצרים ומוסלמים.
+Q: איך תסביר מה קרה לפי הבשורה בנצרת? | El ángel Gabriel habló con María. | המלאך גבריאל דיבר עם מרים.
+@simplify
+S: Según el Evangelio, en Nazaret el ángel Gabriel anunció a María que tendría un hijo, y por eso la iglesia se llama de la Anunciación. | לפי הבשורה, בנצרת המלאך גבריאל בישר למרים שיהיה לה בן, ולכן הכנסייה נקראת כנסיית הבשורה. => El ángel habló con María. | המלאך דיבר עם מרים.
+S: Nazaret es hoy una ciudad árabe grande, donde viven juntos cristianos y musulmanes, y tiene mercados y restaurantes muy buenos. | נצרת היא היום עיר ערבית גדולה, שבה חיים יחד נוצרים ומוסלמים, ויש בה שווקים ומסעדות טובים מאוד. => Es una ciudad árabe con mercado. | זו עיר ערבית עם שוק.
+S: Los cristianos creen que Jesús creció en Nazaret, y por eso la ciudad es un lugar muy importante para los peregrinos. | הנוצרים מאמינים שישו גדל בנצרת, ולכן העיר היא מקום חשוב מאוד לעולי רגל. => Jesús creció en Nazaret. | ישו גדל בנצרת.
+
+@topic id=t21 | title=ים כנרת וטבריה | es=El Mar de Galilea y Tiberíades | icon=🌊 | tags=nature,christianity,judaism | blurb=האגם המתוק של הגליל, עיר החוף טבריה ומקומות שקשורים לישו ולחכמי ישראל.
+@core
+el Mar de Galilea | ים הגליל (הכנרת) | tags=site
+el lago | האגם | tags=site
+el río Jordán | נהר הירדן | ה-J נשמעת כמו ח' | tags=site
+el pescador | הדייג | tags=site
+Tiberíades | טבריה | tags=site
+las termas | המעיינות החמים | tags=site
+la tumba | הקבר | tags=story
+el agua dulce | המים המתוקים | tags=nature
+el barco | הסירה, הספינה | tags=site
+@extra
+El Mar de Galilea es un lago de agua dulce. | ים הגליל הוא אגם של מים מתוקים. | tags=site
+También se llama Kineret. | קוראים לו גם כנרת. | tags=site
+El río Jordán entra por el norte y sale por el sur. | נהר הירדן נכנס מהצפון ויוצא מהדרום. | tags=site
+Hay pescadores en el lago desde hace mucho tiempo. | יש דייגים באגם כבר הרבה זמן. | tags=story
+Según el Evangelio, Jesús caminó sobre el agua. | לפי הבשורה, ישו הלך על המים. | tags=story
+Tiberíades es una ciudad junto al lago. | טבריה היא עיר ליד האגם. | tags=site
+Aquí hay termas de agua caliente. | כאן יש מעיינות של מים חמים. | tags=site
+Según la tradición, aquí está la tumba de Maimónides. | לפי המסורת, כאן נמצא קברו של הרמב"ם. | tags=story
+@explain
+Q: איך תסביר במשפט אחד מהו ים הגליל? | Es un lago de agua dulce. | זה אגם של מים מתוקים.
+Q: איך תגיד מה קורה עם נהר הירדן? | El río Jordán entra por el norte. | נהר הירדן נכנס מהצפון.
+Q: איך תגיד מה יש בטבריה? | Aquí hay termas de agua caliente. | כאן יש מעיינות של מים חמים.
+Q: איך תגיד מה מספרים על ישו באגם? | Según el Evangelio, Jesús caminó sobre el agua. | לפי הבשורה, ישו הלך על המים.
+@simplify
+S: El Mar de Galilea es un lago grande de agua dulce, y el río Jordán lo atraviesa de norte a sur. | ים הגליל הוא אגם גדול של מים מתוקים, ונהר הירדן עובר דרכו מצפון לדרום. => Es un lago de agua dulce. | זה אגם של מים מתוקים.
+S: Según el Evangelio, Jesús llamó a sus primeros discípulos, que eran pescadores, junto a este lago. | לפי הבשורה, ישו קרא לתלמידיו הראשונים, שהיו דייגים, ליד האגם הזה. => Los discípulos eran pescadores. | התלמידים היו דייגים.
+S: Tiberíades es una ciudad antigua con termas de agua caliente, donde hace calor casi todo el año. | טבריה היא עיר עתיקה עם מעיינות מים חמים, שבה חם כמעט כל השנה. => Tiberíades tiene agua caliente. | בטבריה יש מים חמים.
+
+@topic id=t22 | title=כפר נחום, טבחה והר האושר | es=Cafarnaúm, Tabgha y el Monte de las Bienaventuranzas | icon=🐟 | tags=christianity,archaeology,nature | blurb=המקומות סביב הכנרת שקשורים לדרשת ההר, לריבוי הלחם והדגים ולבית הכנסת העתיק.
+@core
+Cafarnaúm | כפר נחום | tags=site
+la sinagoga antigua | בית הכנסת העתיק | tags=site
+el Sermón de la Montaña | דרשת ההר | tags=story
+las Bienaventuranzas | האשרי (הברכות) | tags=story
+el pan | הלחם | tags=story
+los peces | הדגים | tags=story
+el mosaico | הפסיפס | tags=site
+el monte | ההר | tags=site
+el discípulo | התלמיד | tags=story
+@extra
+Según el Evangelio, Jesús estuvo mucho tiempo en Cafarnaúm. | לפי הבשורה, ישו שהה זמן רב בכפר נחום. | tags=story
+Según la tradición, aquí está la casa de Pedro. | לפי המסורת, כאן נמצא ביתו של פטרוס. | tags=story
+Esta sinagoga antigua es de piedra blanca. | בית הכנסת העתיק הזה עשוי אבן לבנה. | tags=site
+Según el Evangelio, en Tabgha Jesús multiplicó los panes y los peces. | לפי הבשורה, בטבחה ישו הכפיל את הלחם והדגים. | tags=story
+En la iglesia hay un mosaico con pan y peces. | בכנסייה יש פסיפס עם לחם ודגים. | tags=site
+Según el Evangelio, Jesús habló a la gente en este monte. | לפי הבשורה, ישו דיבר אל האנשים בהר הזה. | tags=story
+Este es el lugar del Sermón de la Montaña. | זה המקום של דרשת ההר. | tags=story
+Desde el monte se ve el lago. | מההר רואים את האגם. | tags=site
+@explain
+Q: איך תסביר במשפט אחד מה קרה בטבחה לפי הבשורה? | Jesús multiplicó los panes y los peces. | ישו הכפיל את הלחם והדגים.
+Q: איך תגיד לאורחים מה רואים בכנסייה? | En la iglesia hay un mosaico con pan y peces. | בכנסייה יש פסיפס עם לחם ודגים.
+Q: איך תגיד מה רואים מההר? | Desde el monte se ve el lago. | מההר רואים את האגם.
+Q: איך תתאר את בית הכנסת העתיק? | Esta sinagoga antigua es de piedra blanca. | בית הכנסת העתיק הזה עשוי אבן לבנה.
+@simplify
+S: Según el Evangelio, Jesús tomó cinco panes y dos peces y dio de comer a mucha gente, y en Tabgha hay una iglesia que lo recuerda. | לפי הבשורה, ישו לקח חמש כיכרות ושני דגים והאכיל המון אנשים, ובטבחה יש כנסייה שמזכירה זאת. => Jesús dio de comer a la gente. | ישו האכיל את האנשים.
+S: En el Monte de las Bienaventuranzas, según el Evangelio, Jesús dio su famoso sermón, y desde allí se ve el Mar de Galilea. | בהר האושר, לפי הבשורה, ישו נשא את דרשתו המפורסמת, ומשם רואים את ים הגליל. => Este es el lugar del sermón. | זה המקום של הדרשה.
+S: En Cafarnaúm se ven las ruinas de una casa antigua y de una sinagoga de piedra blanca, junto a la orilla del lago. | בכפר נחום רואים שרידים של בית עתיק ושל בית כנסת מאבן לבנה, על שפת האגם. => Cafarnaúm tiene ruinas antiguas. | בכפר נחום יש חורבות עתיקות.
+
+@topic id=t23 | title=צפת: עיר הקבלה | es=Safed: la ciudad de la cábala | icon=🕯️ | tags=judaism,culture,history | blurb=עיר הרים עם סמטאות אבן, בתי כנסת, אמנים והמסורת המיסטית של הקבלה.
+@core
+Safed | צפת | tags=site
+la cábala | הקבלה | tags=story
+la sinagoga | בית הכנסת | tags=site
+la calle de piedra | רחוב האבן | tags=site
+el artista | האמן | tags=talk
+la galería | הגלריה | tags=site
+la montaña | ההר | tags=site
+la vista | הנוף | tags=site
+místico | מיסטי | tags=story
+@extra
+Safed es una de las ciudades más altas de Israel. | צפת היא אחת הערים הגבוהות בישראל. | tags=site
+Aquí hace más fresco en verano. | כאן יותר נעים בקיץ. | tags=talk
+Safed es famosa por la cábala. | צפת מפורסמת בזכות הקבלה. | tags=story
+La cábala es la tradición mística del judaísmo. | הקבלה היא המסורת המיסטית של היהדות. | tags=story
+En el siglo dieciséis vivieron aquí muchos sabios. | במאה השש עשרה חיו כאן חכמים רבים. | tags=story
+Muchos judíos expulsados de España vinieron a Safed. | יהודים רבים שגורשו מספרד הגיעו לצפת. | tags=story
+Hay sinagogas muy antiguas. | יש בתי כנסת עתיקים מאוד. | tags=site
+Muchos artistas tienen sus galerías aquí. | לאמנים רבים יש כאן גלריות. | tags=site
+@explain
+Q: איך תסביר במשפט אחד מה מפורסמת בו צפת? | Safed es famosa por la cábala. | צפת מפורסמת בזכות הקבלה.
+Q: איך תגיד מהי הקבלה? | La cábala es la tradición mística del judaísmo. | הקבלה היא המסורת המיסטית של היהדות.
+Q: איך תגיד מה יש ברחובות האבן? | Muchos artistas tienen sus galerías aquí. | לאמנים רבים יש כאן גלריות.
+Q: איך תגיד למה יהודים רבים הגיעו לצפת? | Muchos judíos expulsados de España vinieron a Safed. | יהודים רבים שגורשו מספרד הגיעו לצפת.
+@simplify
+S: En el siglo dieciséis llegaron a Safed muchos sabios judíos, y la ciudad se convirtió en un gran centro de la cábala. | במאה השש עשרה הגיעו לצפת חכמים יהודים רבים, והעיר הפכה למרכז גדול של הקבלה. => Safed es la ciudad de la cábala. | צפת היא עיר הקבלה.
+S: Las calles de piedra de Safed están llenas de galerías de arte, pequeñas sinagogas y tiendas con velas y recuerdos. | רחובות האבן של צפת מלאים גלריות אמנות, בתי כנסת קטנים וחנויות עם נרות ומזכרות. => Hay galerías en las calles. | יש גלריות ברחובות.
+S: Safed está en las montañas, a mucha altura, y por eso el aire es fresco y la vista de la Galilea es preciosa. | צפת נמצאת בהרים, בגובה רב, ולכן האוויר צח והנוף של הגליל יפהפה. => Safed tiene aire fresco. | בצפת יש אוויר צח.
+
+@topic id=t24 | title=מצדה | es=Masada | icon=🏜️ | tags=history,archaeology,nature | blurb=מבצר בראש צוק מעל מדבר יהודה, עם ארמונות הורדוס וסיפור המצור הרומי.
+@core
+Masada | מצדה | tags=site
+la fortaleza | המבצר | tags=site
+el teleférico | הרכבל | tags=road
+el camino de la serpiente | שביל הנחש | tags=site
+el amanecer | הזריחה | tags=time
+el desierto | המדבר | tags=site
+el palacio | הארמון | tags=site
+el asedio | המצור | tags=story
+los romanos | הרומאים | tags=story
+@extra
+Masada es una fortaleza sobre una montaña en el desierto. | מצדה היא מבצר על הר במדבר. | tags=site
+El rey Herodes construyó aquí palacios. | המלך הורדוס בנה כאן ארמונות. | tags=story
+Se puede subir en teleférico. | אפשר לעלות ברכבל. | tags=site
+Algunas personas suben a pie por el camino de la serpiente. | יש אנשים שעולים ברגל בשביל הנחש. | tags=site
+Muchos suben para ver el amanecer. | רבים עולים כדי לראות את הזריחה. | tags=time
+Hace casi dos mil años, un grupo de judíos resistió aquí a los romanos. | לפני כמעט אלפיים שנה, קבוצת יהודים התנגדה כאן לרומאים. | tags=story
+Los romanos rodearon la fortaleza. | הרומאים הקיפו את המבצר. | tags=story
+Cuidado con el sol. | זהירות מהשמש. | tags=site
+@explain
+Q: איך תגיד לאורחים איך עולים למצדה בקלות? | Se puede subir en teleférico. | אפשר לעלות ברכבל.
+Q: איך תסביר במשפט אחד מי בנה ארמונות במצדה? | El rey Herodes construyó aquí palacios. | המלך הורדוס בנה כאן ארמונות.
+Q: איך תגיד למה עולים בבוקר מוקדם? | Muchos suben para ver el amanecer. | רבים עולים כדי לראות את הזריחה.
+Q: איך תזהיר את האורחים מהחום? | Cuidado con el sol. | זהירות מהשמש.
+@simplify
+S: Masada es una fortaleza sobre una montaña en el desierto, donde el rey Herodes construyó palacios hace más de dos mil años. | מצדה היא מבצר על הר במדבר, שבו המלך הורדוס בנה ארמונות לפני יותר משני אלפי שנה. => Herodes construyó palacios en la montaña. | הורדוס בנה ארמונות בהר.
+S: Hay dos maneras de subir a Masada: en teleférico, que es rápido, o a pie por el camino de la serpiente, que es más largo. | יש שתי דרכים לעלות למצדה: ברכבל, שהוא מהיר, או ברגל בשביל הנחש, שהוא ארוך יותר. => Hay dos maneras de subir. | יש שתי דרכים לעלות.
+S: Los romanos rodearon la fortaleza y la atacaron, y esta historia es muy conocida en Israel. | הרומאים הקיפו את המבצר ותקפו אותו, והסיפור הזה מוכר מאוד בישראל. => Los romanos atacaron la fortaleza. | הרומאים תקפו את המבצר.
+
+@topic id=t25 | title=ים המלח | es=El Mar Muerto | icon=🧂 | tags=nature | blurb=המקום הנמוך ביותר על פני היבשה, עם מים מלוחים מאוד שאפשר לצוף בהם.
+@core
+el Mar Muerto | ים המלח | tags=site
+el punto más bajo | הנקודה הנמוכה ביותר | tags=site
+la sal | המלח | tags=site
+flotar | לצוף | tags=site
+el barro | הבוץ | tags=site
+Ein Bokek | עין בוקק | tags=site
+el protector solar | קרם ההגנה | בפרו ובמקסיקו אומרים גם "bloqueador" | tags=site
+los ojos | העיניים | tags=site
+el nivel del agua | מפלס המים | tags=story
+@extra
+Es el punto más bajo de la Tierra. | זו הנקודה הנמוכה ביותר על פני כדור הארץ. | tags=site
+Estamos a más de cuatrocientos metros bajo el nivel del mar. | אנחנו יותר מארבע מאות מטר מתחת לגובה פני הים. | tags=site
+El agua tiene mucha sal. | במים יש הרבה מלח. | tags=site
+Por eso se puede flotar. | בגלל זה אפשר לצוף. | tags=site
+El barro es bueno para la piel. | הבוץ טוב לעור. | tags=site
+Cuidado con los ojos. | זהירות עם העיניים. | tags=site
+No se quede mucho tiempo en el agua. | אל תישארו הרבה זמן במים. | tags=site
+Use protector solar y tome mucha agua. | השתמשו בקרם הגנה ושתו הרבה מים. | tags=site
+El nivel del agua baja cada año. | מפלס המים יורד בכל שנה. | tags=story
+@explain
+Q: איך תסביר במשפט אחד מה מיוחד בים המלח? | Es el punto más bajo de la Tierra. | זו הנקודה הנמוכה ביותר על פני כדור הארץ.
+Q: איך תסביר למה אפשר לצוף? | El agua tiene mucha sal. | במים יש הרבה מלח.
+Q: איך תזהיר את האורחים לפני הכניסה למים? | Cuidado con los ojos. | זהירות עם העיניים.
+Q: איך תגיד מה קורה למפלס המים? | El nivel del agua baja cada año. | מפלס המים יורד בכל שנה.
+@simplify
+S: El agua del Mar Muerto tiene tanta sal que el cuerpo flota sin esfuerzo, y por eso es muy divertido para los visitantes. | במים של ים המלח יש כל כך הרבה מלח שהגוף צף בלי מאמץ, ולכן זה מאוד כיף למבקרים. => Aquí se puede flotar. | כאן אפשר לצוף.
+S: Es importante no tocarse los ojos con las manos mojadas, porque el agua salada arde mucho, y también hay que usar protector solar. | חשוב לא לגעת בעיניים עם ידיים רטובות, כי המים המלוחים צורבים מאוד, וצריך גם קרם הגנה. => Cuidado con los ojos. | זהירות עם העיניים.
+S: Cada año el nivel del Mar Muerto baja, y por eso el paisaje alrededor del mar cambia poco a poco. | בכל שנה מפלס ים המלח יורד, ולכן הנוף סביב הים משתנה לאט לאט. => El mar está bajando. | הים יורד.
+
+@topic id=t26 | title=עין גדי, קומראן ויריחו | es=Ein Guedi, Qumrán y Jericó | icon=📜 | tags=nature,archaeology,christianity,history | blurb=נווה מדבר עם מפל ויעלים, המערות של מגילות ים המלח ויריחו העתיקה.
+@core
+el oasis | נווה המדבר | tags=site
+la cascada | המפל | tags=site
+la cabra montés | היעל | tags=site
+Qumrán | קומראן | tags=site
+los Rollos del Mar Muerto | מגילות ים המלח | tags=story
+la cueva | המערה | tags=site
+Jericó | יריחו | tags=site
+la ciudad antigua | העיר העתיקה | tags=story
+el Monte de la Tentación | הר הפיתוי | tags=story
+@extra
+Ein Guedi es un oasis en medio del desierto. | עין גדי הוא נווה מדבר באמצע המדבר. | tags=site
+Aquí hay una cascada y agua fresca. | כאן יש מפל ומים קרירים. | tags=site
+Mire, hay cabras montesas. | תראו, יש כאן יעלים. | tags=site
+En Qumrán encontraron los Rollos del Mar Muerto. | בקומראן מצאו את מגילות ים המלח. | tags=story
+Los rollos tienen unos dos mil años. | למגילות יש בערך אלפיים שנה. | tags=story
+Los rollos estaban en cuevas. | המגילות היו במערות. | tags=story
+Jericó es una de las ciudades más antiguas del mundo. | יריחו היא אחת הערים העתיקות בעולם. | tags=story
+Jericó está en Cisjordania. | יריחו נמצאת בגדה המערבית. | tags=road
+Según la tradición, Jesús estuvo en este monte, en el desierto. | לפי המסורת, ישו שהה בהר הזה, במדבר. | tags=story
+@explain
+Q: איך תסביר במשפט אחד מהו עין גדי? | Ein Guedi es un oasis en el desierto. | עין גדי הוא נווה מדבר במדבר.
+Q: איך תגיד מה מצאו בקומראן? | En Qumrán encontraron los Rollos del Mar Muerto. | בקומראן מצאו את מגילות ים המלח.
+Q: איך תגיד כמה עתיקה יריחו? | Jericó es una de las ciudades más antiguas del mundo. | יריחו היא אחת הערים העתיקות בעולם.
+Q: איך תגיד איפה נמצאת יריחו? | Jericó está en Cisjordania. | יריחו נמצאת בגדה המערבית.
+@simplify
+S: En Ein Guedi hay una reserva natural con cascadas, agua fresca y cabras montesas, en medio del desierto y cerca del Mar Muerto. | בעין גדי יש שמורת טבע עם מפלים, מים קרירים ויעלים, באמצע המדבר ולא רחוק מים המלח. => Es un oasis con cascadas. | זה נווה מדבר עם מפלים.
+S: Hace casi ochenta años, un pastor encontró en unas cuevas cerca de Qumrán unos rollos muy antiguos con textos de la Biblia. | לפני כמעט שמונים שנה, רועה מצא במערות ליד קומראן מגילות עתיקות מאוד עם טקסטים מהתנ"ך. => Encontraron rollos en las cuevas. | מצאו מגילות במערות.
+S: Jericó es una ciudad pequeña con palmeras, y la gente dice que es una de las ciudades más antiguas del mundo. | יריחו היא עיר קטנה עם דקלים, ואומרים שהיא אחת הערים העתיקות בעולם. => Jericó es muy antigua. | יריחו עתיקה מאוד.
+
+@topic id=t27 | title=הנגב, באר שבע ואילת | es=El Néguev, Beerseba y Eilat | icon=🐪 | tags=nature,culture | blurb=המדבר הדרומי, העיר באר שבע, מכתש רמון, ואילת על הים האדום.
+@core
+el Néguev | הנגב | tags=site
+el desierto | המדבר | tags=site
+Beerseba | באר שבע | tags=site
+el pozo | הבאר | tags=story
+el cráter Ramón | מכתש רמון | tags=site
+Eilat | אילת | tags=site
+el Mar Rojo | הים האדום | tags=site
+hacer snorkel | לעשות שנורקלינג | tags=site
+los beduinos | הבדואים | tags=culture
+@extra
+El Néguev es un gran desierto en el sur de Israel. | הנגב הוא מדבר גדול בדרום ישראל. | tags=site
+Beerseba está en el Néguev. | באר שבע נמצאת בנגב. | tags=site
+Según la Biblia, Abraham hizo un pozo en Beerseba. | לפי התנ"ך, אברהם חפר באר בבאר שבע. | tags=story
+David Ben-Gurión vivió en Sde Boker, en el desierto. | דוד בן גוריון חי בשדה בוקר, במדבר. | tags=story
+El cráter Ramón es un valle enorme en el desierto. | מכתש רמון הוא עמק עצום במדבר. | tags=site
+No lo hizo un meteorito. | לא מטאוריט יצר אותו. | tags=site
+Eilat está en el sur, junto al Mar Rojo. | אילת נמצאת בדרום, ליד הים האדום. | tags=site
+En Eilat se puede hacer snorkel y ver peces de colores. | באילת אפשר לעשות שנורקלינג ולראות דגים צבעוניים. | tags=site
+Los beduinos viven en el desierto desde hace mucho tiempo. | הבדואים חיים במדבר כבר הרבה זמן. | tags=culture
+Los beduinos son muy hospitalarios. | הבדואים מאוד מכניסי אורחים. | tags=culture
+@explain
+Q: איך תסביר במשפט אחד מהו הנגב? | El Néguev es un gran desierto en el sur. | הנגב הוא מדבר גדול בדרום.
+Q: איך תגיד איפה נמצאת אילת? | Eilat está en el sur, junto al Mar Rojo. | אילת נמצאת בדרום, ליד הים האדום.
+Q: איך תגיד מה אפשר לעשות באילת? | En Eilat se puede hacer snorkel. | באילת אפשר לעשות שנורקלינג.
+Q: איך תתאר את מכתש רמון? | El cráter Ramón es un valle enorme. | מכתש רמון הוא עמק עצום.
+@simplify
+S: Beerseba es la ciudad más grande del Néguev, y según la Biblia el patriarca Abraham hizo allí un pozo hace mucho tiempo. | באר שבע היא העיר הגדולה בנגב, ולפי התנ"ך אברהם האבות חפר שם באר לפני זמן רב. => Abraham hizo un pozo aquí. | אברהם חפר כאן באר.
+S: En Eilat el agua del Mar Rojo es transparente y tranquila, y se pueden ver corales y peces de muchos colores. | באילת מי הים האדום שקופים ורגועים, ואפשר לראות אלמוגים ודגים בצבעים רבים. => En Eilat hay peces de colores. | באילת יש דגים צבעוניים.
+S: Los beduinos viven desde hace siglos en el desierto del Néguev, y a muchos visitantes les ofrecen té y café con mucha hospitalidad. | הבדואים חיים מאות שנים במדבר הנגב, ולמבקרים רבים הם מגישים תה וקפה באירוח רב. => Los beduinos son hospitalarios. | הבדואים מכניסי אורחים.

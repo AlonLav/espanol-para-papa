@@ -1,0 +1,134 @@
+# -*- coding: utf-8 -*-
+"""Assemble the single-file app: content -> JSON, src/* -> inline script/style, CSP hashes."""
+import base64, glob, hashlib, json, os, re, sys
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, 'build'))
+import contentlib, guide_data
+
+ALLOWED_TAGS = contentlib.TAGS
+APP_VERSION = '1.5.0'
+
+def compact_words(ws):
+    return [[w['st']] + w['s'] for w in ws]
+
+def build_data():
+    files = sorted(glob.glob(os.path.join(ROOT, 'content', 'units_*.txt'))) + sorted(glob.glob(os.path.join(ROOT, 'content', 'topics_*.txt'))) + sorted(glob.glob(os.path.join(ROOT, 'content', 'bank_*.txt')))
+    ctx = contentlib.parse_files(files)
+    contentlib.check_structure(ctx)
+    errs = [i for i in ctx.issues if i[0] == 'ERROR']
+    if errs:
+        for e in errs: print(e)
+        raise SystemExit('content has errors')
+    items = {}
+    for iid, r in ctx.items.items():
+        o = {'es': r['es'], 'he': r['he'], 'w': compact_words(r['w'])}
+        if r.get('tip'): o['tip'] = r['tip']
+        tg = [t for t in r.get('tags', []) if t in ALLOWED_TAGS]
+        if tg: o['tags'] = tg
+        items[iid] = o
+    def sent(s):
+        o = {'es': s['es'], 'he': s['he'], 'w': compact_words(s['w'])}
+        if 'r' in s: o['r'] = s['r']
+        if 'q' in s: o['q'] = s['q']
+        return o
+    def num(u): return int(re.sub(r'\D', '', u['id']) or 0)
+    units = []
+    for u in sorted(ctx.units, key=lambda u: (u['order'] if u.get('order') is not None else (num(u) + 1) * 10, num(u))):
+        units.append({'id': u['id'], 'title': u['title'], 'es': u['es'], 'icon': u['icon'], 'desc': u['desc'],
+                      'lessons': [{'id': l['id'], 'title': l['title'], 'goal': l['goal'], 'intro': l['intro'], 'items': l['items'], 'hw': l['homework']} for l in u['lessons']],
+                      'dialogs': [{'id': d['id'], 'title': d['title'], 'situation': d['situation'], 'turns': [sent(t) for t in d['turns']]} for d in u['dialogs']]})
+    topics = []
+    for t in sorted(ctx.topics, key=num):
+        topics.append({'id': t['id'], 'title': t['title'], 'es': t['es'], 'icon': t['icon'], 'tags': t['tags'], 'blurb': t['blurb'],
+                       'core': t['core'], 'extra': t['extra'],
+                       'explain': [sent(x) for x in t['explain']],
+                       'simplify': [{'long': sent(x['long']), 'short': sent(x['short'])} for x in t['simplify']]})
+    banks = [{'id': b['id'], 'title': b['title'], 'es': b['es'], 'icon': b['icon'], 'kw': b['kw'], 'items': b['items']} for b in sorted(ctx.banks, key=num)]
+    # guide items (cognates etc.) get words too
+    import eslib
+    def gi(es): return compact_words(eslib.words_info(es))
+    g = guide_data.GUIDE
+    for card in g['difficulties']:
+        for ex in card['examples']: ex['w'] = gi(ex['es'])
+    for card in g['cognates']: card['w'] = gi(card['es'])
+    for row in g['dialects']:
+        for v in row['variants']: v['w'] = gi(v['es'])
+    for ff in g['falsefriends']: ff['w'] = gi(ff['es'])
+    data = {'v': 1, 'appVersion': APP_VERSION, 'units': units, 'topics': topics, 'banks': banks, 'items': items, 'guide': g, 'interests': guide_data.INTERESTS, 'lex': eslib.LEX_RAW}
+    return data
+
+PUNCT = re.compile(r'[¿?¡!,.;:"“”()«»…—–]')
+def akey(t):
+    import unicodedata
+    return re.sub(r'\s+', ' ', unicodedata.normalize('NFC', t).strip()).lower()
+def hash8(t):
+    h = 0x811c9dc5
+    for cu in t.encode('utf-16-le').hex() and [int.from_bytes(t.encode('utf-16-le')[i:i+2], 'little') for i in range(0, len(t.encode('utf-16-le')), 2)]:
+        h ^= cu; h = (h * 0x01000193) & 0xffffffff
+    return '%08x' % h
+def gen_sentences(data):
+    """All sentences the in-app sentence builder can produce (same JS code, run with node) so they get recorded too."""
+    import subprocess, tempfile
+    src = open(os.path.join(ROOT, 'src', '45_views_c.js'), encoding='utf-8').read()
+    seg = src[src.index('/* concrete nouns only'):src.index('function genSentences')]
+    tmp = tempfile.NamedTemporaryFile('w', suffix='.json', delete=False, encoding='utf-8'); json.dump(data, tmp, ensure_ascii=False); tmp.close()
+    js = ("const D=JSON.parse(require('fs').readFileSync(process.argv[1],'utf8'));const ITEMS=D.items;for(const id in ITEMS)ITEMS[id].id=id;"
+          "const BANKS=D.banks,TOPICS=D.topics;" + seg +
+          ";console.log(JSON.stringify(allGenSentences([...BANKS.flatMap(b=>b.items),...TOPICS.flatMap(t=>[...t.core,...t.extra])])));")
+    r = subprocess.run(['node', '-e', js, tmp.name], capture_output=True, text=True)
+    os.unlink(tmp.name)
+    if r.returncode: raise SystemExit('generator export failed: ' + r.stderr[:500])
+    return json.loads(r.stdout)
+
+def audio_texts(data):
+    texts = []
+    for it in data['items'].values(): texts.append(it['es'])
+    for u in data['units']:
+        for d in u['dialogs']: texts += [t['es'] for t in d['turns']]
+    for t in data['topics']:
+        texts += [x['es'] for x in t['explain']]; texts += [x['long']['es'] for x in t['simplify']] + [x['short']['es'] for x in t['simplify']]
+    g = data['guide']
+    for c in g['difficulties']: texts += [e['es'] for e in c['examples']]
+    texts += [c['es'] for c in g['cognates']] + [f['es'] for f in g['falsefriends']]
+    for r in g['dialects']: texts += [v['es'] for v in r['variants']]
+    words = []
+    for t in texts:
+        for w in t.split():
+            w2 = PUNCT.sub('', w)
+            if re.search(r'[A-Za-záéíóúüñÁÉÍÓÚÑ0-9]', w2): words.append(w2)
+    texts += gen_sentences(data)
+    import eslib
+    texts += [' '.join(eslib.num_words(i)) for i in range(0, 1001)]
+    out, seen = [], set()
+    for t in texts + words:
+        k = akey(t)
+        if k in seen: continue
+        seen.add(k); out.append({'text': t.strip(), 'output_file': 'audio/' + hash8(k) + '.wav'})
+    return out
+
+def main():
+    data = build_data()
+    al = audio_texts(data)
+    with open(os.path.join(ROOT, 'dist', 'audio-list.jsonl'), 'w', encoding='utf-8') as fh:
+        for o in al: fh.write(json.dumps(o, ensure_ascii=False) + '\n')
+    print('audio list:', len(al), 'lines')
+    j = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c').replace('\u2028', '\\u2028').replace('\u2029', '\\u2029')
+    cver = hashlib.sha1(j.encode('utf-8')).hexdigest()[:10]
+    css = open(os.path.join(ROOT, 'src', 'app.css'), encoding='utf-8').read()
+    parts = sorted(glob.glob(os.path.join(ROOT, 'src', '[0-9]*.js')))
+    js = '\n'.join(open(p, encoding='utf-8').read() for p in parts)
+    js = js.replace('__CONTENT_VERSION__', cver).replace('__APP_VERSION__', APP_VERSION)
+    h_js = base64.b64encode(hashlib.sha256(js.encode('utf-8')).digest()).decode()
+    h_css = base64.b64encode(hashlib.sha256(css.encode('utf-8')).digest()).decode()
+    csp = ("default-src 'none'; script-src 'sha256-%s'; style-src 'sha256-%s'; img-src data: blob:; media-src blob: file:; "
+           "connect-src 'none'; font-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'") % (h_js, h_css)
+    tpl = open(os.path.join(ROOT, 'src', 'template.html'), encoding='utf-8').read()
+    icon = 'data:image/png;base64,' + base64.b64encode(open(os.path.join(ROOT, 'brand', 'logo-128.png'), 'rb').read()).decode()
+    html = tpl.replace('__ICON__', icon).replace('__CSP__', csp).replace('__CSS__', css).replace('__DATA__', j).replace('__JS__', js)
+    out = os.path.join(ROOT, 'dist', 'espanol-para-papa.html')
+    open(out, 'w', encoding='utf-8').write(html)
+    n_items = len(data['items']); n_les = sum(len(u['lessons']) for u in data['units'])
+    print('built', out, '%d KB' % (len(html.encode('utf-8')) // 1024), '| units', len(data['units']), 'lessons', n_les, 'topics', len(data['topics']), 'banks', len(data['banks']), 'items', n_items, '| content', cver)
+
+if __name__ == '__main__':
+    main()

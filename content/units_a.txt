@@ -1,0 +1,193 @@
+# Units u0-u3
+@unit id=u0 | title=הצלילים של הספרדית | es=Los sonidos | icon=🔊 | desc=הצלילים והטעמים של הספרדית, ובעיקר מה שונה מעברית.
+@lesson id=u0l1 | title=חמש התנועות | goal=בסוף השיעור תדע לבטא את חמש התנועות הספרדיות בצורה נקייה | intro=בספרדית יש חמש תנועות בלבד: a-e-i-o-u. הן נשמעות כמו בעברית, ואתה כבר בעמדת יתרון.
+Ana | אנה | A תמיד "אַ", בלי שינוי
+casa | בית | ארבע אותיות, ארבע הברות קצרות ונקיות: קָ·סָה
+mesa | שולחן | E היא "אֶ" קצרה כמו ב"עֶלֶף"
+sí | כן | I היא "אִי", כמו בעברית
+uno | אחד | U היא "אוּ"; לא נשמעת כמו "יוּ" באנגלית
+solo | לבד, רק | O היא "אוֹ" נקייה, בלי "אוּ" בסוף
+hola | שלום | ה' אינה נשמעת, ה-O בסוף נשארת אוֹ | tags=greet
+taxi | מונית | אקס: "טַק·סִי", כמו שאתה אומר ביום-יום
+@homework
+- אמור בקול חמש פעמים ברצף: a, e, i, o, u, בלי למתוח את התנועה.
+- בנסיעה הבאה אמור לעצמך "casa, mesa, solo" בכל פעם שאתה עומד ברמזור.
+@lesson id=u0l2 | title=עיצורים ידידותיים | goal=בסוף השיעור תדע להגות J כמו ח', R מתגלגלת, ו-B/V כצליל אחד | intro=כאן יש חדשות טובות: J היא ח', ו-R מתגלגלת קרובה לר' שלך. ההבדל הקטן בין R אחת לשתיים משנה משמעות.
+jardín | גן | J בספרדית היא ח' (חַרְדִין). בדיוק כמו בעברית
+Jerusalén | ירושלים | גם כאן J = ח': חֶרוּסָלֶן, והטעם בסוף
+pero | אבל | R אחת בין תנועות היא "ר" קצרה וקלה
+perro | כלב | RR היא גלגול ארוך: פֶּרוֹ ← פֶּרְרוֹ
+caro | יקר | R אחת. תשים לב שזה לא "carro"
+carro | מכונית | RR מתגלגלת. באמריקה הלטינית קוראים כך למכונית
+vino | יין | V ו-B הם אותו צליל בספרדית, כמו ב' בעברית, בלי ו'
+bueno | טוב | B כמו ב' רכה; גם כאן אין הבדל בין B ל-V
+bien | טוב, בסדר | tags=talk
+@homework
+- אמור "pero, perro" ו-"caro, carro" כמה פעמים ושמע שהגלגול ברור.
+- אמור "jardín, Jerusalén, joven" והרגש שהח' יוצאת מהגרון כמו בעברית.
+@lesson id=u0l3 | title=האותיות המסובכות | goal=בסוף השיעור תדע להגות H, LL, Ñ, CH, C, Z, G ו-QU | intro=כמה אותיות מתנהגות אחרת ממה שנראה. נעבור עליהן אחת אחת עם מילה לדוגמה.
+hotel | מלון | H שקטה לגמרי: אוֹ·טֶל. כך גם hora (שעה) ו-hijo (בן) | tags=hotel
+calle | רחוב | LL נשמעת כמו י': קָ·יֶה. כך גם yo (אני) ו-llave (מפתח) | tags=road
+señor | אדון | Ñ היא "ני" כמו ב"ניר"; כך גם mañana (מחר) ו-español
+mucho | הרבה | CH היא צ' כמו ב"צ'יפס"
+cerca | קרוב | לפני E ו-I האות C נשמעת כמו ס' (בלטינית). לפני A,O,U היא ק': casa
+zapato | נעל | Z נשמעת כמו ס' באמריקה הלטינית. בספרד C ו-Z נהגות כמו TH באנגלית (think)
+gente | אנשים | G לפני E/I היא ח': חֶן·טֶה. לפני A/O/U היא ג': gato (חתול)
+guitarra | גיטרה | GU לפני E/I נותנת ג' קשה, וה-U שקטה: גִי·טָ·רָה
+queso | גבינה | QU נשמעת ק', וה-U שקטה. כך גם quiero (אני רוצה) | tags=food
+@homework
+- אמור בקול "señor, mañana, español" וודא שהנ' נשמעת כמו "ני".
+- אמור "gente" ואחר כך "gato" כדי להרגיש את ההבדל בין ח' לג'.
+@lesson id=u0l4 | title=הטעם והסימנים | goal=בסוף השיעור תדע איפה נופל הטעם, ומה עושים הסימנים ´ ¿ ¡ | intro=בספרדית הטעם צפוי. מילה שנגמרת בתנועה, ב-n או ב-s: הטעם לפני האחרונה. אחרת: באחרונה. סימן ´ שובר את הכלל.
+hablo | אני מדבר | נגמרת בתנועה, לכן הטעם לפני האחרונה: ˈאַ·בְּלוֹ
+hablar | לדבר | נגמרת ב-r, לכן הטעם באחרונה: אַ·בְּלָר
+café | קפה | הסימן ´ אומר: הטעם כאן, בהברה האחרונה | tags=food
+teléfono | טלפון | הסימן ´ מראה: הטעם בהברה השנייה, לא לפני האחרונה
+también | גם | נגמרת ב-n, אבל הסימן ´ מזיז את הטעם להברה האחרונה
+estación | תחנה | נגמרת ב-n, והסימן ´ מעביר את הטעם לסוף | tags=road
+como | אני אוכל, כמו | בלי סימן: "כמו" או "אני אוכל"
+¿Cómo? | איך? | עם סימן ´ זו מילת שאלה: "איך". גם כאן הטעם על ה-O | tags=fix
+¡Qué bien! | איזה יופי! | סימני ¿ ו-¡ באים גם בתחילת המשפט, כדי להזהיר שעוד רגע שאלה או קריאה | tags=talk
+@homework
+- אמור "hablo" ו-"hablar" והרגש איפה הטעם נופל בכל אחת.
+- בחר בנסיעה שלוש מילים בספרדית שאתה שומע, ונחש איפה הטעם לפי הכלל.
+
+@unit id=u1 | title=ברכות ונימוס | es=Saludos y cortesía | icon=👋 | desc=לברך, להודות ולהתנהג בנימוס, כדי שהאורחים יחושו בנוח מהרגע הראשון.
+@lesson id=u1l1 | title=ברכות לפי שעות היום | goal=בסוף השיעור תדע לברך ולהיפרד בכל שעה ביום | intro=בספרדית מברכים לפי שעת היום. ברכה חמה בפתיחה עושה חצי מהעבודה.
+Hola | שלום | ברכה לכל שעה, לא רשמית וידידותית | tags=greet
+Buenos días | בוקר טוב | "días" ברבים. מברכים כך עד הצהריים | tags=greet
+Buenas tardes | צהריים טובים, אחר צהריים טובים | "tardes" ברבים, מהצהריים עד הערב | tags=greet
+Buenas noches | ערב טוב, לילה טוב | משמש גם בערב לשלום וגם בלילה להיפרד | tags=greet
+Adiós | להתראות, שלום | tags=bye
+Hasta luego | להתראות עוד מעט | tags=bye
+Hasta mañana | להתראות מחר | נוח לומר בסוף יום סיור כשממשיכים מחר | tags=bye
+¡Buen viaje! | נסיעה טובה! | tags=bye
+@homework
+- בנסיעה הבאה ברך את הלקוח הראשון ב-Buenos días או Buenas tardes, לפי השעה.
+- בסוף היום אמור "Hasta mañana" לעצמך בקול, פעמיים.
+@lesson id=u1l2 | title=נימוס בסיסי | goal=בסוף השיעור תדע להודות, לבקש סליחה ולבקש רשות | intro=כמה מילים קטנות שמשנות את כל האווירה. השתמש בהן בלי בושה.
+Por favor | בבקשה (כשמבקשים) | משתמשים כשמבקשים משהו | tags=respect
+Gracias | תודה | tags=respect
+Muchas gracias | תודה רבה | "muchas" כי gracias ברבים | tags=respect
+De nada | על לא דבר | tags=respect
+Perdón | סליחה | אומרים כשנתקלים במישהו או כשטעית | tags=respect
+Disculpe | סלח לי, סליחה | צורה מנומסת פנייה אל "usted" | tags=respect
+Con permiso | ברשותך, סליחה (כדי לעבור) | אומרים כשרוצים לעבור או להיכנס | tags=respect
+Con mucho gusto | בשמחה רבה | tags=respect
+No hay problema | אין בעיה | tags=respect
+@homework
+- אמור "Gracias" ו-"De nada" לאורך יום שלם, גם בעברית ביניהם.
+- בפעם הבאה שתבקש משהו מהלקוח, הוסף "por favor".
+@lesson id=u1l3 | title=קבלת פנים ומה שלומך | goal=בסוף השיעור תדע לקבל אורחים ולשאול מה שלומם | intro=זה השיעור שעליו תשתמש הכי הרבה ברגע שהלקוחות נכנסים למונית. לך עם החיוך.
+Sí | כן | tags=talk
+No | לא | tags=talk
+Bienvenidos | ברוכים הבאים | לקבוצה או לזוג, ברבים. ליחיד: bienvenido, ליחידה: bienvenida | tags=greet
+Bienvenidos a Israel | ברוכים הבאים לישראל | tags=greet
+Bienvenidos a Jerusalén | ברוכים הבאים לירושלים | tags=greet
+Mucho gusto | נעים מאוד | tags=greet
+Encantado | נעים מאוד, שמח להכיר | אתה גבר, ולכן "encantado". אישה אומרת "encantada" | tags=greet
+¿Cómo está usted? | מה שלומך? | רשמי, ליחיד | tags=talk
+¿Cómo están ustedes? | מה שלומכם? | לקבוצה או לזוג | tags=talk
+Muy bien, gracias. ¿Y usted? | טוב מאוד, תודה. ואתה? | tags=talk
+¿Todo bien? | הכול בסדר? | נוח לשאול באמצע הנסיעה | tags=talk
+@homework
+- תרגל בקול: "Bienvenidos a Jerusalén. ¿Cómo están ustedes?"
+- ענה לעצמך: "Muy bien, gracias. ¿Y usted?" ושמע איך זה נשמע.
+@dialog id=u1d1 | title=פגישה ראשונה בשדה התעופה | situation=אתה מקבל זוג אורחים בבוקר
+T: Buenos días. | בוקר טוב.
+D: Buenos días. Bienvenidos a Israel. | בוקר טוב. ברוכים הבאים לישראל.
+T: Muchas gracias. Mucho gusto. | תודה רבה. נעים מאוד.
+D: Encantado. ¿Cómo están ustedes? | נעים מאוד. מה שלומכם?
+T: Muy bien, gracias. ¿Y usted? | טוב מאוד, תודה. ואתה?
+D: Muy bien, gracias. | טוב מאוד, תודה.
+@dialog id=u1d2 | title=סוף יום סיור | situation=אתה נפרד מהאורחים בערב
+T: Muchas gracias por todo. | תודה רבה על הכול.
+D: De nada. Con mucho gusto. | על לא דבר. בשמחה רבה.
+T: Hasta mañana. | להתראות מחר.
+D: Hasta mañana. Buenas noches. | להתראות מחר. ערב טוב.
+
+@unit id=u2 | title=כשאני לא מבין | es=Cuando no entiendo | icon=🆘 | desc=משפטי הצלה לשיחה: לבקש לדבר לאט, לחזור ולהסביר.
+@lesson id=u2l1 | title=לא הבנתי | goal=בסוף השיעור תדע להגיד שלא הבנת ולבקש עזרה בנימוס | intro=אל תפחד לא להבין. אורחים מעריכים נהג שמבקש בנימוס שיחזרו. אלה המשפטים שיצילו אותך.
+No entiendo | אני לא מבין | tags=fix
+Más despacio, por favor | יותר לאט, בבקשה | tags=fix
+¿Puede repetir? | אפשר לחזור על זה? | tags=fix
+Un momento | רגע | tags=fix,time
+No hablo mucho español | אני לא מדבר הרבה ספרדית | tags=fix
+Estoy aprendiendo español | אני לומד ספרדית | tags=fix,talk
+Entiendo un poco | אני מבין קצת | tags=fix
+¿Habla inglés? | אתה מדבר אנגלית? | ליחיד. לקבוצה: ¿hablan inglés? | tags=fix
+Hablo hebreo e inglés | אני מדבר עברית ואנגלית | "e" במקום "y" לפני מילה שמתחילה ב-i, כדי שלא יהיו שני צלילי "אי" ברצף | tr=ˈאַ·בְּלוֹ אֶ·ˈבְּרֵ·או אֶ אִינ·ˈגְלֶס | tags=fix,talk
+@homework
+- אמור בקול "No entiendo. Más despacio, por favor." כמו שאתה אומר "תודה".
+- בפעם הבאה שלא תבין מישהו, נסה "¿Puede repetir?" לפני שאתה עובר לאנגלית.
+@lesson id=u2l2 | title=להבין ולהרגיע | goal=בסוף השיעור תדע לשאול מה פירוש מילה ולהרגיע אורחים | intro=עכשיו נשאל על מילים ונלמד להגיד שהכול בסדר. חצי מהשיחה היא ליצור אווירה נעימה.
+¿Cómo se dice esto? | איך אומרים את זה? | tags=fix
+¿Qué significa? | מה זה אומר? | tags=fix
+Claro | ברור | tags=talk
+Perfecto | מצוין | tags=talk
+Ya entiendo | עכשיו אני מבין | tags=fix
+No se preocupe | אל תדאג | פנייה מנומסת ל-usted | tags=talk
+Tranquilo | רגוע, בלי לחץ | לאישה אומרים "tranquila" | tags=talk
+¿Entiende usted? | אתה מבין? | tags=fix
+Un momento, por favor | רגע, בבקשה | tags=fix,time
+@homework
+- נסה "¿Cómo se dice esto?" פעם אחת על חפץ שאתה רואה, ושמע את התשובה.
+- אמור "No se preocupe" ו-"Tranquilo" כמה פעמים ברצף עם חיוך.
+@dialog id=u2d1 | title=לא הבנתי את האורח | situation=אורח מדבר מהר ואתה לא מבין
+T: Perdone, ¿puede llevarnos al hotel rápido? | סליחה, אפשר לקחת אותנו למלון מהר?
+D: Un momento. No entiendo. Más despacio, por favor. | רגע. אני לא מבין. יותר לאט, בבקשה.
+T: Claro. Al hotel, por favor. | ברור. למלון, בבקשה.
+D: Ah, ya entiendo. No hay problema. | אה, עכשיו אני מבין. אין בעיה.
+T: ¿Habla inglés? | אתה מדבר אנגלית?
+D: Sí, hablo hebreo e inglés. Estoy aprendiendo español. | כן, אני מדבר עברית ואנגלית. אני לומד ספרדית.
+
+@unit id=u3 | title=קצת עליי ועל האורחים | es=Un poco sobre mí | icon=🙋‍♂️ | desc=להציג את עצמך, לשאול מאיפה האורחים ולפתוח שיחה.
+@lesson id=u3l1 | title=מי אני ומי אתם | goal=בסוף השיעור תדע להציג את עצמך ולשאול את האורחים לשמם ולארצם | intro=ההיכרות הראשונה: שם, ארץ, עבודה. כל המשפטים קצרים וקלים.
+Me llamo... | קוראים לי... | אחרי "me llamo" אומרים את השמך | tags=greet
+Soy de Israel | אני מישראל | tags=talk
+Soy israelí | אני ישראלי | tags=talk
+Vivo en Jerusalén | אני גר בירושלים | tags=talk
+Soy conductor | אני נהג | tags=talk
+Soy guía | אני מדריך | "guía" מבוטא גִּי·אָה. תמיד באותה צורה לגבר ולאישה | tags=talk
+¿Cómo se llama? | איך קוראים לך? | ל-usted. הוא אומר: "me llamo..." | tags=greet
+¿De dónde es usted? | מאיפה אתה? | tags=talk
+¿De dónde son ustedes? | מאיפה אתם? | tags=talk
+@homework
+- הצג את עצמך בקול: "Me llamo... Soy de Israel. Soy conductor."
+- שאל את הלקוח הבא: "¿De dónde son ustedes?"
+@lesson id=u3l2 | title=מדינות ולאומים | goal=בסוף השיעור תדע לומר מאיפה האורחים לפי מדינה ולאום | intro=רוב האורחים שלך מדינות דוברות ספרדית. נלמד את הפועל ser ואת הלאומים. שים לב: לגבר ולאישה יש סיומת שונה.
+Soy, eres, es, somos, son | אני, אתה, הוא, אנחנו, הם | הפועל ser: soy אני, eres אתה (tú), es הוא או usted, somos אנחנו, son הם או ustedes
+argentino, argentina | ארגנטינאי, ארגנטינאית | לגבר o ולאישה a. המדינה: Argentina
+chileno, chilena | צ'יליאני, צ'יליאנית | המדינה: Chile
+peruano, peruana | פרואני, פרואנית | המדינה: Perú
+español, española | ספרדי, ספרדית | המדינה: España. שימו לב לאות ñ
+mexicano, mexicana | מקסיקני, מקסיקנית | המדינה: México. ה-x נשמעת כמו ח'
+colombiano, colombiana | קולומביאני, קולומביאנית | המדינה: Colombia
+uruguayo, uruguaya | אורוגוואי, אורוגוואית | המדינה: Uruguay
+Somos de Chile | אנחנו מצ'ילה | tags=talk
+¿Son de Argentina? | אתם מארגנטינה? | tags=talk
+Soy israelí | אני ישראלי | "israelí" זהה לגבר ולאישה | tags=talk
+@homework
+- אמור "Soy israelí" ואחר כך שלוש מדינות: "Argentina, Chile, Perú".
+- שאל לקוח אמיתי: "¿Son de Argentina?" או "¿Son de España?"
+@lesson id=u3l3 | title=עבודה ומה אני אוהב | goal=בסוף השיעור תדע לספר על העבודה ולהזמין את האורחים ליום טוב | intro=עכשיו שיחה קלה: מה אתה עושה, מה אתה אוהב, ומה מתוכנן להיום.
+Trabajo todos los días | אני עובד כל יום | tags=talk
+Me gusta mi trabajo | אני אוהב את העבודה שלי | tags=talk
+Me gusta Jerusalén | אני אוהב את ירושלים | tags=talk
+Jerusalén es una ciudad muy especial | ירושלים היא עיר מיוחדת מאוד | tags=talk,site
+Hoy somos amigos | היום אנחנו חברים | tags=talk
+¿Es su primera vez en Israel? | זו הפעם הראשונה שלכם בישראל? | "su" גם ליחיד וגם לרבים כשפונים ב-usted או ustedes | tags=talk
+Tengo un plan para ustedes | יש לי תוכנית בשבילכם | tags=talk
+Vamos a pasar un buen día | נעבור יום טוב | tags=talk,greet
+@homework
+- בפעם הבאה אמור ללקוח: "Vamos a pasar un buen día."
+- תרגל בקול: "Me gusta mi trabajo. Me gusta Jerusalén."
+@dialog id=u3d1 | title=היכרות במונית | situation=זוג אורחים מצ'ילה נכנס למונית
+T: Buenas tardes. Somos de Chile. | צהריים טובים. אנחנו מצ'ילה.
+D: Bienvenidos. Me llamo... Soy israelí. | ברוכים הבאים. קוראים לי... אני ישראלי.
+T: Mucho gusto. ¿Es usted el guía? | נעים מאוד. אתה המדריך?
+D: Sí, soy conductor y guía. | כן, אני נהג ומדריך.
+T: ¿Vive en Jerusalén? | אתה גר בירושלים?
+D: Sí, vivo en Jerusalén. Me gusta mi trabajo. | כן, אני גר בירושלים. אני אוהב את העבודה שלי.
+T: ¡Qué bien! | איזה יופי!
+D: Hoy vamos a pasar un buen día. | היום נעבור יום טוב.

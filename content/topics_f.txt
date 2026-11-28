@@ -1,0 +1,330 @@
+# Topics t28-t38: religions in the Holy Land and Sephardic heritage
+
+@topic id=t28 | title=שלוש דתות בירושלים | es=Tres religiones en Jerusalén | icon=🕊️ | tags=jerusalem,judaism,christianity,islam,culture | blurb=סקירה מכבדת של היהדות, הנצרות והאסלאם בירושלים ושל המקומות הקדושים לכל אחת מהן.
+@core
+la religión | הדת
+el judaísmo | היהדות
+el cristianismo | הנצרות
+el islam | האסלאם
+el lugar sagrado | המקום הקדוש | "Lugar" בזכר, לכן "el lugar" ו"sagrado" בזכר. | tags=site
+la Ciudad Santa | העיר הקדושה
+el creyente | המאמין | tags=talk
+rezar | להתפלל | ה-z נהגית כמו ס' (ספרד) או ס' (אמריקה הלטינית) | tags=site
+respetar | לכבד | tags=respect
+@extra
+Jerusalén es una ciudad sagrada para tres religiones. | ירושלים היא עיר קדושה לשלוש דתות. | tags=story
+Para los judíos, el Muro Occidental es un lugar de oración. | עבור יהודים, הכותל המערבי הוא מקום תפילה. | tags=site
+Para los cristianos, la Iglesia del Santo Sepulcro es un lugar muy importante. | עבור נוצרים, כנסיית הקבר הקדוש היא מקום חשוב מאוד. | tags=site
+Para los musulmanes, la Cúpula de la Roca es un lugar sagrado. | עבור מוסלמים, כיפת הסלע היא מקום קדוש. | tags=site
+En la Ciudad Vieja hay lugares sagrados de las tres religiones. | בעיר העתיקה יש מקומות קדושים של שלוש הדתות. | tags=story
+Aquí viven personas de muchas religiones. | כאן חיים אנשים מדתות רבות. | tags=talk
+Por favor, hablen en voz baja en los lugares de oración. | בבקשה, דברו בקול נמוך במקומות תפילה. | tags=respect
+Cada lugar tiene sus reglas, y es importante respetarlas. | לכל מקום יש כללים משלו וחשוב לכבד אותם. | tags=respect
+@explain
+Q: איך תסביר במשפט אחד למה ירושלים חשובה כל כך? | Jerusalén es sagrada para tres religiones. | ירושלים קדושה לשלוש דתות.
+Q: איך תגיד לקבוצה לכבד את מקומות התפילה? | Por favor, respeten los lugares de oración. | בבקשה, כבדו את מקומות התפילה.
+Q: איך תסביר מה הכותל המערבי עבור יהודים? | Para los judíos es un lugar de oración. | עבור יהודים זה מקום תפילה.
+Q: איך תגיד שבעיר העתיקה יש מקומות קדושים לכולם? | En la Ciudad Vieja hay lugares sagrados. | בעיר העתיקה יש מקומות קדושים.
+@simplify
+S: En Jerusalén hay lugares sagrados para los judíos, para los cristianos y para los musulmanes, y por eso llegan visitantes de todo el mundo. | בירושלים יש מקומות קדושים ליהודים, לנוצרים ולמוסלמים, ולכן מגיעים מבקרים מכל העולם. => Jerusalén es sagrada para tres religiones. | ירושלים קדושה לשלוש דתות.
+S: Cuando entramos en un lugar de oración, es importante hablar en voz baja y vestir con ropa modesta para respetar a los creyentes. | כשנכנסים למקום תפילה חשוב לדבר בשקט וללבוש בגדים צנועים כדי לכבד את המאמינים. => Hay que respetar a los creyentes. | צריך לכבד את המאמינים.
+S: Los cristianos, los judíos y los musulmanes tienen sus propios días de descanso y de oración, y esto se nota en las calles de la ciudad. | לנוצרים, ליהודים ולמוסלמים יש ימי מנוחה ותפילה משלהם, וזה ניכר ברחובות העיר. => Cada religión tiene su día especial. | לכל דת יש יום מיוחד משלה.
+
+@topic id=t29 | title=היהדות בקצרה | es=El judaísmo en pocas palabras | icon=✡️ | tags=judaism,culture | blurb=מושגי יסוד ביהדות: תורה, בית כנסת, שבת וחגים, בספרדית פשוטה.
+@core
+la Torá | התורה | tr=לַ טוֹ·ˈרַ
+la sinagoga | בית הכנסת | tags=site
+el rabino | הרב | tags=talk
+la kipá | הכיפה | המילה נהגית "קיפָּה" עם הטעמה בסוף, ה-á מודגשת.
+el Shabat | השבת | tr=אֶל שַׁ·ˈבַּת | tags=talk
+la oración | התפילה | tags=site
+kosher | כשר | באיות הספרדי נכתב גם "kósher" | tr=ˈקוֹ·שֶׁר | tags=food
+Pésaj | פסח | הטעמה בהברה הראשונה: "פֶּסָח" בספרדית | tr=ˈפֶּ·סַח
+Yom Kipur | יום כיפור | tr=יוֹם קִי·ˈפּוּר
+@extra
+La Torá es el libro sagrado de los judíos. | התורה היא הספר הקדוש של היהודים. | tags=story
+El Shabat empieza el viernes por la tarde. | השבת מתחילה ביום שישי אחר הצהריים. | tr=אֶל שַׁ·ˈבַּת אֶם·ˈפְּיֶ·סָה אֶל בְּיֶר·נֶס פּוֹר לַ ˈטַר·דֶה | tags=story,time
+En el Shabat, muchos judíos descansan y no trabajan. | בשבת, יהודים רבים נחים ולא עובדים. | tr=אֶן אֶל שַׁ·ˈבַּת ˈמוּ·צוֹס חוּ·ˈדִי·אוֹס דֶס·ˈקַן·סַן אִי נוֹ טְרַ·ˈבַּ·חַן | tags=story,respect
+Rosh Hashaná es el Año Nuevo judío. | ראש השנה הוא השנה החדשה היהודית. | tr=רוֹשׁ הַ·שָּׁ·ˈנָה אֶס אֶל ˈאַ·ניוֹ ˈנוּ·אֶ·בוֹ חוּ·ˈדִי·או | tags=story
+En Yom Kipur, muchos judíos ayunan y rezan. | ביום כיפור יהודים רבים צמים ומתפללים. | tr=אֶן יוֹם קִי·ˈפּוּר ˈמוּ·צוֹס חוּ·ˈדִי·אוֹס אַ·ˈיוּ·נַן אִי ˈרֶ·סַן | tags=story
+Pésaj recuerda la salida de Egipto. | פסח מזכיר את יציאת מצרים. | tr=ˈפֶּ·סַח רֶ·קוּאֶר·דָה לַ סַ·ˈלִי·דַה דֶה אֶ·ˈחִיפּ·טוֹ | tags=story
+Janucá es la fiesta de las luces. | חנוכה היא חג האורות. | tr=חָ·נוּ·ˈקָה אֶס לַ ˈפְיֶס·טַה דֶה לַס ˈלוּ·סֶס | tags=story
+Los judíos que comen kosher siguen reglas especiales. | יהודים שאוכלים כשר שומרים על כללים מיוחדים. | tr=לוֹס חוּ·ˈדִי·אוֹס קֶה ˈקוֹ·מֶן ˈקוֹ·שֶׁר ˈסִי·גֶן ˈרֶ·גְלַס אֶס·פֶּ·סִי·ˈאָ·לֶס | tags=food
+@explain
+Q: איך תסביר במשפט אחד מהי התורה? | La Torá es el libro sagrado de los judíos. | התורה היא הספר הקדוש של היהודים.
+Q: איך תגיד מה קורה בשבת? | En el Shabat, muchos judíos descansan y no trabajan. | בשבת יהודים רבים נחים ולא עובדים.
+Q: איך תסביר מהו ראש השנה? | Rosh Hashaná es el Año Nuevo judío. | ראש השנה הוא השנה החדשה היהודית.
+Q: איך תגיד מה עושים ביום כיפור? | En Yom Kipur, muchos judíos ayunan y rezan. | ביום כיפור יהודים רבים צמים ומתפללים.
+@simplify
+S: El Shabat empieza el viernes por la tarde y termina el sábado por la noche, y en ese tiempo muchos judíos descansan, rezan y comen en familia. | השבת מתחילה ביום שישי אחר הצהריים ומסתיימת במוצאי שבת, ובזמן הזה יהודים רבים נחים, מתפללים ואוכלים עם המשפחה. => El Shabat es un día de descanso. | השבת היא יום מנוחה.
+S: En Pésaj los judíos recuerdan la salida de Egipto, se reúnen en familia para una cena especial y no comen pan durante varios días. | בפסח יהודים זוכרים את יציאת מצרים, מתכנסים עם המשפחה לסעודה מיוחדת ולא אוכלים לחם כמה ימים. => Pésaj recuerda la salida de Egipto. | פסח מזכיר את יציאת מצרים.
+S: Kosher quiere decir que la comida sigue las reglas de la tradición judía, por ejemplo, no se mezclan la carne y la leche. | כשר פירושו שהאוכל תואם את כללי המסורת היהודית, למשל לא מערבבים בשר וחלב. => Kosher es comida con reglas judías. | כשר הוא אוכל עם כללים יהודיים.
+
+@topic id=t30 | title=הנצרות בארץ הקודש | es=El cristianismo en Tierra Santa | icon=✝️ | tags=christianity,culture | blurb=מי הם הנוצרים בארץ הקודש, מה מושך עולי רגל, וחגי השנה בירושלים ובבית לחם.
+@core
+Jesús | ישוע (ישו) | tip כאן: בספרדית השם "Jesús" נהגה "חֶסוּס" עם ח'. | tags=story
+los Evangelios | הבשורות (האוונגליונים) | tags=story
+el peregrino | עולה הרגל | tags=site
+el católico | הקתולי | tags=talk
+el ortodoxo | האורתודוקסי | tags=talk
+el protestante | הפרוטסטנטי | tags=talk
+la Semana Santa | שבוע הפסחא | tags=time
+la Navidad | חג המולד | tags=time
+la Vía Dolorosa | הוויה דולורוזה | tags=site
+@extra
+Los Evangelios cuentan la vida de Jesús. | הבשורות מספרות על חייו של ישוע. | tags=story
+Los cristianos creen que Jesús nació en Belén. | הנוצרים מאמינים שישוע נולד בבית לחם. | tags=story
+Según los Evangelios, Jesús creció en Nazaret. | לפי הבשורות, ישוע גדל בנצרת. | tags=story
+En Tierra Santa hay católicos, ortodoxos, protestantes y armenios. | בארץ הקודש יש קתולים, אורתודוקסים, פרוטסטנטים וארמנים. | tags=talk
+Muchos peregrinos rezan en la Vía Dolorosa. | עולי רגל רבים מתפללים בוויה דולורוזה. | tags=site
+En Semana Santa llegan muchos peregrinos a Jerusalén. | בשבוע הפסחא מגיעים עולי רגל רבים לירושלים. | tags=time
+En Navidad, muchos peregrinos visitan Belén. | בחג המולד עולי רגל רבים מבקרים בבית לחם. | tags=time
+Para los cristianos, esta tierra es muy especial. | עבור נוצרים הארץ הזאת מיוחדת מאוד. | tags=talk,respect
+@explain
+Q: איך תגיד מה מספרות הבשורות? | Los Evangelios cuentan la vida de Jesús. | הבשורות מספרות על חיי ישוע.
+Q: איך תסביר איפה לפי האמונה הנוצרית נולד ישוע? | Los cristianos creen que Jesús nació en Belén. | הנוצרים מאמינים שישוע נולד בבית לחם.
+Q: איך תגיד מי מגיע לירושלים בשבוע הפסחא? | En Semana Santa llegan muchos peregrinos. | בשבוע הפסחא מגיעים עולי רגל רבים.
+Q: איך תגיד אילו נוצרים יש בארץ הקודש? | Hay católicos, ortodoxos, protestantes y armenios. | יש קתולים, אורתודוקסים, פרוטסטנטים וארמנים.
+@simplify
+S: Los peregrinos cristianos vienen a Tierra Santa para visitar los lugares donde, según los Evangelios, Jesús vivió, enseñó y rezó. | עולי רגל נוצרים באים לארץ הקודש לבקר במקומות שבהם לפי הבשורות ישוע חי, לימד והתפלל. => Los peregrinos visitan lugares de Jesús. | עולי הרגל מבקרים במקומות של ישוע.
+S: En Navidad, muchos cristianos de todo el mundo viajan a Belén para rezar en la ciudad donde, según la tradición, nació Jesús. | בחג המולד נוצרים רבים מכל העולם נוסעים לבית לחם להתפלל בעיר שבה לפי המסורת נולד ישוע. => En Navidad visitan Belén. | בחג המולד מבקרים בבית לחם.
+S: En Tierra Santa viven varias comunidades cristianas, como los católicos, los ortodoxos, los protestantes y los armenios, cada una con sus tradiciones. | בארץ הקודש חיות כמה קהילות נוצריות, כמו קתולים, אורתודוקסים, פרוטסטנטים וארמנים, ולכל אחת מסורות משלה. => Hay varias comunidades cristianas. | יש כמה קהילות נוצריות.
+
+@topic id=t31 | title=האסלאם בארץ הקודש | es=El islam en Tierra Santa | icon=🕌 | tags=islam,culture | blurb=מושגי יסוד באסלאם: מסגד, תפילות, קוראן, רמדאן, וכללי כבוד למבקרים.
+@core
+la mezquita | המסגד | tags=site
+el musulmán | המוסלמי | tags=talk
+el Corán | הקוראן | tr=אֶל קוֹ·ˈרַן | tags=story
+la oración | התפילה
+el Ramadán | הרמדאן | tags=time
+el muecín | המואזין | המילה "muecín" נהגית "מוּאֶסִין" או "מוּאֶסין" – ה-c לפני i היא ס'. | tags=talk
+la llamada a la oración | הקריאה לתפילה | tags=site
+el viernes | יום שישי | tags=time
+quitarse los zapatos | להסיר את הנעליים | tags=respect
+@extra
+Los musulmanes rezan cinco veces al día. | המוסלמים מתפללים חמש פעמים ביום. | tags=story
+El Corán es el libro sagrado del islam. | הקוראן הוא הספר הקדוש של האסלאם. | tags=story
+El viernes, muchos musulmanes rezan juntos en la mezquita. | ביום שישי מוסלמים רבים מתפללים יחד במסגד. | tags=story,time
+El muecín llama a la oración desde el minarete. | המואזין קורא לתפילה מן המינרט. | tags=site
+En el Ramadán, los musulmanes ayunan desde el amanecer hasta el atardecer. | ברמדאן המוסלמים צמים מהזריחה עד השקיעה. | tags=story,time
+Antes de entrar en una mezquita, hay que quitarse los zapatos. | לפני הכניסה למסגד צריך להסיר את הנעליים. | tags=respect
+Es importante vestir con ropa modesta. | חשוב ללבוש בגדים צנועים. | tags=respect
+Muchas gracias por respetar este lugar sagrado. | תודה רבה על הכבוד למקום הקדוש הזה. | tags=respect
+@explain
+Q: איך תגיד כמה פעמים ביום מתפללים מוסלמים? | Los musulmanes rezan cinco veces al día. | המוסלמים מתפללים חמש פעמים ביום.
+Q: איך תסביר מהו הקוראן? | El Corán es el libro sagrado del islam. | הקוראן הוא הספר הקדוש של האסלאם.
+Q: איך תגיד מה צריך לעשות לפני הכניסה למסגד? | Hay que quitarse los zapatos antes de entrar. | צריך להסיר נעליים לפני הכניסה.
+Q: איך תסביר מה עושים ברמדאן? | En el Ramadán, los musulmanes ayunan. | ברמדאן המוסלמים צמים.
+@simplify
+S: Cinco veces al día, el muecín llama a la oración desde el minarete, y los musulmanes que lo desean rezan en la mezquita o en otro lugar. | חמש פעמים ביום המואזין קורא לתפילה מהמינרט, ומוסלמים שרוצים בכך מתפללים במסגד או במקום אחר. => El muecín llama a la oración. | המואזין קורא לתפילה.
+S: Durante el mes de Ramadán, los musulmanes no comen ni beben desde el amanecer hasta el atardecer, y después comen con la familia. | במהלך חודש רמדאן המוסלמים לא אוכלים ולא שותים מהזריחה עד השקיעה, ואחר כך אוכלים עם המשפחה. => En el Ramadán se ayuna de día. | ברמדאן צמים ביום.
+S: Para visitar una mezquita con respeto, hay que quitarse los zapatos, vestir con ropa modesta y hablar en voz baja. | כדי לבקר במסגד בכבוד צריך להסיר נעליים, ללבוש בגדים צנועים ולדבר בשקט. => Hay que visitar la mezquita con respeto. | צריך לבקר במסגד בכבוד.
+
+@topic id=t32 | title=דרוזים וקהילות נוספות | es=Los drusos y otras comunidades | icon=🤝 | tags=culture,history | blurb=עובדות בסיסיות ומכבדות על הדרוזים, הבהאים, השומרונים, הבדואים והארמנים.
+@core
+el druso | הדרוזי | tags=talk
+el bahaí | הבהאי | tags=talk
+el samaritano | השומרוני | tags=talk
+el beduino | הבדואי | tags=talk
+el armenio | הארמני | tags=talk
+la comunidad | הקהילה | tags=talk
+el norte | הצפון | tags=road
+el desierto | המדבר | tags=road
+el pueblo | הכפר, העיירה
+@extra
+Los drusos viven sobre todo en el norte de Israel. | הדרוזים חיים בעיקר בצפון ישראל. | tags=story
+Los drusos tienen una religión propia, que surgió hace casi mil años. | לדרוזים יש דת משלהם, שהתחילה לפני כמעט אלף שנה. | tags=story
+Los jardines bahaíes en Haifa son Patrimonio de la Humanidad. | הגנים הבהאיים בחיפה הם אתר מורשת עולמית. | tr=לוֹס חַר·ˈדִי·נֶס בַּ·אַ·ˈאִים אֶן ˈחַי·פָה סוֹן פַּ·טְרִי·מוֹ·ני·או דֶה לָה אוּ·מָ·ני·ˈדַד | tags=site
+Los samaritanos son una comunidad muy pequeña y muy antigua. | השומרונים הם קהילה קטנה מאוד ועתיקה מאוד. | tags=story
+Los beduinos son tradicionalmente pastores del desierto. | הבדואים הם באופן מסורתי רועי צאן במדבר. | tags=story
+Los beduinos son muy conocidos por su hospitalidad. | הבדואים ידועים מאוד באירוח שלהם. | tags=talk
+El Barrio Armenio está en la Ciudad Vieja de Jerusalén. | הרובע הארמני נמצא בעיר העתיקה בירושלים. | tags=site
+@explain
+Q: איך תגיד איפה חיים הדרוזים? | Los drusos viven sobre todo en el norte. | הדרוזים חיים בעיקר בצפון.
+Q: איך תגיד איפה נמצא הרובע הארמני? | Está en la Ciudad Vieja de Jerusalén. | הוא בעיר העתיקה בירושלים.
+Q: איך תסביר מי הם הבדואים? | Los beduinos son pastores del desierto. | הבדואים הם רועי צאן במדבר.
+Q: איך תגיד מה יש בחיפה לבהאים? | En Haifa hay jardines bahaíes muy bonitos. | בחיפה יש גנים בהאיים יפים מאוד.
+@simplify
+S: En el norte de Israel hay muchos pueblos drusos, y los drusos son una comunidad con una religión y unas tradiciones propias. | בצפון ישראל יש הרבה כפרים דרוזיים, והדרוזים הם קהילה עם דת ומסורות משלה. => Los drusos viven en el norte. | הדרוזים חיים בצפון.
+S: Los jardines bahaíes de Haifa están en la ladera del monte Carmelo y son muy visitados porque tienen una vista preciosa del mar. | הגנים הבהאיים בחיפה נמצאים במדרון הכרמל ומבקרים בהם רבים כי יש נוף יפהפה לים. => Los jardines bahaíes están en Haifa. | הגנים הבהאיים נמצאים בחיפה.
+S: Los beduinos tradicionalmente viven en el desierto con sus animales, y cuando reciben visitas les ofrecen café o té con mucha hospitalidad. | הבדואים חיים באופן מסורתי במדבר עם בעלי החיים שלהם, ומארחים אורחים בקפה או בתה בהכנסת אורחים רבה. => Los beduinos reciben bien a los visitantes. | הבדואים מקבלים מבקרים יפה.
+
+@topic id=t33 | title=הספרדים: מי הם | es=Los sefardíes: quiénes son | icon=📜 | tags=sephardic,history,judaism | blurb=מי הם יהודי ספרד, מה זה ספרד בעברית, ואיפה חיו הקהילות הספרדיות.
+@core
+Sefarad | ספרד (בעברית) | tr=סֶ·פַ·ˈרַד | tags=story
+el sefardí | הספרדי (יליד ספרד/מוצא ספרדי) | tr=אֶל סֶ·פַר·ˈדִי | tags=talk
+la península ibérica | חצי האי האיברי | tags=story
+Al-Ándalus | אל-אנדלוס | tr=אַל ˈאַנ·דַ·לוּס | tags=story
+la Edad Media | ימי הביניים | tags=story
+la Edad de Oro | תור הזהב | tags=story
+la comunidad | הקהילה
+la tradición | המסורת
+el idioma | השפה
+@extra
+Sefarad es el nombre de España en hebreo. | ספרד הוא השם של ספרד בעברית. | tr=סֶ·פַ·ˈרַד אֶס אֶל ˈנוֹם·בְּרֶה דֶה אֶס·ˈפָּ·ניַה אֶן אֶ·ˈבְּרֶ·או | tags=story
+Los sefardíes son los judíos de origen español y portugués. | הספרדים הם יהודים ממוצא ספרדי ופורטוגלי. | tr=לוֹס סֶ·פַר·ˈדִי·סֶס סוֹן לוֹס חוּ·ˈדִי·אוֹס דֶה ו·ˈרִי·חֶן אֶס·פָּ·ˈניוֹל אִי פּוֹר·טוּ·ˈגֶס | tags=story
+Los judíos vivieron muchos siglos en la península ibérica. | היהודים חיו מאות שנים בחצי האי האיברי. | tags=story
+Hubo una época de gran cultura judía en Al-Ándalus. | הייתה תקופה של תרבות יהודית גדולה באל-אנדלוס. | tr=ˈאוּ·בּוֹ ˈאוּ·נַה ˈאֶ·פּוֹ·קַה דֶה גְרַן קוּל·ˈטוּ·רַה חוּ·ˈדִי·אַה אֶן אַל ˈאַנ·דַ·לוּס | tags=story
+Muchos llaman a esa época la Edad de Oro. | רבים קוראים לתקופה ההיא תור הזהב. | tags=story
+Los sefardíes fueron poetas, médicos y filósofos. | הספרדים היו משוררים, רופאים ופילוסופים. | tr=לוֹס סֶ·פַר·ˈדִי·סֶס ˈפוּ·אֵ·רוֹן פּוֹ·ˈאֶ·טַס ˈמֶ·דִי·קוֹס אִי פִי·ˈלוֹ·סוֹ·פוֹס | tags=story
+Hoy hay comunidades sefardíes en muchos países. | היום יש קהילות ספרדיות בארצות רבות. | tr=ˈאוֹי אַי קוֹ·מוּ·ני·ˈדַ·דֶס סֶ·פַר·ˈדִי·אַס אֶן ˈמוּ·צוֹס פַּ·ˈאִי·סֶס | tags=talk
+Los sefardíes tienen su propia música, cocina y tradiciones. | לספרדים יש מוזיקה, מטבח ומסורות משלהם. | tr=לוֹס סֶ·פַר·ˈדִי·סֶס ˈטְיֶ·נֶן סוּ ˈפְּרוֹ·פְּיַה ˈמוּ·סִי·קַה קוּ·ˈסִי·נַה אִי טְרַ·דִי·ˈסְיוֹ·נֶס | tags=talk
+@explain
+Q: איך תסביר מה זה "ספרד" בעברית? | Sefarad es el nombre de España en hebreo. | ספרד הוא השם של ספרד בעברית.
+Q: איך תסביר מי הם הספרדים? | Los sefardíes son judíos de origen español. | הספרדים הם יהודים ממוצא ספרדי.
+Q: איך תגיד מה היו הספרדים בימי הביניים? | Fueron poetas, médicos y filósofos. | הם היו משוררים, רופאים ופילוסופים.
+Q: איך תגיד שיש היום קהילות ספרדיות בארצות רבות? | Hoy hay comunidades sefardíes en muchos países. | היום יש קהילות ספרדיות בארצות רבות.
+@simplify
+S: Los judíos sefardíes son descendientes de los judíos que vivieron en la península ibérica, es decir, en España y en Portugal, durante muchos siglos. | היהודים הספרדים הם צאצאים של יהודים שחיו בחצי האי האיברי, כלומר בספרד ובפורטוגל, מאות שנים. => Son judíos con raíces en España. | הם יהודים עם שורשים בספרד.
+S: En Al-Ándalus hubo una época de gran cultura, y muchos judíos fueron poetas, médicos, filósofos y sabios importantes. | באל-אנדלוס הייתה תקופה של תרבות גדולה, ויהודים רבים היו משוררים, רופאים, פילוסופים וחכמים חשובים. => Fue una época de gran cultura. | הייתה זו תקופה של תרבות גדולה.
+S: Hoy hay comunidades sefardíes en Israel y en muchos otros países, y todas conservan sus tradiciones, su música y su cocina. | היום יש קהילות ספרדיות בישראל ובארצות רבות אחרות, וכולן שומרות על המסורות, המוזיקה והמטבח שלהן. => Las comunidades guardan sus tradiciones. | הקהילות שומרות על המסורות שלהן.
+
+@topic id=t34 | title=הגירוש ב-1492 | es=La expulsión de 1492 | icon=⛵ | tags=sephardic,history | blurb=גזירת הגירוש של מלכי ספרד וקורות היהודים שיצאו, בשפה זהירה ועניינית.
+@core
+la expulsión | הגירוש
+el edicto | הצו, הגזירה
+los Reyes Católicos | המלכים הקתולים
+el converso | האנוס, המומר
+el exilio | הגלות
+salir | לצאת
+el Imperio otomano | האימפריה העות'מאנית | tags=story
+el norte de África | צפון אפריקה | tags=story
+el barco | הספינה
+@extra
+En 1492, los Reyes Católicos firmaron el Edicto de la Alhambra. | ב-1492 המלכים הקתולים חתמו על צו הגירוש מהאלחמברה. | tr=אֶן מִיל קוּאַ·טְרוֹ·ˈסְיֶן·טוֹס נוֹ·ˈבֶן·טַה אִי ˈדוֹס לוֹס ˈרֶ·יֶס קַ·ˈטוֹ·לִי·קוֹס ˈפִיר·מַ·רוֹן אֶל אֶ·ˈדִיק·טוֹ דֶה לָה אַל·ˈאַם·בְּרַה | tags=story
+El edicto ordenó la expulsión de los judíos de sus reinos. | הצו הורה על גירוש היהודים ממלכויותיהם. | tags=story
+Podían quedarse si se convertían al cristianismo. | הם יכלו להישאר אם יתנצרו. | tags=story
+Muchos judíos salieron de España. | יהודים רבים יצאו מספרד. | tags=story
+Algunos fueron al Imperio otomano y al norte de África. | חלקם הלכו לאימפריה העות'מאנית ולצפון אפריקה. | tags=story
+Otros fueron a otros países de Europa. | אחרים הלכו למדינות אחרות באירופה. | tags=story
+Algunos llegaron a Tierra Santa, a Jerusalén y a Safed. | חלקם הגיעו לארץ הקודש, לירושלים ולצפת. | tr=אַל·ˈגוּ·נוֹס שֵׁ·ˈגַ·רוֹן אַ ˈטְיֶ·רַה ˈסַן·טַה אַ חֶ·רוּ·סָ·ˈלֶן אִי אַ סָ·ˈפֶד | tags=story
+Esto pasó hace más de quinientos años. | זה קרה לפני יותר מחמש מאות שנה. | tags=story,time
+@explain
+Q: איך תגיד מי חתמו על צו הגירוש? | Los Reyes Católicos firmaron el edicto. | המלכים הקתולים חתמו על הצו.
+Q: איך תגיד מתי זה קרה? | Esto pasó hace más de quinientos años. | זה קרה לפני יותר מחמש מאות שנה.
+Q: איך תסביר מה הצו הורה? | El edicto ordenó la expulsión de los judíos. | הצו הורה על גירוש היהודים.
+Q: איך תגיד לאן הלכו חלק מהיהודים? | Algunos fueron al Imperio otomano. | חלקם הלכו לאימפריה העות'מאנית.
+@simplify
+S: En el año 1492, los Reyes Católicos ordenaron que los judíos salieran de sus reinos, o que se convirtieran al cristianismo si querían quedarse. | בשנת 1492 המלכים הקתולים הורו שהיהודים יצאו ממלכויותיהם, או שיתנצרו אם רצו להישאר. => Los judíos tuvieron que salir de España. | היהודים נאלצו לצאת מספרד.
+S: Después de la expulsión, muchos judíos fueron al Imperio otomano y al norte de África, y allí formaron nuevas comunidades sefardíes. | לאחר הגירוש יהודים רבים הלכו לאימפריה העות'מאנית ולצפון אפריקה, ושם הקימו קהילות ספרדיות חדשות. => Formaron nuevas comunidades. | הם הקימו קהילות חדשות.
+S: La memoria de Sefarad sigue viva hoy en las familias, en la música y en la cocina de las comunidades sefardíes. | הזיכרון של ספרד חי עד היום במשפחות, במוזיקה ובמטבח של הקהילות הספרדיות. => Sefarad sigue viva en la memoria. | ספרד חיה בזיכרון.
+
+@topic id=t35 | title=לדינו (יהודית-ספרדית) | es=El ladino (judeoespañol) | icon=🎶 | tags=sephardic,culture,latin | blurb=שפת הספרדים: בסיס של ספרדית עתיקה עם השפעות מעברית, טורקית ועוד, וגם שירים.
+@core
+el ladino | הלדינו | tr=אֶל לַ·ˈדִי·נוֹ | tags=talk
+el judeoespañol | יהודית-ספרדית | tags=talk
+el idioma | השפה
+la lengua | השפה, הלשון
+la palabra | המילה
+la canción | השיר | tags=talk
+el romance | הרומנסה (בלדה עתיקה)
+las letras hebreas | האותיות העבריות
+antiguo | עתיק, ישן
+@extra
+El ladino es el idioma de los judíos sefardíes. | הלדינו היא שפתם של היהודים הספרדים. | tr=אֶל לַ·ˈדִי·נוֹ אֶס אֶל אִי·ˈדְיוֹ·מַה דֶה לוֹס חוּ·ˈדִי·אוֹס סֶ·פַר·ˈדִי·סֶס | tags=story
+Se basa en el español antiguo. | היא מבוססת על ספרדית עתיקה. | tags=story
+También tiene palabras del hebreo, del turco y de otros idiomas. | יש בה גם מילים מעברית, מטורקית ומשפות אחרות. | tr=טַם·ביֶן ˈטְיֶ·נֶה פַּ·ˈלַ·בְּרַס דֶל אֶ·ˈבְּרֶ·או דֶל ˈטוּר·קוֹ אִי דֶה ˈאוֹ·טְרוֹס אִי·ˈדְיוֹ·מַס | tags=story
+Antes se escribía con letras hebreas. | פעם כתבו אותה באותיות עבריות. | tags=story
+Hoy también se escribe con letras latinas. | היום כותבים אותה גם באותיות לטיניות. | tags=story
+Los romances sefardíes son canciones antiguas de España. | הרומנסות הספרדיות הן שירים עתיקים מספרד. | tr=לוֹס רוֹ·ˈמַן·סֶס סֶ·פַר·ˈדִי·סֶס סוֹן קַן·סִי·ˈוֹ·נֶס אַן·ˈטִי·גוּ·אַס דֶה אֶס·ˈפָּ·ניַה | tags=story
+Muchas canciones hablan del amor y de la vida en familia. | שירים רבים מדברים על אהבה ועל חיי משפחה. | tags=talk
+Hoy es una lengua en peligro, pero la música la mantiene viva. | היום זו שפה בסכנת הכחדה, אבל המוזיקה שומרת עליה חיה. | tags=story
+@explain
+Q: איך תסביר מהו הלדינו? | El ladino es el idioma de los sefardíes. | הלדינו היא שפתם של הספרדים.
+Q: איך תגיד על מה מבוסס הלדינו? | Se basa en el español antiguo. | הוא מבוסס על ספרדית עתיקה.
+Q: איך תגיד באילו אותיות כתבו אותו פעם? | Antes se escribía con letras hebreas. | פעם כתבו אותו באותיות עבריות.
+Q: איך תגיד מה שומר על השפה חיה? | La música mantiene viva la lengua. | המוזיקה שומרת על השפה חיה.
+@simplify
+S: El ladino es una lengua que nació del español antiguo, y los judíos sefardíes la llevaron consigo después de salir de España. | לדינו היא שפה שנולדה מספרדית עתיקה, והיהודים הספרדים לקחו אותה איתם לאחר שיצאו מספרד. => Es un español antiguo de los sefardíes. | זו ספרדית עתיקה של הספרדים.
+S: Además de palabras españolas, el ladino tiene palabras del hebreo, del turco y de otros idiomas de los países donde vivieron los sefardíes. | מלבד מילים ספרדיות יש בלדינו מילים מעברית, מטורקית ומשפות אחרות של המדינות שבהן חיו הספרדים. => Tiene palabras de muchos idiomas. | יש בו מילים מהרבה שפות.
+S: Antes el ladino se escribía con letras hebreas, y hoy muchas canciones antiguas siguen cantándose en todo el mundo. | פעם כתבו לדינו באותיות עבריות, והיום שרים עדיין הרבה שירים עתיקים בכל העולם. => Las canciones antiguas siguen vivas. | השירים העתיקים עדיין חיים.
+
+@topic id=t36 | title=בתי כנסת ספרדיים ברובע היהודי | es=Sinagogas sefardíes en el Barrio Judío | icon=🕍 | tags=sephardic,jerusalem,judaism | blurb=ארבעת בתי הכנסת הספרדיים ברובע היהודי של העיר העתיקה בירושלים.
+@core
+el Barrio Judío | הרובע היהודי | tags=site
+la sinagoga sefardí | בית הכנסת הספרדי | tr=לַ סִי·נַ·ˈגוֹ·גַה סֶ·פַר·ˈדִי | tags=site
+las cuatro sinagogas | ארבעת בתי הכנסת | tags=site
+Ben Zakai | בן זכאי | tr=בֶּן זַ·ˈקַאי | tags=site
+Eliyahu HaNavi | אליהו הנביא | tr=אֶ·לִי·ˈיָ·הוּ הַ·נָ·ˈבִי | tags=site
+Istambuli | איסטנבולי | tr=אִיס·טַנ·בּוּ·ˈלִי | tags=site
+Emtsai | האמצעי | tr=אֶמ·צַ·ˈעִי | tags=site
+la época otomana | התקופה העות'מאנית | tags=story
+la comunidad sefardí | הקהילה הספרדית | tr=לָ קוֹ·מוּ·ני·ˈדַד סֶ·פַר·ˈדִי | tags=story
+@extra
+En el Barrio Judío hay cuatro sinagogas sefardíes. | ברובע היהודי יש ארבעה בתי כנסת ספרדיים. | tr=אֶן אֶל ˈבַּ·ריוֹ חוּ·ˈדִי·או אַי ˈקוּאַ·טְרוֹ סִי·נַ·ˈגוֹ·גַס סֶ·פַר·ˈדִי·אַס | tags=site
+Se llaman Ben Zakai, Eliyahu HaNavi, Istambuli y Emtsai. | שמותיהם בן זכאי, אליהו הנביא, איסטנבולי והאמצעי. | tr=סֶה ˈיַ·מַן בֶּן זַ·ˈקַאי אֶ·לִי·ˈיָ·הוּ הַ·נָ·ˈבִי אִיס·טַנ·בּוּ·ˈלִי אִי אֶמ·צַ·ˈעִי | tags=site
+Son sinagogas de la comunidad sefardí de Jerusalén. | אלו בתי כנסת של הקהילה הספרדית בירושלים. | tr=סוֹן סִי·נַ·ˈגוֹ·גַס דֶה לָ קוֹ·מוּ·ני·ˈדַד סֶ·פַר·ˈדִי דֶה חֶ·רוּ·סָ·ˈלֶן | tags=site
+Son muy antiguas, de la época otomana. | הם עתיקים מאוד, מהתקופה העות'מאנית. | tags=story
+Las sinagogas sefardíes tienen tradiciones propias de oración y de música. | לבתי הכנסת הספרדיים יש מנהגי תפילה ומוזיקה משלהם. | tags=story
+Los sefardíes de Jerusalén tienen una historia de muchos siglos. | לספרדים בירושלים יש היסטוריה של מאות שנים. | tr=לוֹס סֶ·פַר·ˈדִי·סֶס דֶה חֶ·רוּ·סָ·ˈלֶן ˈטְיֶ·נֶן ˈאוּ·נַה אִיס·ˈטוֹ·ריַה דֶה ˈמוּ·צוֹס ˈסִי·גְלוֹס | tags=story
+Hoy son lugares de oración y también sitios para visitar. | היום אלה מקומות תפילה וגם אתרים לביקור. | tags=site
+Por favor, vistan con ropa modesta y hablen en voz baja. | בבקשה, התלבשו בצניעות ודברו בשקט. | tags=respect
+@explain
+Q: איך תגיד כמה בתי כנסת ספרדיים יש ברובע היהודי? | Hay cuatro sinagogas sefardíes en el Barrio Judío. | יש ארבעה בתי כנסת ספרדיים ברובע היהודי.
+Q: איך תגיד מאיזו תקופה הם? | Son muy antiguas, de la época otomana. | הם עתיקים מאוד, מהתקופה העות'מאנית.
+Q: איך תסביר של מי בתי הכנסת? | Son de la comunidad sefardí de Jerusalén. | הם של הקהילה הספרדית בירושלים.
+Q: איך תבקש מהקבוצה לכבד את המקום? | Por favor, hablen en voz baja. | בבקשה, דברו בקול נמוך.
+@simplify
+S: En el Barrio Judío de la Ciudad Vieja hay cuatro sinagogas sefardíes antiguas que hoy sirven para la oración y también para las visitas. | ברובע היהודי של העיר העתיקה יש ארבעה בתי כנסת ספרדיים עתיקים ששמשים היום לתפילה וגם לביקורים. => Hay cuatro sinagogas antiguas. | יש ארבעה בתי כנסת עתיקים.
+S: Los sefardíes de Jerusalén llegaron de muchos lugares y construyeron sus sinagogas en la época otomana, hace muchos siglos. | הספרדים בירושלים הגיעו ממקומות רבים ובנו את בתי הכנסת שלהם בתקופה העות'מאנית, לפני מאות שנים. => Las sinagogas son de la época otomana. | בתי הכנסת הם מהתקופה העות'מאנית.
+S: Cuando visitamos una sinagoga, es importante vestir con ropa modesta, hablar en voz baja y respetar a las personas que rezan. | כשמבקרים בבית כנסת חשוב ללבוש בגדים צנועים, לדבר בשקט ולכבד את המתפללים. => Hay que respetar a quienes rezan. | צריך לכבד את המתפללים.
+
+@topic id=t37 | title=הרמב"ם וחכמים ספרדים | es=Maimónides y sabios sefardíes | icon=📚 | tags=sephardic,history,judaism | blurb=הרמב"ם, יהודה הלוי ויוסף קארו: חכמים ממוצא ספרדי ופועלם.
+@core
+Maimónides | הרמב"ם (מימונידס) | tags=story
+Rambam | רמב"ם | tr=רַמ·ˈבַּם | tags=story
+Córdoba | קורדובה | tags=story
+el médico | הרופא | tags=talk
+el filósofo | הפילוסוף | tags=story
+el siglo doce | המאה ה-12 | tags=story,time
+Egipto | מצרים | tags=story
+la tumba | הקבר | tags=site
+Tiberíades | טבריה | tags=site
+@extra
+Maimónides nació en Córdoba en el siglo doce. | הרמב"ם נולד בקורדובה במאה ה-12. | tags=story
+Fue médico, filósofo y gran sabio judío. | הוא היה רופא, פילוסוף וחכם יהודי גדול. | tags=story
+Dejó España cuando era joven. | הוא עזב את ספרד כשהיה צעיר. | tags=story
+Vivió en Marruecos y después en Egipto, donde fue médico. | הוא חי במרוקו ואחר כך במצרים, ושם היה רופא. | tags=story
+Escribió libros importantes sobre la ley judía y la filosofía. | הוא כתב ספרים חשובים על ההלכה ועל הפילוסופיה. | tags=story
+Según la tradición, su tumba está en Tiberíades. | לפי המסורת, קברו נמצא בטבריה. | tags=site
+Yehuda Halevi fue un poeta sefardí que escribió sobre su amor por Sión. | יהודה הלוי היה משורר ספרדי שכתב על אהבתו לציון. | tr=יְ·הוּ·ˈדָה הַ·לֵ·ˈוִי פוּ·ˈאֶ·טַה סֶ·פַר·ˈדִי קֶה אֶס·קְרִי·ˈבְּיוֹ ˈסוֹ·בְּרֶה סוּ אָ·ˈמוֹר פּוֹר צִי·ˈוֹן | tags=story
+Yosef Caro nació en España y vivió en Safed. | יוסף קארו נולד בספרד וחי בצפת. | tr=יוֹ·ˈסֶף ˈקָ·רוֹ נָ·ˈסִיוֹ אֶן אֶס·ˈפָּ·ניַה אִי ˈבִּי·בִיוֹ אֶן סָ·ˈפֶד | tags=story
+@explain
+Q: איך תגיד איפה נולד הרמב"ם? | Maimónides nació en Córdoba. | הרמב"ם נולד בקורדובה.
+Q: איך תגיד מה היה הרמב"ם במקצועו? | Fue médico y filósofo. | הוא היה רופא ופילוסוף.
+Q: איך תגיד איפה קברו של הרמב"ם לפי המסורת? | Según la tradición, su tumba está en Tiberíades. | לפי המסורת קברו בטבריה.
+Q: איך תגיד שיוסף קארו חי בצפת? | Yosef Caro vivió en Safed. | יוסף קארו חי בצפת.
+@simplify
+S: Maimónides nació en Córdoba, dejó España cuando era joven, vivió en Marruecos y después en Egipto, donde fue médico y escribió sus obras. | הרמב"ם נולד בקורדובה, עזב את ספרד כשהיה צעיר, חי במרוקו ואחר כך במצרים, שם היה רופא וכתב את ספריו. => Maimónides fue un gran sabio sefardí. | הרמב"ם היה חכם ספרדי גדול.
+S: Según la tradición, Maimónides murió en Egipto y fue enterrado en Tiberíades, donde mucha gente visita su tumba. | לפי המסורת הרמב"ם נפטר במצרים ונקבר בטבריה, שם רבים מבקרים בקברו. => Su tumba está en Tiberíades. | קברו בטבריה.
+S: Yehuda Halevi escribió poemas sobre su amor por Sión, y Yosef Caro, que nació en España, vivió en Safed y escribió sobre la ley judía. | יהודה הלוי כתב שירים על אהבתו לציון, ויוסף קארו, שנולד בספרד, חי בצפת וכתב על ההלכה. => Fueron sabios de origen sefardí. | הם היו חכמים ממוצא ספרדי.
+
+@topic id=t38 | title=אמריקה הלטינית וישראל | es=Latinoamérica e Israel | icon=🌎 | tags=latin,culture,modern,sephardic | blurb=קשרים בין ישראל לאמריקה הלטינית, וביטויי שיחה ידידותיים עם אורחים דוברי ספרדית.
+@core
+Latinoamérica | אמריקה הלטינית | tags=talk
+el país | המדינה | tags=talk
+la comunidad judía | הקהילה היהודית | tags=talk
+el peregrino | עולה הרגל | tags=site
+el inmigrante | המהגר | tags=talk
+el fútbol | הכדורגל | tags=talk
+la música | המוזיקה | tags=talk
+la comida | האוכל | tags=food
+la amistad | החברות | tags=talk
+@extra
+Muchos de ustedes vienen de Latinoamérica, ¿verdad? | רבים מכם באים מאמריקה הלטינית, נכון? | tags=talk,greet
+Argentina tiene una de las comunidades judías más grandes de América Latina. | לארגנטינה יש אחת הקהילות היהודיות הגדולות באמריקה הלטינית. | tags=talk
+También hay comunidades judías en Chile, Perú y México. | יש גם קהילות יהודיות בצ'ילה, בפרו ובמקסיקו. | tags=talk
+En Israel viven muchos judíos de origen latinoamericano. | בישראל חיים הרבה יהודים ממוצא לטינו-אמריקאי. | tags=talk
+Cada año llegan peregrinos católicos de toda Latinoamérica. | בכל שנה מגיעים עולי רגל קתולים מכל אמריקה הלטינית. | tags=talk,site
+¿Les gusta el fútbol? | אתם אוהבים כדורגל? | tags=talk
+¿Cuál es su comida favorita? | מהו האוכל האהוב עליכם? | tags=talk,food
+Su país tiene una música y una comida muy ricas. | במדינה שלכם יש מוזיקה ואוכל מצוינים. | tags=talk
+@explain
+Q: איך תגיד שבישראל חיים יהודים ממוצא לטינו-אמריקאי? | En Israel viven muchos judíos de origen latinoamericano. | בישראל חיים הרבה יהודים ממוצא לטינו-אמריקאי.
+Q: איך תגיד על ארגנטינה ועל הקהילה היהודית? | Argentina tiene una comunidad judía muy grande. | לארגנטינה יש קהילה יהודית גדולה מאוד.
+Q: איך תשאל את האורחים אם הם אוהבים כדורגל? | ¿Les gusta el fútbol? | אתם אוהבים כדורגל?
+Q: איך תגיד שעולי רגל קתולים מגיעים מכל אמריקה הלטינית? | Llegan peregrinos católicos de toda Latinoamérica. | מגיעים עולי רגל קתולים מכל אמריקה הלטינית.
+@simplify
+S: En Argentina, en Chile, en Perú y en México hay comunidades judías, y muchas personas de esos países tienen familia en Israel. | בארגנטינה, בצ'ילה, בפרו ובמקסיקו יש קהילות יהודיות, ולאנשים רבים מהמדינות האלה יש משפחה בישראל. => Hay comunidades judías en Latinoamérica. | יש קהילות יהודיות באמריקה הלטינית.
+S: Cada año llegan a Tierra Santa muchos peregrinos católicos de países como México, Colombia, Perú, Brasil y Argentina. | בכל שנה מגיעים לארץ הקודש עולי רגל קתולים רבים ממדינות כמו מקסיקו, קולומביה, פרו, ברזיל וארגנטינה. => Vienen muchos peregrinos latinoamericanos. | באים הרבה עולי רגל לטינו-אמריקאים.
+S: Para hacer amigos, podemos hablar del fútbol, de la música y de la comida, y preguntarles qué es lo más bonito de su país. | כדי ליצור חברים אפשר לדבר על כדורגל, מוזיקה ואוכל, ולשאול מה הדבר הכי יפה במדינה שלהם. => Hablamos de fútbol, música y comida. | מדברים על כדורגל, מוזיקה ואוכל.

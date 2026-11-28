@@ -1,0 +1,11 @@
+dist/
+out/
+tests/shots/
+__pycache__/
+android/app/src/main/assets/app/
+android/.gradle/
+android/app/build/
+android/build/
+package/app/espanol-para-papa.html
+package/app/audio-list.jsonl
+package/app/logo.ico
