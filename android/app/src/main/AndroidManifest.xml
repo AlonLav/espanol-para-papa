@@ -3,8 +3,11 @@
   <!-- microphone: pronunciation practice; internet: only for the one-time download of the translation model -->
   <uses-permission android:name="android.permission.RECORD_AUDIO" />
   <uses-permission android:name="android.permission.INTERNET" />
+  <!-- required by Android WebView for microphone capture -->
+  <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
   <queries>
     <intent><action android:name="android.speech.RecognitionService" /></intent>
+    <intent><action android:name="android.speech.action.RECOGNIZE_SPEECH" /></intent>
     <intent><action android:name="android.intent.action.TTS_SERVICE" /></intent>
   </queries>
   <!-- allowBackup=false: learning data is never copied to Google's cloud backup -->

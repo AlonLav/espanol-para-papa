@@ -9,7 +9,6 @@ import android.net.Uri;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
-import android.speech.RecognitionListener;
 import android.speech.RecognizerIntent;
 import android.speech.SpeechRecognizer;
 import android.speech.tts.TextToSpeech;
@@ -20,11 +19,13 @@ import android.webkit.PermissionRequest;
 import android.webkit.ValueCallback;
 import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
+import android.webkit.WebResourceResponse;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
 
 import androidx.core.content.FileProvider;
+import androidx.webkit.WebViewAssetLoader;
 
 import com.google.mlkit.common.model.DownloadConditions;
 import com.google.mlkit.common.model.RemoteModelManager;
@@ -51,12 +52,16 @@ import java.util.Set;
  * It loads nothing from the internet and blocks navigation to any web page.
  */
 public class MainActivity extends Activity implements TextToSpeech.OnInitListener {
-    private static final int REQ_FILE = 11, REQ_MIC = 12;
+    private static final int REQ_FILE = 11, REQ_MIC = 12, REQ_ASR = 13;
+    /* the app is served from this secure in-app address (never the internet) so the microphone works */
+    private static final String APP_HOST = "appassets.androidplatform.net";
+    private static final String APP_URL = "https://" + APP_HOST + "/assets/app/index.html";
+    private WebViewAssetLoader assetLoader;
+    private String asrId;
     private final Handler ui = new Handler(Looper.getMainLooper());
     private WebView web;
     private TextToSpeech tts;
     private boolean ttsReady = false;
-    private SpeechRecognizer recognizer;
     private ValueCallback<Uri[]> fileCallback;
     private Runnable micGranted, micDenied;
     private Translator translator;
@@ -70,7 +75,8 @@ public class MainActivity extends Activity implements TextToSpeech.OnInitListene
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);
-        s.setAllowFileAccess(true);
+        s.setAllowFileAccess(false);
+        assetLoader = new WebViewAssetLoader.Builder().addPathHandler("/assets/", new WebViewAssetLoader.AssetsPathHandler(this)).build();
         s.setAllowFileAccessFromFileURLs(false);
         s.setAllowUniversalAccessFromFileURLs(false);
         s.setMediaPlaybackRequiresUserGesture(false);
@@ -78,9 +84,14 @@ public class MainActivity extends Activity implements TextToSpeech.OnInitListene
         s.setSupportZoom(false);
         web.setWebViewClient(new WebViewClient() {
             @Override
+            public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
+                return assetLoader.shouldInterceptRequest(request.getUrl());
+            }
+
+            @Override
             public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
-                // only the app's own local file may be shown inside
-                return !"file".equals(request.getUrl().getScheme());
+                // only the app's own pages may be shown inside; nothing from the internet
+                return !APP_HOST.equals(request.getUrl().getHost());
             }
         });
         web.setWebChromeClient(new WebChromeClient() {
@@ -114,7 +125,7 @@ public class MainActivity extends Activity implements TextToSpeech.OnInitListene
         tts = new TextToSpeech(this, this);
         checkTranslationModel();
         if (savedInstanceState != null) web.restoreState(savedInstanceState);
-        else web.loadUrl("file:///android_asset/app/index.html");
+        else web.loadUrl(APP_URL);
     }
 
     @Override
@@ -189,41 +200,30 @@ public class MainActivity extends Activity implements TextToSpeech.OnInitListene
         if (r != null) r.run();
     }
 
-    // ---------- speech recognition ----------
-    private void listen(final String id, final String lang) {
-        if (!SpeechRecognizer.isRecognitionAvailable(this)) { js("window.__ab&&window.__ab.err(" + q(id) + ",'unavailable')"); return; }
-        if (recognizer != null) { recognizer.destroy(); recognizer = null; }
-        recognizer = SpeechRecognizer.createSpeechRecognizer(this);
-        recognizer.setRecognitionListener(new RecognitionListener() {
-            private boolean sent = false;
-            @Override public void onReadyForSpeech(Bundle b) { }
-            @Override public void onBeginningOfSpeech() { }
-            @Override public void onRmsChanged(float v) { }
-            @Override public void onBufferReceived(byte[] b) { }
-            @Override public void onEndOfSpeech() { }
-            @Override public void onPartialResults(Bundle b) { }
-            @Override public void onEvent(int t, Bundle b) { }
-            @Override public void onResults(Bundle b) {
-                if (sent) return;
-                sent = true;
-                ArrayList<String> r = b.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION);
-                JSONArray a = new JSONArray();
-                if (r != null) for (String x : r) a.put(x);
-                js("window.__ab&&window.__ab.asr(" + q(id) + "," + q(a.toString()) + ")");
-            }
-            @Override public void onError(int e) {
-                if (sent) return;
-                sent = true;
-                if (e == SpeechRecognizer.ERROR_NO_MATCH || e == SpeechRecognizer.ERROR_SPEECH_TIMEOUT) js("window.__ab&&window.__ab.asr(" + q(id) + ",'[]')");
-                else js("window.__ab&&window.__ab.err(" + q(id) + "," + q(e == SpeechRecognizer.ERROR_INSUFFICIENT_PERMISSIONS ? "not-allowed" : "error-" + e) + ")");
-            }
-        });
+    // ---------- speech recognition: Google's standard speech dialog (works on all phones that have the Google app) ----------
+    private Intent asrIntent(String lang) {
         Intent i = new Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH);
         i.putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM);
         i.putExtra(RecognizerIntent.EXTRA_LANGUAGE, lang == null || lang.isEmpty() ? "es-ES" : lang);
         i.putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 3);
         i.putExtra(RecognizerIntent.EXTRA_PREFER_OFFLINE, true);
-        recognizer.startListening(i);
+        i.putExtra(RecognizerIntent.EXTRA_PROMPT, lang != null && lang.startsWith("he") ? "דבר בעברית" : "Habla ahora · דבר עכשיו");
+        return i;
+    }
+
+    private boolean asrPossible() {
+        return asrIntent("es-ES").resolveActivity(getPackageManager()) != null || SpeechRecognizer.isRecognitionAvailable(this);
+    }
+
+    private void listen(final String id, final String lang) {
+        if (asrId != null) js("window.__ab&&window.__ab.asr(" + q(asrId) + ",'[]')");
+        asrId = id;
+        try {
+            startActivityForResult(asrIntent(lang), REQ_ASR);
+        } catch (ActivityNotFoundException e) {
+            asrId = null;
+            js("window.__ab&&window.__ab.err(" + q(id) + ",'unavailable')");
+        }
     }
 
     // ---------- translation (Google ML Kit, runs on the phone after a one-time model download) ----------
@@ -288,6 +288,18 @@ public class MainActivity extends Activity implements TextToSpeech.OnInitListene
     @Override
     protected void onActivityResult(int requestCode, int resultCode, Intent data) {
         super.onActivityResult(requestCode, resultCode, data);
+        if (requestCode == REQ_ASR) {
+            String id = asrId;
+            asrId = null;
+            if (id == null) return;
+            JSONArray a = new JSONArray();
+            if (resultCode == RESULT_OK && data != null) {
+                ArrayList<String> r = data.getStringArrayListExtra(RecognizerIntent.EXTRA_RESULTS);
+                if (r != null) for (String x : r) a.put(x);
+            }
+            js("window.__ab&&window.__ab.asr(" + q(id) + "," + q(a.toString()) + ")");
+            return;
+        }
         if (requestCode != REQ_FILE || fileCallback == null) return;
         Uri[] res = null;
         if (resultCode == RESULT_OK && data != null && data.getData() != null) res = new Uri[]{data.getData()};
@@ -301,11 +313,9 @@ public class MainActivity extends Activity implements TextToSpeech.OnInitListene
         @JavascriptInterface public String ttsVoices() { return voices(); }
         @JavascriptInterface public void ttsSpeak(String id, String text, String lang, String rate, String voice) { ui.post(() -> speak(id, text, lang, rate, voice)); }
         @JavascriptInterface public void ttsStop() { ui.post(() -> { if (ttsReady) tts.stop(); }); }
-        @JavascriptInterface public String asrAvailable(String lang) { return SpeechRecognizer.isRecognitionAvailable(MainActivity.this) ? "available" : "unavailable"; }
-        @JavascriptInterface public void asrStart(String id, String lang) {
-            ui.post(() -> withMic(() -> listen(id, lang), () -> js("window.__ab&&window.__ab.err(" + q(id) + ",'not-allowed')")));
-        }
-        @JavascriptInterface public void asrStop() { ui.post(() -> { if (recognizer != null) recognizer.stopListening(); }); }
+        @JavascriptInterface public String asrAvailable(String lang) { return asrPossible() ? "available" : "unavailable"; }
+        @JavascriptInterface public void asrStart(String id, String lang) { ui.post(() -> listen(id, lang)); }
+        @JavascriptInterface public void asrStop() { }
         @JavascriptInterface public String mtAvailable() { return mtReady ? "available" : "downloadable"; }
         @JavascriptInterface public void mtTranslate(String id, String text) { ui.post(() -> translate(id, text)); }
         @JavascriptInterface public void shareFile(String name, String content) { ui.post(() -> share(name, content)); }
@@ -332,7 +342,6 @@ public class MainActivity extends Activity implements TextToSpeech.OnInitListene
     @Override
     protected void onDestroy() {
         if (tts != null) tts.shutdown();
-        if (recognizer != null) recognizer.destroy();
         if (translator != null) translator.close();
         if (web != null) web.destroy();
         super.onDestroy();
