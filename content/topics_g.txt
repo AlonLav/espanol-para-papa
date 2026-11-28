@@ -212,7 +212,7 @@ la batalla | הקרב | tags=story
 @extra
 Meguido es una colina con muchas ciudades antiguas, una encima de otra. | מגידו היא גבעה עם הרבה ערים עתיקות, אחת על השנייה.| tags=story
 De este nombre viene la palabra Armagedón. | מהשם הזה באה המילה ארמגדון. | tags=story
-En el Apocalipsis, aquí será la última batalla. | בספר ההתגלות, כאן יהיה הקרב האחרון. | tags=story
+Según el Apocalipsis, aquí será la batalla final. | לפי ספר ההתגלות, כאן יתרחש הקרב האחרון. | tags=story
 Es Patrimonio de la Humanidad de la UNESCO. | זה אתר מורשת עולמית של אונסק״ו. | tags=story
 Vamos a bajar por el túnel del agua. | נרד דרך מנהרת המים. | tags=site
 @explain

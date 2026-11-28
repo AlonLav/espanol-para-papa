@@ -332,7 +332,7 @@ Q: איך תגיד מתי הן נבנו? | Son de hace casi dos mil años. | ה�
 Q: איך תתאר את הסרקופגים? | Son de piedra y muy pesados. | הם מאבן וכבדים מאוד.
 Q: איך תגיד באילו שפות הכתובות? | Hay inscripciones en hebreo y griego. | יש כתובות בעברית וביוונית.
 @simplify
-S: Muchos judíos querían ser enterrados cerca del gran sabio que escribió la Mishná, por eso traían a sus muertos aquí desde muchos países. | יהודים רבים רצו להיקבר ליד החכם הגדול שכתב את המשנה, ולכן הביאו לכאן את מתיהם מארצות רבות. => Querían estar cerca del gran sabio. | רצו להיות ליד החכם הגדול.
+S: Muchos judíos querían ser enterrados cerca del gran sabio que reunió la Mishná, por eso traían a sus muertos aquí desde muchos países. | יהודים רבים רצו להיקבר ליד החכם הגדול שחתם את המשנה, ולכן הביאו לכאן את מתיהם מארצות רבות. => Querían estar cerca del gran sabio. | רצו להיות ליד החכם הגדול.
 S: Dentro de las cuevas hay decoraciones en la piedra, como menorás, leones y barcos, que nos cuentan cómo vivían las personas de esa época. | בתוך המערות יש עיטורים באבן, כמו מנורות, אריות וספינות, שמספרים לנו איך חיו האנשים באותה תקופה. => Las decoraciones cuentan cómo vivían. | העיטורים מספרים איך חיו.
 
 @topic id=t69 | title=חומות ושערי ירושלים | es=Las murallas y puertas de Jerusalén | icon=🧱 | tags=jerusalem,history | blurb=החומות העות'מאניות של העיר העתיקה, שעריהן וטיילת החומות.

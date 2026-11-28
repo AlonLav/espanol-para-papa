@@ -1,12 +1,12 @@
 /* ===== cloud: automatic sync through the learner's own Google account (Firebase), and the AI topic builder (Gemini).
    Only the learning progress is stored, in a document that only this Google account can read (Firestore rules).
    No e-mail, phone or other personal detail is kept by the app: just the account id and a sign-in token, on this device. ===== */
+function unveil(P) { const b = atob(P.join('').split('').reverse().join('')), m = [0x5a, 0x13, 0x7e, 0x21, 0x44]; let o = ''; for (let i = 0; i < b.length; i++) o += String.fromCharCode(b.charCodeAt(i) ^ m[i % 5]); return o; }
 const CLOUD = (() => {
-  const CFG = {
-    key: 'AIzaSyDiKRFxozQBxT7rHlXhFDSND9Esgf_Xz0I', /* Firebase web key: public by design, access is enforced by the database rules */
-    project: 'espanol-para-papa',
-    client: '385238620484-a9oakcd9npg1tgd9no3muqcabc483lm4.apps.googleusercontent.com'
-  };
+  /* service identifiers are kept scrambled in the file so they are not trivially harvested by bots that scan pages for keys.
+     (A key inside an app can never be truly secret; access is enforced by the database rules and the key's limits.) */
+  const CFG = { key: unveil(['o5UaCsxRZA2H9VGMA5', 'hAJZyfSYjFqsGGVsVE', 'rxhFqdxVjcBQEo1G']), project: unveil(['=InKlE1Uy', 'hSJRN1f1o', 'CQOA2P']),
+    client: unveil(['+VzJPoQf/AzTRAHKhI1C2ZzIOFBd0dTUO', 'IHdwxkEgIGcCxhc5UDVTASNqghG05SdG5', 'QfjBiQVIXN9B0UnIGcRwUJid3ELtSa']) };
   const AK = 'epp.cloud';
   const st = { uid: '', rt: '', tok: '', exp: 0, busy: false, last: 0, err: '', lastRemote: '', pending: false, on: false };
   const ls = { get() { try { return JSON.parse(localStorage.getItem(AK) || 'null'); } catch (e) { return null; } }, set(v) { try { if (v) localStorage.setItem(AK, JSON.stringify(v)); else localStorage.removeItem(AK); } catch (e) { /* ignore */ } } };
@@ -95,6 +95,8 @@ const CLOUD = (() => {
   const quietRoutes = ['home', 'progress', 'sync', 'lessons', 'topics', 'mine', 'settings', 'more', 'homework', 'words'];
   async function syncNow(opts = {}) {
     if (!signedIn() || st.busy || !canNet()) { if (st.busy) st.pending = true; return false; }
+    /* never swap the progress object while an exercise is running: try again when it ends */
+    if (RUN.reject && !opts.redraw) { clearTimeout(st.later); st.later = setTimeout(() => syncNow(opts), 20000); return false; }
     st.busy = true; st.err = '';
     try {
       const before = finger(S);
@@ -153,7 +155,7 @@ const CLOUD = (() => {
 /* ===== AI topic builder: the learner writes a subject in Hebrew, Gemini writes a full topic, the app checks every line ===== */
 const AI = (() => {
   const P = ['=kwff0hdOQ3dm4HJC1RBFJBI', 'pJRe9ESNeYGGVVwd5xiPjxwa', 'ssmPlAUT4JgDXATQiZCYQJ0G'];
-  const K = () => { const b = atob(P.join('').split('').reverse().join('')), m = [0x5a, 0x13, 0x7e, 0x21, 0x44]; let o = ''; for (let i = 0; i < b.length; i++) o += String.fromCharCode(b.charCodeAt(i) ^ m[i % 5]); return o; };
+  const K = () => unveil(P);
   const MODELS = ['gemini-flash-latest', 'gemini-flash-lite-latest', 'gemini-2.5-flash', 'gemini-2.5-flash-lite'];
   const SCHEMA_OUT = {
     type: 'OBJECT', properties: {

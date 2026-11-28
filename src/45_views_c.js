@@ -692,6 +692,7 @@ function vNumbers() {
 
 /* ----- sync between computer and phone: a small file sent by the person (WhatsApp, Quick Share, email). No cloud, no server. ----- */
 const other = () => PLATFORM.android ? 'המחשב' : 'הטלפון';
+const toOther = () => PLATFORM.android ? 'למחשב' : 'לטלפון';
 function syncSend() {
   S.lastSync = Date.now(); save(true);
   const o = Object.assign({}, S, { kind: 'sync', syncFrom: PLATFORM.label, exportedAt: Date.now(), contentVersion: CONTENT_VERSION, appVersion: APP_VERSION });
@@ -705,8 +706,8 @@ function syncMerge(inc, from) {
   const diff = [after.l - before.l && ('שיעורים שהושלמו: +' + (after.l - before.l)), after.w - before.w && ('ביטויים: +' + (after.w - before.w)), after.c - before.c && ('נושאים שלי: +' + (after.c - before.c))].filter(Boolean);
   modal({ title: 'הסנכרון הושלם ✓', body: h('div', { class: 'stack' },
     h('p', { text: 'ההתקדמות מ' + (from === 'טלפון' ? 'הטלפון' : from === 'מחשב' ? 'המחשב' : 'המכשיר השני') + ' מוזגה לכאן. ' + (diff.length ? diff.join(' · ') : 'הכול כבר היה מעודכן.') }),
-    h('p', { class: 'small muted', text: 'כדי ששני המכשירים יהיו זהים לגמרי, שלח עכשיו קובץ סנכרון גם בחזרה ל' + other() + '.' })),
-    actions: [{ label: 'אחר כך' }, { label: '📤 שלח בחזרה ל' + other(), kind: '', fn: syncSend }] });
+    h('p', { class: 'small muted', text: 'כדי ששני המכשירים יהיו זהים לגמרי, שלח עכשיו קובץ סנכרון גם בחזרה ' + toOther() + '.' })),
+    actions: [{ label: 'אחר כך' }, { label: '📤 שלח בחזרה ' + toOther(), kind: '', fn: syncSend }] });
   route();
 }
 function vSync() {
@@ -721,7 +722,7 @@ function vSync() {
     h('div', { class: 'card tint stack' }, h('b', { text: 'מה מסתנכרן?' }), h('div', { class: 'small', text: 'הכול: שלבים ושיעורים שעברת, חזרות וקצב הלמידה, נושאים שבנית או ייבאת, ביטויים שהוספת, שיעורי בית ושאלות. המיזוג חכם: שום התקדמות לא נמחקת, ומכל מכשיר נלקח המצב המתקדם יותר.' }),
       h('div', { class: 'small muted', text: '🔒 בדרך הזאת אין ענן: אתה שולח קובץ קטן בעצמך, כמו תמונה.' })),
     h('div', { class: 'grid g2' },
-      h('button', { class: 'tile', onclick: syncSend }, h('div', { class: 'ic', text: '📤' }), h('b', { text: 'שלח ל' + other() }), h('div', { class: 'sub', text: 'יוצר קובץ סנכרון עם כל ההתקדמות מכאן' })),
+      h('button', { class: 'tile', onclick: syncSend }, h('div', { class: 'ic', text: '📤' }), h('b', { text: 'שלח ' + toOther() }), h('div', { class: 'sub', text: 'יוצר קובץ סנכרון עם כל ההתקדמות מכאן' })),
       h('button', { class: 'tile', onclick: () => fileIn.click() }, h('div', { class: 'ic', text: '📥' }), h('b', { text: 'קבל מ' + other() }), h('div', { class: 'sub', text: 'בחר את קובץ הסנכרון שקיבלת, והוא ימוזג אוטומטית' }))),
     fileIn,
     h('div', { class: 'card stack' }, h('h3', { text: 'איך עושים את זה (פעם בכמה ימים)' }), ...steps.map((t, i) => h('div', { class: 'li' }, h('span', { class: 'check on', text: String(i + 1) }), h('div', { class: 'grow small', text: t })))),
@@ -766,19 +767,20 @@ function vAiTopic() {
   const row = p => h('div', { class: 'li' }, h('div', { class: 'grow' }, esSpan(p.es), h('div', { class: 'small muted', text: p.he })), playBtns(p.es));
   function draw() {
     if (location.hash !== at) return;
-    mount(topbar('✨ נושא חדש עם בינה מלאכותית', () => go('/mine')), h('div', { class: 'stack' },
+    mount(topbar('✨ בונים נושא חדש', () => go('/mine')), h('div', { class: 'stack' },
       h('div', { class: 'card stack' },
         h('p', { text: 'כתוב על מה תרצה לדבר עם תיירים, והאפליקציה תבנה לך נושא שלם: מילים, משפטים להסבר ושאלות לשיחה. כל ביטוי נבדק לפני שהוא נשמר.' }),
         inp,
         h('div', { class: 'chips', id: 'aich' }, ...AI_IDEAS.map(t => h('button', { class: 'chip', text: t, onclick: () => { inp.value = t; aiQ = t; } }))),
         h('button', { class: 'btn big block', text: aiBusy ? '⏳ בונה את הנושא… (עד דקה)' : '✨ בנה נושא', disabled: aiBusy ? 'disabled' : null, onclick: run }),
         h('div', { class: 'small muted', text: '🌐 צריך אינטרנט. נשלח רק הנושא שכתבת, בלי שום פרט עליך.' })),
-      aiRes && h('div', { class: 'card stack' },
+      aiRes && h('div', { class: 'card stack', id: 'aires' },
         h('h2', { text: aiRes.icon + ' ' + (aiRes.title || aiQ) }),
         h('h3', { text: 'מילים ומשפטים' }), h('div', { class: 'list' }, ...aiRes.phrases.map(row)),
         aiRes.talk.length > 0 && h('h3', { text: '💬 לשיחה עם האורחים' }), aiRes.talk.length > 0 && h('div', { class: 'list' }, ...aiRes.talk.map(row)),
         h('div', { class: 'row' }, h('button', { class: 'btn big', text: '💾 שמור ולמד את הנושא', onclick: saveIt }), h('button', { class: 'btn ghost', text: '🔁 נסה שוב', onclick: run })))));
     const c = $('#aich'); if (c) c.style.justifyContent = 'flex-start';
+    if (aiRes) { const r = $('#aires'); if (r) r.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
   }
   draw();
 }
