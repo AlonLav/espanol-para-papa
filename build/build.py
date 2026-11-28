@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.join(ROOT, 'build'))
 import contentlib, guide_data
 
 ALLOWED_TAGS = contentlib.TAGS
-APP_VERSION = '1.7.0'
+APP_VERSION = '1.7.1'
 
 def compact_words(ws):
     return [[w['st']] + w['s'] for w in ws]

@@ -179,7 +179,7 @@ const AI = (() => {
   ].join('\n');
   async function call(model, subject) {
     const ac = typeof AbortController === 'function' ? new AbortController() : null;
-    const t = setTimeout(() => ac && ac.abort(), 60000);
+    const t = setTimeout(() => ac && ac.abort(), 35000);
     try {
       const r = await fetch('https://generativelanguage.googleapis.com/v1beta/models/' + model + ':generateContent', {
         method: 'POST', signal: ac ? ac.signal : undefined, cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer',
@@ -194,12 +194,12 @@ const AI = (() => {
   }
   async function generate(subject) {
     let last;
-    for (const m of MODELS) for (let a = 0; a < 2; a++) {
+    /* busy or retired models are skipped quickly; the whole thing gives up after about two minutes */
+    for (let round = 0; round < 2; round++) for (const m of MODELS) {
       try { return await call(m, subject); } catch (e) {
         last = e;
-        if (e.status === 400 || e.status === 403) break;
-        if (e.status === 404) break;
-        await new Promise(r => setTimeout(r, 1500 * (a + 1)));
+        if (e.status === 403) throw e;
+        await new Promise(r => setTimeout(r, 400));
       }
     }
     throw last || new Error('ai');
