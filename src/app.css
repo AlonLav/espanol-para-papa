@@ -209,3 +209,5 @@ a.btn{text-decoration:none}
 .numin{max-width:240px;margin-inline:auto;text-align:center;font-size:1.8rem;font-weight:700;direction:ltr;letter-spacing:.06em}
 .num-big{font-size:2.6rem;font-weight:800;color:var(--brand-d);direction:ltr}
 .logo{border-radius:22%;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.stars{color:#e0a100;font-size:1.25rem;letter-spacing:2px}
+button.wd{border:0;cursor:pointer;font:inherit}

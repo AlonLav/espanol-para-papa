@@ -1,0 +1,361 @@
+# Topics t55-t69: more sites around Israel
+
+@topic id=t55 | title=ראש הנקרה | es=Rosh Hanikrá | icon=🌊 | tags=nature | blurb=נקיקי הים הלבנים בצפון הארץ, עם רכבל קצר שיורד אל המערות.
+@core
+Rosh Hanikrá | ראש הנקרה| tags=site
+la gruta | הנקיק, המערה הימית | tags=site
+el acantilado | המצוק | tags=site
+blanco | לבן
+las olas | הגלים | tags=site
+la frontera norte | הגבול הצפוני | tags=road
+@extra
+Las grutas están en el norte, junto al mar. | הנקיקים נמצאים בצפון, ליד הים. | tags=site
+Bajamos en un teleférico muy corto. | יורדים ברכבל קצר מאוד. | tags=site
+El agua del mar hizo estas grutas. | מי הים יצרו את הנקיקים האלה. | tags=story
+Las rocas son blancas y el agua es azul. | הסלעים לבנים והמים כחולים. | tags=site
+Escuchen el ruido de las olas. | הקשיבו לרעש הגלים. | tags=site
+El suelo está mojado, caminen despacio. | הרצפה רטובה, לכו לאט. | tags=site,respect
+@explain
+Q: איך תגיד מי יצר את הנקיקים? | El agua del mar hizo las grutas. | מי הים יצרו את הנקיקים.
+Q: איך תגיד שיורדים ברכבל? | Bajamos en un teleférico. | יורדים ברכבל.
+Q: איך תזהיר שהרצפה רטובה? | El suelo está mojado. | הרצפה רטובה.
+Q: איך תתאר את הצבעים? | Las rocas son blancas y el agua es azul. | הסלעים לבנים והמים כחולים.
+@simplify
+S: Durante miles de años las olas del mar golpearon la roca blanda y abrieron túneles y cuevas donde hoy pueden entrar los visitantes. | במשך אלפי שנים גלי הים הכו בסלע הרך ופתחו מנהרות ומערות שהיום המבקרים יכולים להיכנס אליהן. => El mar abrió las cuevas. | הים פתח את המערות.
+S: Antes de bajar, desde arriba hay una vista muy bonita de la costa, y en días claros se ve hasta Haifa. | לפני שיורדים, מלמעלה יש נוף יפה מאוד של החוף, ובימים בהירים רואים עד חיפה. => Desde arriba se ve la costa. | מלמעלה רואים את החוף.
+
+@topic id=t56 | title=מצפה רמון והמכתש | es=Mitzpé Ramón y el cráter | icon=🏜️ | tags=nature | blurb=המכתש הגדול בנגב, נוף מדברי עצום ויעלים.
+@core
+el cráter | המכתש | tags=site
+el desierto | המדבר | tags=site
+la erosión | הסחיפה | tags=story
+la cabra montés | היעל | tags=site
+las estrellas | הכוכבים | tags=site
+el mirador | נקודת התצפית | tags=site
+@extra
+El cráter Ramón tiene unos cuarenta kilómetros de largo. | מכתש רמון באורך של כארבעים קילומטר. | tags=story,num
+No lo hizo un meteorito, lo hizo la erosión. | לא מטאוריט יצר אותו, אלא הסחיפה. | tags=story
+Aquí hay muchas cabras monteses. | יש כאן הרבה יעלים. | tags=site
+Por favor, no den comida a los animales. | בבקשה, אל תאכילו את החיות. | tags=respect
+De noche se ven muchísimas estrellas. | בלילה רואים המון כוכבים. | tags=site,time
+Lleven agua y un sombrero. | קחו מים וכובע. | tags=site
+@explain
+Q: איך תסביר איך נוצר המכתש? | Lo hizo la erosión, no un meteorito. | הסחיפה יצרה אותו, לא מטאוריט.
+Q: איך תגיד מה אורך המכתש? | Tiene unos cuarenta kilómetros. | אורכו כארבעים קילומטר.
+Q: איך תבקש לא להאכיל חיות? | No den comida a los animales. | אל תאכילו את החיות.
+Q: איך תמליץ לקחת מים? | Lleven agua y un sombrero. | קחו מים וכובע.
+@simplify
+S: En hebreo un cráter como este se llama majtesh, y es un fenómeno especial que casi solo existe en el desierto de Israel y del Sinaí. | בעברית מכתש כזה נקרא "מכתש", וזו תופעה מיוחדת שקיימת כמעט רק במדבר של ישראל וסיני. => Es un fenómeno muy especial. | זו תופעה מיוחדת מאוד.
+S: Mitzpé Ramón es un pueblo pequeño junto al borde del cráter, con hoteles, cafés y un centro de visitantes con una vista enorme. | מצפה רמון היא עיירה קטנה על שפת המכתש, עם מלונות, בתי קפה ומרכז מבקרים עם נוף עצום. => El pueblo está junto al cráter. | העיירה נמצאת ליד המכתש.
+
+@topic id=t57 | title=פארק תמנע | es=El parque de Timna | icon=⛰️ | tags=nature,history,archaeology | blurb=עמק מדברי ליד אילת עם מכרות נחושת עתיקים ועמודי שלמה.
+@core
+Timna | תמנע | tags=site
+las minas de cobre | מכרות הנחושת | tags=story
+los pilares | העמודים | tags=site
+el hongo | הפטרייה | tags=site
+la arenisca | אבן החול | tags=story
+el tabernáculo | המשכן | tags=story
+@extra
+Timna está en el sur, cerca de Eilat. | תמנע נמצאת בדרום, ליד אילת. | tags=site
+Aquí hay minas de cobre muy antiguas. | יש כאן מכרות נחושת עתיקים מאוד. | tags=story
+Estas rocas se llaman los Pilares de Salomón. | הסלעים האלה נקראים עמודי שלמה. | tags=site
+Esta roca parece un hongo grande. | הסלע הזה נראה כמו פטרייה גדולה. | tags=site
+Hay una réplica del Tabernáculo de la Biblia. | יש העתק של המשכן מהתנ״ך. | tags=story
+Aquí hace mucho calor al mediodía. | כאן חם מאוד בצהריים. | tags=time
+@explain
+Q: איך תגיד מה מצאו בתמנע? | Aquí hay minas de cobre antiguas. | כאן יש מכרות נחושת עתיקים.
+Q: איך תגיד שהסלע נראה כמו פטרייה? | Esta roca parece un hongo. | הסלע הזה נראה כמו פטרייה.
+Q: איך תגיד איפה תמנע? | Está cerca de Eilat. | היא ליד אילת.
+Q: איך תזהיר מהחום? | Hace mucho calor al mediodía. | חם מאוד בצהריים.
+@simplify
+S: Hace miles de años, los egipcios y otros pueblos sacaban cobre de estas montañas y lo calentaban en hornos para hacer herramientas. | לפני אלפי שנים המצרים ועמים אחרים הוציאו נחושת מההרים האלה וחיממו אותה בכבשנים כדי לעשות כלים. => Aquí sacaban cobre hace miles de años. | כאן הוציאו נחושת לפני אלפי שנים.
+S: El viento y el agua dieron formas raras a la piedra arenisca, como arcos, columnas y una roca que parece un hongo. | הרוח והמים נתנו צורות מוזרות לאבן החול, כמו קשתות, עמודים וסלע שנראה כמו פטרייה. => El viento formó rocas raras. | הרוח יצרה סלעים מוזרים.
+
+@topic id=t58 | title=בית שאן | es=Beit Shean | icon=🏛️ | tags=archaeology,history | blurb=עיר רומית-ביזנטית מרשימה עם רחובות עמודים ותיאטרון.
+@core
+Beit Shean | בית שאן| tags=site
+la ciudad romana | העיר הרומית | tags=story
+las columnas | העמודים | tags=site
+el teatro | התיאטרון | tags=site
+el terremoto | רעידת האדמה | tags=story
+las termas | המרחצאות | tags=site
+@extra
+Beit Shean fue una gran ciudad romana. | בית שאן הייתה עיר רומית גדולה. | tags=story
+Aquí vemos calles con columnas. | כאן רואים רחובות עם עמודים. | tags=site
+El teatro tenía lugar para miles de personas. | בתיאטרון היה מקום לאלפי אנשים. | tags=site
+Un terremoto destruyó la ciudad en el año 749. | רעידת אדמה הרסה את העיר בשנת 749. | tags=story,num
+Las columnas cayeron y todavía están en el suelo. | העמודים נפלו ועדיין מונחים על הקרקע. | tags=site
+Arriba está el tel, la ciudad más antigua. | למעלה נמצא התל, העיר העתיקה ביותר. | tags=site
+@explain
+Q: איך תסביר מה הייתה בית שאן? | Fue una gran ciudad romana. | זו הייתה עיר רומית גדולה.
+Q: איך תגיד מה הרס את העיר? | Un terremoto destruyó la ciudad. | רעידת אדמה הרסה את העיר.
+Q: איך תגיד שהעמודים עדיין על הקרקע? | Las columnas todavía están en el suelo. | העמודים עדיין על הקרקע.
+Q: איך תגיד שיש תיאטרון גדול? | El teatro tenía lugar para miles. | בתיאטרון היה מקום לאלפים.
+@simplify
+S: En la época romana la ciudad se llamaba Escitópolis y era una de las ciudades más importantes de la región, con templos, baños y mercados. | בתקופה הרומית העיר נקראה סקיתופוליס והייתה אחת הערים החשובות באזור, עם מקדשים, מרחצאות ושווקים. => Era una ciudad muy importante. | זו הייתה עיר חשובה מאוד.
+S: En el año 749 un terremoto muy fuerte destruyó la ciudad en pocos segundos, y por eso hoy vemos las columnas caídas en el suelo. | בשנת 749 רעידת אדמה חזקה מאוד הרסה את העיר בתוך שניות, ולכן היום רואים את העמודים שנפלו על הקרקע. => Un terremoto destruyó la ciudad. | רעידת אדמה הרסה את העיר.
+
+@topic id=t59 | title=בית גוברין ומרשה | es=Beit Guvrín y Maresha | icon=🕳️ | tags=archaeology,history | blurb=מערות הפעמון הענקיות ומאות מערות חצובות בשפלה, אתר מורשת עולמית.
+@core
+Beit Guvrín | בית גוברין| tags=site
+la cueva de campana | מערת הפעמון | tags=site
+la colina | הגבעה | tags=site
+excavar | לחפור | tags=site
+el palomar | הקולומבריום, שובך היונים | tags=site
+fresco | קריר | tags=site
+@extra
+Aquí hay cientos de cuevas hechas por personas. | כאן יש מאות מערות שבני אדם חצבו. | tags=story
+Esta cueva tiene forma de campana. | למערה הזאת צורה של פעמון. | tags=site
+Dentro de la cueva hace fresco. | בתוך המערה קריר. | tags=site
+Aquí criaban palomas. | כאן גידלו יונים. | tags=story
+Es Patrimonio de la Humanidad de la UNESCO. | זה אתר מורשת עולמית של אונסק״ו. | tags=story
+A veces los visitantes pueden excavar con arqueólogos. | לפעמים המבקרים יכולים לחפור עם ארכיאולוגים. | tags=site
+@explain
+Q: איך תתאר את צורת המערה? | Tiene forma de campana. | יש לה צורה של פעמון.
+Q: איך תגיד שבני אדם חצבו את המערות? | Las cuevas las hicieron personas. | בני אדם חצבו את המערות.
+Q: איך תגיד שבפנים קריר? | Dentro hace fresco. | בפנים קריר.
+Q: איך תגיד שאפשר לחפור עם ארכיאולוגים? | Pueden excavar con arqueólogos. | אפשר לחפור עם ארכיאולוגים.
+@simplify
+S: Las grandes cuevas de campana se hicieron cuando la gente sacaba piedra blanda para construir, empezando por un agujero pequeño arriba. | מערות הפעמון הגדולות נוצרו כשאנשים הוציאו אבן רכה לבנייה, והתחילו מחור קטן למעלה. => Sacaban piedra para construir. | הוציאו אבן לבנייה.
+S: Debajo de la antigua ciudad de Maresha hay todo un mundo de cuevas: casas, prensas de aceite, baños y lugares para palomas. | מתחת לעיר העתיקה מרשה יש עולם שלם של מערות: בתים, בתי בד, אמבטיות ומקומות ליונים. => Debajo de la ciudad hay muchas cuevas. | מתחת לעיר יש הרבה מערות.
+
+@topic id=t60 | title=זכרון יעקב | es=Zijrón Yaakov | icon=🍇 | tags=history,food,modern | blurb=מושבה ציורית מ-1882 על הכרמל, עם יקבים ורחוב מדרחוב.
+@core
+Zijrón Yaakov | זכרון יעקב| tags=site
+la colonia | המושבה | tags=story
+la bodega | היקב | tags=food
+la cata de vinos | טעימת יינות | tags=food
+el barón | הברון | tags=story
+la calle peatonal | המדרחוב | tags=site
+@extra
+Zijrón Yaakov se fundó en 1882. | זכרון יעקב נוסדה ב-1882.| tags=story,num
+El barón Rothschild ayudó mucho a la colonia. | הברון רוטשילד עזר מאוד למושבה. | tags=story
+Aquí hay bodegas famosas. | כאן יש יקבים מפורסמים. | tags=food
+¿Quieren hacer una cata de vinos? | רוצים לעשות טעימת יינות? | tags=food
+La calle peatonal tiene tiendas y cafés. | במדרחוב יש חנויות ובתי קפה. | tags=site
+Las casas viejas son de piedra. | הבתים הישנים עשויים אבן. | tags=site
+@explain
+Q: איך תגיד מתי נוסדה המושבה? | Se fundó en 1882. | היא נוסדה ב-1882.
+Q: איך תגיד מי עזר למושבה? | El barón Rothschild ayudó mucho. | הברון רוטשילד עזר מאוד.
+Q: איך תציע טעימת יינות? | ¿Quieren hacer una cata de vinos? | רוצים לעשות טעימת יינות?
+Q: איך תתאר את המדרחוב? | Tiene tiendas y cafés. | יש בו חנויות ובתי קפה.
+@simplify
+S: Zijrón Yaakov fue una de las primeras colonias judías modernas, y el barón Rothschild la ayudó a plantar viñedos y a construir una gran bodega. | זכרון יעקב הייתה אחת המושבות היהודיות המודרניות הראשונות, והברון רוטשילד עזר לה לנטוע כרמים ולבנות יקב גדול. => El barón ayudó a plantar viñedos. | הברון עזר לנטוע כרמים.
+S: Hoy es un pueblo tranquilo y bonito, con casas antiguas de piedra, restaurantes y una vista al mar Mediterráneo. | היום זו עיירה שקטה ויפה, עם בתי אבן עתיקים, מסעדות ונוף לים התיכון. => Hoy es un pueblo tranquilo. | היום זו עיירה שקטה.
+
+@topic id=t61 | title=עמק החולה והציפורים | es=El valle de Hula y las aves | icon=🐦 | tags=nature | blurb=אגמון החולה, תחנה מרכזית בנדידת הציפורים, עם אלפי עגורים בחורף.
+@core
+el valle | העמק | tags=site
+las aves | הציפורים | tags=site
+la grulla | העגור | tags=site
+la migración | הנדידה | tags=story
+los prismáticos | המשקפת | tags=site
+el carrito de golf | רכב הגולף החשמלי | tags=site
+@extra
+Por Israel pasan cientos de millones de aves cada año. | דרך ישראל עוברות מאות מיליוני ציפורים בכל שנה. | tags=story,num
+Las aves viajan entre Europa y África. | הציפורים נודדות בין אירופה לאפריקה. | tags=story
+En invierno aquí hay miles de grullas. | בחורף יש כאן אלפי עגורים. | tags=site,time
+Pueden alquilar prismáticos o un carrito de golf. | אפשר לשכור משקפת או רכב גולף. | tags=site
+Es mejor venir temprano por la mañana. | עדיף לבוא מוקדם בבוקר. | tags=time
+Hablen en voz baja para no asustar a las aves. | דברו בשקט כדי לא להבהיל את הציפורים. | tags=respect
+@explain
+Q: איך תסביר לאן הציפורים נודדות? | Viajan entre Europa y África. | הן נודדות בין אירופה לאפריקה.
+Q: איך תגיד מה רואים כאן בחורף? | En invierno hay miles de grullas. | בחורף יש אלפי עגורים.
+Q: איך תמליץ לבוא מוקדם? | Es mejor venir temprano. | עדיף לבוא מוקדם.
+Q: איך תבקש לדבר בשקט? | Hablen en voz baja. | דברו בשקט.
+@simplify
+S: Israel está en el único camino por tierra entre Europa, Asia y África, y por eso millones de aves pasan por aquí en primavera y en otoño. | ישראל נמצאת על הדרך היבשתית היחידה בין אירופה, אסיה ואפריקה, ולכן מיליוני ציפורים עוברות כאן באביב ובסתיו. => Muchas aves pasan por Israel. | ציפורים רבות עוברות בישראל.
+S: Antes aquí había un lago y pantanos, los secaron en los años cincuenta y después volvieron a llenar con agua una parte del valle. | פעם היו כאן אגם וביצות, ייבשו אותם בשנות החמישים ואחר כך הציפו שוב במים חלק מהעמק. => Volvieron a poner agua en el valle. | החזירו מים לעמק.
+
+@topic id=t62 | title=רמת הגולן והחרמון | es=Los Altos del Golán y el Hermón | icon=🏔️ | tags=nature,history | blurb=רמה וולקנית בצפון עם יקבים, מצודת נמרוד, כפרים דרוזים והחרמון המושלג.
+@core
+los Altos del Golán | רמת הגולן | tags=site
+el Monte Hermón | הר החרמון | tags=site
+la nieve | השלג | tags=site,time
+el volcán | הר הגעש | tags=story
+la fortaleza | המבצר | tags=site
+la cascada | המפל | tags=site
+@extra
+En invierno a veces hay nieve en el Hermón. | בחורף יש לפעמים שלג בחרמון. | tags=site,time
+En el Hermón se puede esquiar. | בחרמון אפשר לגלוש בסקי. | tags=site
+Aquí había volcanes hace mucho tiempo. | כאן היו הרי געש לפני הרבה זמן. | tags=story
+La fortaleza de Nimrod tiene una vista enorme. | למבצר נמרוד יש נוף עצום. | tags=site
+En el Golán hay buenas bodegas. | ברמת הגולן יש יקבים טובים. | tags=food
+Vamos a caminar hasta una cascada. | נלך ברגל עד למפל. | tags=site
+@explain
+Q: איך תגיד שיש שלג בחרמון? | En invierno hay nieve en el Hermón. | בחורף יש שלג בחרמון.
+Q: איך תגיד שאפשר לגלוש בסקי? | Se puede esquiar en el Hermón. | אפשר לגלוש בסקי בחרמון.
+Q: איך תספר על המבצר? | La fortaleza tiene una vista enorme. | למבצר יש נוף עצום.
+Q: איך תציע ללכת למפל? | Vamos a caminar hasta una cascada. | נלך ברגל עד מפל.
+@simplify
+S: El Golán es una meseta alta hecha por antiguos volcanes, con tierra negra muy fértil donde hoy crecen viñas, manzanas y cerezas. | הגולן הוא רמה גבוהה שנוצרה מהרי געש עתיקים, עם אדמה שחורה ופורייה מאוד שבה גדלים היום כרמים, תפוחים ודובדבנים. => La tierra del Golán es muy fértil. | האדמה בגולן פורייה מאוד.
+S: En los Altos del Golán hay pueblos drusos donde se puede comer comida casera, pan de pita grande y labane con aceite de oliva. | ברמת הגולן יש כפרים דרוזים שבהם אפשר לאכול אוכל ביתי, פיתה גדולה ולבנה עם שמן זית. => En los pueblos drusos se come muy bien. | בכפרים הדרוזים אוכלים טוב מאוד.
+
+@topic id=t63 | title=בניאס (קיסריה של פיליפוס) | es=Banias, Cesarea de Filipo | icon=💦 | tags=nature,christianity,history | blurb=מעיין ומפל בצפון, מקדש פאן העתיק והמקום שבו לפי הבשורה פטרוס הכריז על ישו.
+@core
+el manantial | המעיין | tags=site
+la cascada | המפל | tags=site
+el dios Pan | האל פאן | tags=story
+la confesión de Pedro | הצהרת פטרוס | tags=story
+el sendero | השביל | tags=site
+el puente colgante | הגשר התלוי | tags=site
+@extra
+Aquí nace uno de los ríos del Jordán. | כאן נובע אחד ממקורות הירדן. | tags=story
+Los griegos tenían aquí un templo del dios Pan. | ליוונים היה כאן מקדש לאל פאן. | tags=story
+En el Evangelio, este lugar se llama Cesarea de Filipo. | בבשורה, המקום הזה נקרא קיסריה של פיליפוס. | tags=story
+Aquí Pedro dijo que Jesús era el Mesías. | כאן פטרוס אמר שישו הוא המשיח. | tags=story
+El sendero lleva a una cascada muy bonita. | השביל מוביל למפל יפה מאוד. | tags=site
+El agua está muy fría. | המים קרים מאוד. | tags=site
+@explain
+Q: איך תגיד מה נובע כאן? | Aquí nace uno de los ríos del Jordán. | כאן נובע אחד ממקורות הירדן.
+Q: איך תסביר מה קרה כאן לפי הבשורה? | Aquí Pedro dijo que Jesús era el Mesías. | כאן פטרוס אמר שישו הוא המשיח.
+Q: איך תגיד שהשביל מוביל למפל? | El sendero lleva a una cascada. | השביל מוביל למפל.
+Q: איך תגיד שהיה כאן מקדש לפאן? | Aquí había un templo del dios Pan. | כאן היה מקדש לאל פאן.
+@simplify
+S: El nombre Banias viene de Panias, el nombre griego del lugar, porque aquí había una cueva y un templo dedicados al dios Pan. | השם בניאס בא מפניאס, השם היווני של המקום, כי כאן היו מערה ומקדש שהוקדשו לאל פאן. => El nombre viene del dios Pan. | השם בא מהאל פאן.
+S: Según el Evangelio de Mateo, cerca de aquí Jesús preguntó a sus discípulos quién era él, y Pedro respondió que era el Mesías. | לפי הבשורה על פי מתי, ליד המקום הזה ישו שאל את תלמידיו מי הוא, ופטרוס ענה שהוא המשיח. => Pedro dijo quién era Jesús. | פטרוס אמר מי ישו.
+
+@topic id=t64 | title=עבדת ודרך הבשמים | es=Avdat y la Ruta del Incienso | icon=🐪 | tags=archaeology,history,nature | blurb=עיר נבטית על פסגה בנגב, חלק מדרך הבשמים העתיקה.
+@core
+los nabateos | הנבטים | tags=story
+la Ruta del Incienso | דרך הבשמים | tags=story
+el incienso | הלבונה, הקטורת | tags=story
+la caravana | השיירה | tags=story
+los camellos | הגמלים | tags=story
+la ciudad en ruinas | העיר החרבה | tags=site
+@extra
+Avdat era una ciudad de los nabateos. | עבדת הייתה עיר של הנבטים. | tags=story
+Las caravanas llevaban incienso y especias. | השיירות הובילו לבונה ותבלינים. | tags=story
+Viajaban con camellos por el desierto. | הם נסעו עם גמלים במדבר. | tags=story
+La ruta iba desde Arabia hasta el mar Mediterráneo. | הדרך הלכה מערב עד הים התיכון. | tags=story
+Es Patrimonio de la Humanidad de la UNESCO. | זה אתר מורשת עולמית של אונסק״ו. | tags=story
+Desde arriba se ve todo el desierto. | מלמעלה רואים את כל המדבר. | tags=site
+@explain
+Q: איך תגיד מי בנה את עבדת? | Avdat era una ciudad de los nabateos. | עבדת הייתה עיר של הנבטים.
+Q: איך תסביר מה הובילו השיירות? | Llevaban incienso y especias. | הם הובילו לבונה ותבלינים.
+Q: איך תגיד שנסעו עם גמלים? | Viajaban con camellos. | הם נסעו עם גמלים.
+Q: איך תגיד שמלמעלה רואים את המדבר? | Desde arriba se ve el desierto. | מלמעלה רואים את המדבר.
+@simplify
+S: Los nabateos eran expertos en guardar el agua de la lluvia, y por eso podían vivir y cultivar en medio del desierto. | הנבטים היו מומחים באגירת מי גשם, ולכן יכלו לחיות ולגדל צמחים באמצע המדבר. => Sabían guardar el agua de lluvia. | הם ידעו לאגור מי גשם.
+S: La Ruta del Incienso cruzaba el Néguev con ciudades y paradas para que las caravanas descansaran y bebieran agua. | דרך הבשמים חצתה את הנגב עם ערים ותחנות כדי שהשיירות ינוחו וישתו מים. => Las caravanas descansaban en el camino. | השיירות נחו בדרך.
+
+@topic id=t65 | title=שדה בוקר ובן-גוריון | es=Sde Boker y Ben Gurión | icon=🏕️ | tags=modern,history,nature | blurb=הצריף והקבר של דוד בן-גוריון בנגב, עם תצפית על נחל צין.
+@core
+Ben Gurión | בן-גוריון| tags=story
+el primer ministro | ראש הממשלה | tags=story
+la cabaña | הצריף | tags=site
+la tumba | הקבר | tags=site
+el cañón | הקניון | tags=site
+el sueño | החלום | tags=story
+@extra
+Ben Gurión fue el primer primer ministro de Israel. | בן-גוריון היה ראש הממשלה הראשון של ישראל.| tags=story
+Vivió en este kibutz en el desierto. | הוא גר בקיבוץ הזה במדבר. | tags=story
+Su sueño era que la gente viviera en el Néguev. | החלום שלו היה שאנשים יגורו בנגב. | tags=story
+Su cabaña es muy sencilla. | הצריף שלו פשוט מאוד. | tags=site
+Su tumba tiene una vista increíble del cañón. | לקבר שלו יש נוף מדהים של הקניון. | tags=site
+@explain
+Q: איך תסביר מי היה בן-גוריון? | Fue el primer primer ministro de Israel. | הוא היה ראש הממשלה הראשון של ישראל.
+Q: איך תגיד מה היה החלום שלו? | Su sueño era vivir en el Néguev. | החלום שלו היה לחיות בנגב.
+Q: איך תתאר את הצריף? | Su cabaña es muy sencilla. | הצריף שלו פשוט מאוד.
+Q: איך תתאר את הנוף מהקבר? | Tiene una vista increíble. | יש לו נוף מדהים.
+@simplify
+S: Cuando dejó el gobierno, Ben Gurión se fue a vivir a un kibutz pequeño en el desierto para mostrar que el futuro de Israel estaba en el Néguev. | כשעזב את הממשלה, בן-גוריון עבר לגור בקיבוץ קטן במדבר כדי להראות שעתידה של ישראל בנגב. => Creía en el futuro del Néguev. | הוא האמין בעתיד הנגב.
+S: Ben Gurión y su esposa Paula están enterrados en un lugar alto, con una vista amplia del cañón y de las montañas del desierto. | בן-גוריון ואשתו פולה קבורים במקום גבוה, עם נוף רחב של הקניון והרי המדבר. => Su tumba mira al desierto. | הקבר שלו משקיף על המדבר.
+
+@topic id=t66 | title=שוק הכרמל ונחלת בנימין | es=El mercado del Carmel y Nahalat Binyamín | icon=🛍️ | tags=food,modern,culture | blurb=השוק הגדול של תל אביב ושוק האומנים שלידו.
+@core
+el mercado | השוק | tags=food
+el puesto | הדוכן | tags=food
+el artesano | האומן | tags=site
+la feria de artesanía | יריד האומנים | tags=site
+regatear | להתמקח | tags=num
+la fruta de temporada | פרי העונה | tags=food
+@extra
+Este es el mercado más grande de Tel Aviv. | זה השוק הגדול ביותר בתל אביב. | tags=food
+Aquí venden fruta, especias, ropa y mucho más. | כאן מוכרים פירות, תבלינים, בגדים ועוד הרבה. | tags=food
+Al lado está la feria de artesanía. | ליד יש יריד אומנים. | tags=site
+La feria es los martes y los viernes. | היריד מתקיים בימי שלישי ושישי. | tags=time
+El viernes el mercado cierra temprano por el Shabat. | ביום שישי השוק נסגר מוקדם בגלל השבת. | tags=time,respect
+Cuidado con el bolso, hay mucha gente. | שימו לב לתיק, יש הרבה אנשים. | tags=respect
+@explain
+Q: איך תתאר את השוק? | Es el mercado más grande de Tel Aviv. | זה השוק הגדול בתל אביב.
+Q: איך תגיד מתי יריד האומנים? | La feria es los martes y los viernes. | היריד בימי שלישי ושישי.
+Q: איך תזהיר לשמור על התיק? | Cuidado con el bolso. | שימו לב לתיק.
+Q: איך תגיד שבשישי נסגר מוקדם? | El viernes cierra temprano. | בשישי נסגר מוקדם.
+@simplify
+S: En la feria de Nahalat Binyamín los artistas venden sus propias obras: joyas, cerámica, juguetes de madera y muchos recuerdos hechos a mano. | ביריד נחלת בנימין האמנים מוכרים את היצירות שלהם: תכשיטים, קרמיקה, צעצועי עץ והרבה מזכרות בעבודת יד. => Los artistas venden cosas hechas a mano. | האמנים מוכרים דברים בעבודת יד.
+S: En el mercado se puede probar comida de muchos países, porque en Tel Aviv viven personas que llegaron de todo el mundo. | בשוק אפשר לטעום אוכל מארצות רבות, כי בתל אביב חיים אנשים שהגיעו מכל העולם. => Hay comida de muchos países. | יש אוכל מארצות רבות.
+
+@topic id=t67 | title=לטרון ואמאוס ניקופוליס | es=Latrún y Emaús Nicópolis | icon=🍷 | tags=christianity,history,food | blurb=מנזר השתקנים עם היין, מוזיאון השריון ואתר אמאוס העתיק בשפלה.
+@core
+el monasterio trapense | מנזר השתקנים (טרפיסטים) | tags=site
+los monjes | הנזירים | tags=story
+el silencio | השתיקה | tags=story
+el museo de tanques | מוזיאון השריון | tags=site
+el vino del monasterio | יין המנזר | tags=food
+el aceite de oliva | שמן הזית | tags=food
+@extra
+En Latrún hay un monasterio de monjes trapenses. | בלטרון יש מנזר של נזירים טרפיסטים. | tags=site
+Los monjes viven en silencio y trabajan. | הנזירים חיים בשתיקה ועובדים. | tags=story
+En la tienda venden vino y aceite del monasterio. | בחנות מוכרים יין ושמן של המנזר. | tags=food
+Cerca está el museo de tanques. | קרוב נמצא מוזיאון השריון. | tags=site
+Emaús Nicópolis es otro lugar de la tradición de Emaús. | אמאוס ניקופוליס הוא מקום נוסף של מסורת אמאוס. | tags=story
+Latrún está en el camino a Jerusalén. | לטרון נמצאת בדרך לירושלים. | tags=road
+@explain
+Q: איך תגיד מי חי במנזר? | Aquí viven monjes trapenses. | כאן חיים נזירים טרפיסטים.
+Q: איך תסביר איך הנזירים חיים? | Viven en silencio y trabajan. | הם חיים בשתיקה ועובדים.
+Q: איך תגיד מה מוכרים בחנות? | Venden vino y aceite del monasterio. | מוכרים יין ושמן של המנזר.
+Q: איך תגיד איפה לטרון? | Está en el camino a Jerusalén. | היא בדרך לירושלים.
+@simplify
+S: Latrún está en una colina sobre la carretera principal entre Tel Aviv y Jerusalén, y por eso fue un lugar muy importante en muchas guerras. | לטרון נמצאת על גבעה מעל הכביש הראשי בין תל אביב לירושלים, ולכן הייתה מקום חשוב מאוד במלחמות רבות. => Fue un lugar importante en las guerras. | זה היה מקום חשוב במלחמות.
+S: Los monjes del monasterio hacen vino, aceite de oliva y licores, y los venden en una pequeña tienda junto a la entrada. | הנזירים במנזר מייצרים יין, שמן זית וליקרים, ומוכרים אותם בחנות קטנה ליד הכניסה. => Los monjes hacen y venden vino. | הנזירים מייצרים ומוכרים יין.
+
+@topic id=t68 | title=בית שערים | es=Beit Shearim | icon=⚱️ | tags=judaism,archaeology,history | blurb=מערות קבורה מרשימות מתקופת המשנה, אתר מורשת עולמית.
+@core
+Beit Shearim | בית שערים| tags=site
+la necrópolis | עיר הקברים | tags=site
+el sarcófago | הסרקופג, ארון האבן | tags=site
+el sabio | החכם | tags=story
+la Mishná | המשנה| tags=story
+las inscripciones | הכתובות | tags=site
+@extra
+Aquí hay cuevas para enterrar a los muertos. | כאן יש מערות לקבורת המתים. | tags=story
+Son de hace casi dos mil años. | הן מלפני כמעט אלפיים שנה. | tags=story,num
+Aquí está enterrado un gran sabio judío. | כאן קבור חכם יהודי גדול. | tags=story
+Los sarcófagos son de piedra y muy pesados. | הסרקופגים עשויים אבן וכבדים מאוד. | tags=site
+Hay inscripciones en hebreo, arameo y griego. | יש כתובות בעברית, בארמית וביוונית. | tags=site
+Es Patrimonio de la Humanidad desde 2015. | זה אתר מורשת עולמית משנת 2015. | tags=story,num
+@explain
+Q: איך תסביר מה יש כאן? | Aquí hay cuevas para enterrar a los muertos. | כאן יש מערות קבורה.
+Q: איך תגיד מתי הן נבנו? | Son de hace casi dos mil años. | הן מלפני כמעט אלפיים שנה.
+Q: איך תתאר את הסרקופגים? | Son de piedra y muy pesados. | הם מאבן וכבדים מאוד.
+Q: איך תגיד באילו שפות הכתובות? | Hay inscripciones en hebreo y griego. | יש כתובות בעברית וביוונית.
+@simplify
+S: Muchos judíos querían ser enterrados cerca del gran sabio que escribió la Mishná, por eso traían a sus muertos aquí desde muchos países. | יהודים רבים רצו להיקבר ליד החכם הגדול שכתב את המשנה, ולכן הביאו לכאן את מתיהם מארצות רבות. => Querían estar cerca del gran sabio. | רצו להיות ליד החכם הגדול.
+S: Dentro de las cuevas hay decoraciones en la piedra, como menorás, leones y barcos, que nos cuentan cómo vivían las personas de esa época. | בתוך המערות יש עיטורים באבן, כמו מנורות, אריות וספינות, שמספרים לנו איך חיו האנשים באותה תקופה. => Las decoraciones cuentan cómo vivían. | העיטורים מספרים איך חיו.
+
+@topic id=t69 | title=חומות ושערי ירושלים | es=Las murallas y puertas de Jerusalén | icon=🧱 | tags=jerusalem,history | blurb=החומות העות'מאניות של העיר העתיקה, שעריהן וטיילת החומות.
+@core
+la muralla | החומה | tags=site
+la puerta | השער | tags=site
+la Puerta de Jaffa | שער יפו | tags=site
+la Puerta de Damasco | שער שכם | tags=site
+la Puerta de los Leones | שער האריות | tags=site
+la Puerta Dorada | שער הרחמים | tags=story
+el paseo por la muralla | טיילת החומות | tags=site
+@extra
+Las murallas se construyeron hace casi quinientos años. | החומות נבנו לפני כמעט חמש מאות שנה. | tags=story,num
+Las construyó el sultán otomano Solimán. | בנה אותן הסולטן העות'מאני סולימאן. | tags=story
+La Ciudad Vieja tiene ocho puertas. | לעיר העתיקה יש שמונה שערים. | tags=num
+La Puerta Dorada está cerrada. | שער הרחמים סגור. | tags=story
+Por la Puerta de Jaffa entran los coches. | דרך שער יפו נכנסות מכוניות. | tags=road
+Podemos caminar por encima de la muralla. | אפשר ללכת על גבי החומה. | tags=site
+@explain
+Q: איך תגיד מי בנה את החומות? | Las construyó el sultán Solimán. | הסולטן סולימאן בנה אותן.
+Q: איך תגיד כמה שערים יש? | Tiene ocho puertas. | יש לה שמונה שערים.
+Q: איך תגיד ששער הרחמים סגור? | La Puerta Dorada está cerrada. | שער הרחמים סגור.
+Q: איך תציע ללכת על החומה? | Podemos caminar por la muralla. | אפשר ללכת על החומה.
+@simplify
+S: Según la tradición judía, el Mesías entrará en Jerusalén por la Puerta Dorada, que está cerrada desde hace siglos frente al Monte de los Olivos. | לפי המסורת היהודית, המשיח ייכנס לירושלים דרך שער הרחמים, שסגור כבר מאות שנים מול הר הזיתים. => El Mesías entrará por esa puerta. | המשיח ייכנס דרך השער הזה.
+S: Cada puerta tiene su nombre y su historia, y muchas tienen dos nombres diferentes, uno en hebreo y otro en árabe. | לכל שער יש שם והיסטוריה משלו, ולרבים מהם יש שני שמות שונים, אחד בעברית ואחד בערבית. => Cada puerta tiene su historia. | לכל שער ההיסטוריה שלו.

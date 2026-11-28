@@ -178,35 +178,8 @@ function exSpeak(x, fr, { allowSkip } = {}) {
         h('button', { class: 'btn', text: 'כמו המודל', onclick: () => finish(2) })));
     };
     if (ASR.status === 'ready') {
-      const status = h('div', { class: 'hint', text: 'לחץ על המיקרופון ואמור את הביטוי. הזיהוי נעשה במחשב שלך בלבד.' });
-      const mic = h('button', { class: 'btn mic', 'aria-label': 'דבר', text: '🎙️' });
-      let busy = false;
-      mic.addEventListener('click', async () => {
-        if (busy) { ASR.stop(); return; }
-        busy = true; TTS.stop(); mic.classList.add('live'); status.textContent = 'מקשיב… אמור את הביטוי';
-        out.replaceChildren();
-        try {
-          const heard = await ASR.listen();
-          mic.classList.remove('live'); busy = false;
-          if (!heard.length || !heard[0].trim()) { status.textContent = 'לא שמעתי כלום. נסה שוב, קרוב יותר למיקרופון.'; return; }
-          const sc = scoreSpeech(x.es, heard);
-          const kind = sc.score >= 0.85 ? 'ok' : sc.score >= 0.6 ? 'mid' : 'no';
-          const verdict = { ok: 'נשמע נכון! 👏', mid: 'דומה ומובן 👍 אפשר לדייק עוד קצת', no: 'עוד לא ברור. הקשב למודל ונסה שוב' }[kind];
-          const hints = speechHints(sc.words);
-          status.textContent = 'לחץ שוב כדי לנסות פעם נוספת.';
-          out.replaceChildren(h('div', { class: 'fb ' + kind },
-            h('strong', { text: verdict }),
-            h('div', { style: null }, ...sc.words.map(w => h('span', { class: 'wd ' + w.st, text: w.w }))),
-            h('div', { class: 'small muted' }, 'שמעתי: ', esSpan(sc.heard)),
-            ...hints.map(t => h('div', { class: 'small', text: '💡 ' + t })),
-            h('div', { class: 'small muted', text: 'זו הערכה אוטומטית בלבד, לא שיפוט סופי.' })),
-            h('button', { class: 'btn block big', text: 'המשך', onclick: () => finish(kind === 'ok' ? 2 : kind === 'mid' ? 1 : 0) }));
-        } catch (e) {
-          mic.classList.remove('live'); busy = false;
-          status.textContent = (e && e.message === 'not-allowed') ? micError({ name: 'NotAllowedError' }) : 'הזיהוי לא הצליח. נסה שוב או עבור להערכה עצמית.';
-        }
-      });
-      stage.append(mic, status, h('button', { class: 'btn ghost sm', text: 'בלי זיהוי אוטומטי: אעריך בעצמי', onclick: selfGrade }));
+      const pb = pronBox(x, r => { out.replaceChildren(h('button', { class: 'btn block big', text: 'המשך', onclick: () => finish(r.pct >= 85 ? 2 : r.pct >= 60 ? 1 : 0) })); });
+      stage.append(pb, h('button', { class: 'btn ghost sm', text: 'בלי זיהוי אוטומטי: אעריך בעצמי', onclick: selfGrade }));
     } else {
       selfGrade();
       const why = ASR.status === 'downloadable' ? 'כדי שהאפליקציה תשמע ותעריך, אפשר להוריד חבילת זיהוי דיבור מקומית (הגדרות > זיהוי דיבור).' : 'זיהוי דיבור מקומי לא זמין בדפדפן הזה. אפשר להקליט, להשוות ולהעריך בעצמך.';
@@ -214,6 +187,41 @@ function exSpeak(x, fr, { allowSkip } = {}) {
     }
     if (allowSkip) card.append(h('button', { class: 'btn ghost sm', text: 'דלג', onclick: () => finish(1) }));
   });
+}
+
+/* ===== pronunciation score: the app listens and gives a 0-100 score ===== */
+const pronStars = p => p >= 90 ? 5 : p >= 80 ? 4 : p >= 65 ? 3 : p >= 50 ? 2 : 1;
+function pronBox(x, onScore) {
+  const status = h('div', { class: 'hint center', text: PLATFORM.android ? 'לחץ על המיקרופון, ובחלון שנפתח אמור את הביטוי.' : 'לחץ על המיקרופון ואמור את הביטוי. האפליקציה תקשיב ותיתן ציון.' });
+  const mic = h('button', { class: 'btn mic', 'aria-label': 'דבר וקבל ציון', text: '🎙️' });
+  const res = h('div', { class: 'stack' });
+  let busy = false;
+  mic.addEventListener('click', async () => {
+    if (busy) { ASR.stop(); return; }
+    busy = true; TTS.stop(); mic.classList.add('live'); status.textContent = 'מקשיב… אמור את הביטוי'; res.replaceChildren();
+    try {
+      const heard = await ASR.listen();
+      mic.classList.remove('live'); busy = false;
+      if (!heard.length || !String(heard[0]).trim()) { status.textContent = 'לא שמעתי כלום. נסה שוב, קרוב יותר למיקרופון.'; return; }
+      const sc = scoreSpeech(x.es, heard), pct = Math.round(100 * sc.score), stars = pronStars(pct);
+      const kind = pct >= 85 ? 'ok' : pct >= 60 ? 'mid' : 'no';
+      const verdict = { ok: 'מצוין! נשמע נכון 👏', mid: 'טוב ומובן 👍 אפשר לדייק עוד קצת', no: 'עוד לא ברור. הקשב למודל ונסה שוב' }[kind];
+      if (x.id && S.srs[x.id]) { S.srs[x.id].p = Math.max(S.srs[x.id].p || 0, pct); save(); }
+      status.textContent = 'לחץ שוב על המיקרופון כדי לנסות לשפר את הציון.';
+      res.replaceChildren(h('div', { class: 'fb ' + kind + ' stack' },
+        h('div', { class: 'row' }, ring(pct, 'ציון הגייה'), h('div', { class: 'grow' }, h('b', { text: 'ציון הגייה: ' + pct }), h('div', { class: 'stars', 'aria-label': stars + ' כוכבים', text: '★'.repeat(stars) + '☆'.repeat(5 - stars) }), h('div', { text: verdict }))),
+        h('div', { class: 'small muted', text: 'ירוק = נשמע נכון · צהוב = קרוב · אדום = לא נשמע ברור' }),
+        h('div', { style: null }, ...sc.words.map(w => h('button', { class: 'wd ' + w.st, text: w.w, title: 'שמע את המילה', onclick: () => TTS.speak(w.w, { slow: true }) }))),
+        h('div', { class: 'small muted' }, 'מה ששמעתי: ', esSpan(sc.heard)),
+        ...speechHints(sc.words).map(t => h('div', { class: 'small', text: '💡 ' + t })),
+        h('div', { class: 'small muted', text: 'הציון מבוסס על כמה מהמילים זוהו נכון. הוא הערכה, לא שיפוט סופי.' })));
+      if (onScore) onScore({ pct, kind });
+    } catch (e) {
+      mic.classList.remove('live'); busy = false;
+      status.textContent = (e && e.message === 'not-allowed') ? micError({ name: 'NotAllowedError' }) : 'הזיהוי לא הצליח. נסה שוב.';
+    }
+  });
+  return h('div', { class: 'stack center' }, mic, status, res);
 }
 
 /* exercise lists */
@@ -244,8 +252,10 @@ function teachItems(items, { title }) {
       const body = runFrame({ title, frac: i / items.length });
       const recArea = h('div');
       const recBtn = h('button', { class: 'btn sec', text: '🎙️ הקלט והשווה', onclick: () => { if (rb) { rb.cleanup(); rb = null; recArea.replaceChildren(); recBtn.textContent = '🎙️ הקלט והשווה'; } else { rb = recorderBox(x.es); recArea.replaceChildren(rb); recBtn.textContent = 'הסתר הקלטה'; } } });
+      const scoreArea = h('div');
+      const scoreBtn = ASR.status === 'ready' ? h('button', { class: 'btn sec', text: '🎯 דבר וקבל ציון', onclick: () => { if (rb) { rb.cleanup(); rb = null; recArea.replaceChildren(); recBtn.textContent = '🎙️ הקלט והשווה'; } scoreArea.replaceChildren(pronBox(x)); scoreBtn.hidden = true; } }) : null;
       body.append(h('div', { class: 'small muted center', text: 'מילה ' + (i + 1) + ' מתוך ' + items.length + ' · האזן וחזור אחרי הקול' }), itemCard(x),
-        h('div', { class: 'card flat stack' }, centerRow(recBtn), recArea),
+        h('div', { class: 'card flat stack' }, centerRow(recBtn, scoreBtn), recArea, scoreArea),
         h('button', { class: 'btn block big', text: i < items.length - 1 ? 'הבנתי, הבא ←' : 'הבנתי, נעבור לתרגול ←', onclick: () => { if (rb) rb.cleanup(); i++; if (i < items.length) show(); else { RUN.reject = null; res(); } } }));
       setTimeout(() => TTS.speak(x.es), 350);
     };

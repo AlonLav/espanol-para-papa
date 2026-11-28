@@ -118,6 +118,9 @@ function mergeInto(local, inc) {
     m.profile = Object.assign({}, inc.profile);
     for (const k of ['pace', 'showTr']) m.settings[k] = inc.settings[k];
   }
+  /* a name or age entered on one device fills an empty one on the other */
+  if (!m.profile.name && inc.profile.name) m.profile.name = inc.profile.name;
+  if (m.profile.age == null && inc.profile.age != null) m.profile.age = inc.profile.age;
   if (inc.updated > local.updated) m.stats.recent = inc.stats.recent.slice();
   for (const id in inc.mine) if (!m.mine[id]) { m.mine[id] = inc.mine[id]; registerMine(id, inc.mine[id]); }
   /* same topic id, or the same title made separately on each device (e.g. 'התרגומים שלי'): join them */
@@ -183,8 +186,6 @@ function vSettings() {
   const nLocal = TTS.voices.filter(v => v.localService).length;
   mount(topbar('הגדרות', () => go('/home')), h('div', { class: 'stack' },
     h('div', { class: 'card' }, h('h3', { text: 'פרופיל' }), h('p', { class: 'small muted', text: 'הכול נשמר רק במחשב הזה. אין צורך בפרטים אישיים, ולא נבקש כאלה.' }), h('label', { class: 'lbl', text: 'שם' }), name, h('label', { class: 'lbl', text: 'גיל' }), age,
-      h('label', { class: 'lbl', text: 'תחומי עניין (מתאימים את הנושאים שמומלצים)' }),
-      h('div', { class: 'chips', id: 'ints' }, ...INTERESTS.map(i => h('button', { class: 'chip', 'aria-pressed': String(P.interests.includes(i.id)), text: i.icon + ' ' + i.label, onclick: e => { const on = !P.interests.includes(i.id); P.interests = on ? [...P.interests, i.id] : P.interests.filter(x => x !== i.id); e.currentTarget.setAttribute('aria-pressed', String(on)); save(); } }))),
       h('label', { class: 'lbl', text: 'זמן לימוד יומי מועדף' }), h('div', { class: 'chips', id: 'mins' }, ...[5, 10, 15, 20, 30].map(m => h('button', { class: 'chip', 'aria-pressed': String(P.dailyMin === m), text: m + ' דקות', onclick: () => { P.dailyMin = m; save(); vSettings(); } })))),
     h('div', { class: 'card' }, h('h3', { text: 'תצוגה' }), h('label', { class: 'lbl', text: 'ערכת צבעים' }), theme, h('label', { class: 'lbl', text: 'גודל כתב' }), font,
       toggleRow('להציג תעתיק בעברית', T.showTr, v => { T.showTr = v; save(); }, 'האותיות העבריות עם ההטעמה המודגשת. אפשר להסתיר כשמרגישים בטוחים.')),
@@ -200,7 +201,7 @@ function vSettings() {
       h('button', { class: 'btn sec', text: '💾 שמור גיבוי לקובץ', onclick: () => { exportData(); vSettings(); } }), fileIn, h('button', { class: 'btn sec', text: '📂 שחזר מקובץ גיבוי', onclick: () => fileIn.click() }),
       h('button', { class: 'btn danger', text: '🗑️ מחק את כל הנתונים', onclick: async () => { if (await confirmBox('למחוק את כל ההתקדמות והפרופיל? אי אפשר לבטל. כדאי לשמור גיבוי קודם.', 'מחק הכול', 'danger')) { try { localStorage.removeItem(KEY); } catch (e) { /* ignore */ } S = freshState(); applyTheme(); go('/welcome'); } } })),
     h('div', { class: 'card small muted stack' }, h('b', { text: 'פרטיות ואבטחה' }), h('div', { text: '• הכול נשמר במחשב שלך בלבד. אין שרת, אין חשבון ואין ענן.' }), h('div', { text: '• האפליקציה חסומה מלשלוח או לקבל מידע מהאינטרנט (מדיניות אבטחה בקובץ עצמו).' }), h('div', { text: '• הקלטות קול נשמרות רק בזיכרון ונמחקות כשעוזבים את המסך.' }), h('div', { text: 'גרסה ' + APP_VERSION + ' · תוכן ' + CONTENT_VERSION }))));
-  $('#ints').style.justifyContent = 'flex-start'; $('#mins').style.justifyContent = 'flex-start';
+  $('#mins').style.justifyContent = 'flex-start';
 }
 
 /* ----- onboarding ----- */
@@ -211,7 +212,6 @@ function vOnboard() {
     () => h('div', { class: 'stack' }, h('div', { class: 'hero stack' }, appLogo(84), h('h1', { text: '¡Hola! ברוך הבא' }), h('p', { text: 'ספרדית קלה וברורה לנהג ולמדריך. לומדים צעד אחר צעד: שומעים, חוזרים אחרי הקול, מתרגלים ומדברים.' })),
       h('div', { class: 'card stack' }, h('h3', { text: 'מה חשוב לדעת' }), h('div', { text: '🔒 הכול נשמר רק במחשב הזה. שום דבר לא נשלח לענן ואין חשבון.' }), h('div', { text: '🙈 לא נשאל טלפון, כתובת, חשבון בנק או כל פרט אישי רגיש.' }), h('div', { text: '🐢 בלי לחץ: אפשר לעצור בכל רגע, לחזור על מה שרוצים ולשנות הכול בהגדרות.' }))),
     () => h('div', { class: 'card stack' }, h('h2', { text: 'איך נקרא לך?' }), h('p', { class: 'muted', text: 'שם פרטי או כינוי בלבד. אפשר לדלג.' }), h('input', { class: 'field', id: 'ob-name', maxlength: '30', value: OB.name, 'aria-label': 'שם', placeholder: 'לדוגמה: דוד' }), h('label', { class: 'lbl', text: 'גיל (לא חובה)' }), h('input', { class: 'field', id: 'ob-age', type: 'number', min: '5', max: '110', value: OB.age, 'aria-label': 'גיל' })),
-    () => h('div', { class: 'card stack' }, h('h2', { text: 'מה מעניין אותך?' }), h('p', { class: 'muted', text: 'נתאים את הנושאים המומלצים. אפשר לשנות בכל עת.' }), h('div', { class: 'chips', id: 'ob-ints' }, ...INTERESTS.map(i => h('button', { class: 'chip', 'aria-pressed': String(OB.interests.includes(i.id)), text: i.icon + ' ' + i.label, onclick: e => { const on = !OB.interests.includes(i.id); OB.interests = on ? [...OB.interests, i.id] : OB.interests.filter(x => x !== i.id); e.currentTarget.setAttribute('aria-pressed', String(on)); } })))),
     () => h('div', { class: 'card stack' }, h('h2', { text: 'כמה זמן ביום נוח לך?' }), h('div', { class: 'chips', id: 'ob-mins' }, ...[5, 10, 15, 20, 30].map(m => h('button', { class: 'chip', 'aria-pressed': String(OB.dailyMin === m), text: m + ' דקות', onclick: () => { OB.dailyMin = m; vOnboard(); } }))),
       h('h2', { text: 'איפה אתה עם הספרדית?' }), h('div', { class: 'stack', id: 'ob-start' }, ...[['zero', 'מתחיל לגמרי, מאפס'], ['some', 'מכיר כמה מילים וביטויים'], ['more', 'מבין קצת ורוצה להתקדם מהר יותר']].map(([k, l]) => h('button', { class: 'opt', 'aria-pressed': String(OB.start === k), text: (OB.start === k ? '✓ ' : '') + l, onclick: () => { OB.start = k; vOnboard(); } }))), h('p', { class: 'small muted', text: 'אם מכיר כבר משהו, נעשה בוחן קצר כדי לדלג על מה שבטוח ידוע. האפליקציה תתאים את הקצב לפי איך שתתקדם.' }))
   ];
@@ -219,7 +219,7 @@ function vOnboard() {
   const next = h('button', { class: 'btn big block', text: last ? (OB.start === 'zero' ? 'מתחילים ללמוד' : 'לבוחן הקצר') : 'המשך', onclick: () => {
     if (OB.step === 1) { const n = ($('#ob-name').value || '').trim(), a = parseInt($('#ob-age').value, 10); if (looksPersonal(n) || /\d/.test(n)) { toast('בלי מספרים או פרטים אישיים, רק שם או כינוי.'); return; } OB.name = n.replace(/[<>&"]/g, ''); OB.age = Number.isFinite(a) && a >= 5 && a <= 110 ? String(a) : ''; }
     if (!last) { OB.step++; vOnboard(); return; }
-    Object.assign(S.profile, { name: OB.name, age: OB.age ? parseInt(OB.age, 10) : null, interests: OB.interests, dailyMin: OB.dailyMin, start: OB.start, onboarded: true }); save(true);
+    Object.assign(S.profile, { name: OB.name, age: OB.age ? parseInt(OB.age, 10) : null, interests: INTERESTS.map(i => i.id), dailyMin: OB.dailyMin, start: OB.start, onboarded: true }); save(true);
     if (OB.start === 'zero') go('/setup'); else placement();
   } });
   mount(h('div', { class: 'stack' }, h('div', { class: 'bar thin' }, (() => { const i = h('i'); i.style.width = (100 * (OB.step + 1) / steps.length) + '%'; return i; })()), steps[OB.step](), next, OB.step > 0 && h('button', { class: 'btn ghost block', text: 'חזרה', onclick: () => { OB.step--; vOnboard(); } })));

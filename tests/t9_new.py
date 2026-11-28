@@ -58,7 +58,7 @@ with sync_playwright() as p:
     check('long text split into chunks', pg.evaluate("() => window.__spoken.length") >= 2, pg.evaluate("() => window.__spoken"))
     # custom topic builder
     go(pg, '/mine'); s.shot('n09_mine')
-    pg.click('button:has-text("נושא חדש")'); pg.wait_for_timeout(250)
+    pg.click('button:has-text("נושא חדש מהחומר")'); pg.wait_for_timeout(250)
     pg.fill('input[aria-label="שם הנושא"]', 'שוק מחנה יהודה')
     pg.fill('input[aria-label="חיפוש ביטויים"]', 'שוק פירות מחיר'); pg.wait_for_timeout(300)
     nsug = pg.locator('.li .check').count()

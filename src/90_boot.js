@@ -1,5 +1,5 @@
 /* ===== router & boot ===== */
-const ROUTES = { home: vHome, lessons: vLessons, lesson: vLesson, practice: vPractice, topics: vTopics, topic: vTopic, driver: vDriver, dialogs: vDialogs, guide: vGuide, ask: vAsk, homework: vHomework, progress: vProgress, settings: vSettings, more: vMore, words: vWords, bank: vBank, mine: vMine, minet: vMineTopic, mineedit: vMineEdit, audio: vAudio, check: vCheck, setup: vSetup, translate: vTranslate, numbers: vNumbers, sync: vSync, welcome: () => { OB.step = 0; vOnboard(); } };
+const ROUTES = { home: vHome, lessons: vLessons, lesson: vLesson, practice: vPractice, topics: vTopics, topic: vTopic, driver: vDriver, dialogs: vDialogs, guide: vGuide, ask: vAsk, homework: vHomework, progress: vProgress, settings: vSettings, more: vMore, words: vWords, bank: vBank, mine: vMine, minet: vMineTopic, mineedit: vMineEdit, audio: vAudio, check: vCheck, setup: vSetup, translate: vTranslate, numbers: vNumbers, sync: vSync, aitopic: vAiTopic, welcome: () => { OB.step = 0; vOnboard(); } };
 const NAV = [['home', '🏠', 'בית'], ['lessons', '📚', 'שיעורים'], ['practice', '🎯', 'תרגול'], ['topics', '📍', 'נושאים'], ['more', '☰', 'עוד']];
 function drawNav(cur) {
   const nav = $('#nav'); nav.hidden = false;
@@ -26,4 +26,8 @@ window.addEventListener('unhandledrejection', e => { console.error('app rejectio
   /* probe for recorded audio only when the installer said it exists (avoids a harmless 'file not found' line otherwise) */
   if (/[?&]audio=1/.test(location.search) || S.settings.audioSeen) AUDIO.probe().then(ok => { if (ok !== S.settings.audioSeen) { S.settings.audioSeen = ok; save(); } if (ok && !RUN.reject && ['home', 'setup', 'check', 'settings'].includes((location.hash.split('/')[1] || 'home'))) route(); });
   route();
+  CLOUD.start();
+  /* hosted computer version: works offline too, and can be installed as a desktop app */
+  if (!PLATFORM.android && location.protocol === 'https:' && 'serviceWorker' in navigator && document.querySelector('link[rel=manifest]')) navigator.serviceWorker.register('sw.js').catch(() => { /* ignore */ });
 })();
+window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); window.__install = e; if ((location.hash.split('/')[1] || 'home') === 'home' && !RUN.reject) route(); });

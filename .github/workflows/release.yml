@@ -57,7 +57,7 @@ jobs:
           name: Español para Papá ${{ steps.ver.outputs.v }}
           body: |
             **להורדה:**
-            - 💻 מחשב (Windows): EspanolParaPapa-Windows.zip ← לחלץ ולהריץ INSTALL.cmd
+            - 💻 מחשב: https://alonlav.github.io/espanol-para-papa-web/ ← לפתוח בכרום וללחוץ "התקן" (או EspanolParaPapa-Windows.zip לגרסה בלי אינטרנט)
             - 📱 אנדרואיד: EspanolParaPapa-Android.apk ← לפתוח בטלפון ולאשר התקנה
       - name: Save build log to branch ci-log (readable without Actions access)
         if: always()

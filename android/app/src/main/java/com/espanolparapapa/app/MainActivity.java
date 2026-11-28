@@ -7,6 +7,7 @@ import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.net.Uri;
 import android.os.Bundle;
+import android.os.CancellationSignal;
 import android.os.Handler;
 import android.os.Looper;
 import android.speech.RecognizerIntent;
@@ -26,6 +27,19 @@ import android.webkit.WebView;
 import android.webkit.WebViewClient;
 
 import androidx.core.content.FileProvider;
+import androidx.credentials.ClearCredentialStateRequest;
+import androidx.credentials.Credential;
+import androidx.credentials.CredentialManager;
+import androidx.credentials.CredentialManagerCallback;
+import androidx.credentials.CustomCredential;
+import androidx.credentials.GetCredentialRequest;
+import androidx.credentials.GetCredentialResponse;
+import androidx.credentials.exceptions.ClearCredentialException;
+import androidx.credentials.exceptions.GetCredentialCancellationException;
+import androidx.credentials.exceptions.GetCredentialException;
+import androidx.credentials.exceptions.NoCredentialException;
+import com.google.android.libraries.identity.googleid.GetSignInWithGoogleOption;
+import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential;
 import androidx.webkit.WebViewAssetLoader;
 
 import com.google.mlkit.common.model.DownloadConditions;
@@ -333,6 +347,47 @@ public class MainActivity extends Activity implements TextToSpeech.OnInitListene
         @JavascriptInterface public void mtTranslate(String id, String text) { ui.post(() -> translate(id, text)); }
         @JavascriptInterface public void shareFile(String name, String content) { ui.post(() -> share(name, content)); }
         @JavascriptInterface public void openTtsSettings() { ui.post(MainActivity.this::openTtsSettings); }
+        @JavascriptInterface public String gsiAvailable() { return "yes"; }
+        @JavascriptInterface public void googleSignIn(String id, String clientId) { ui.post(() -> signIn(id, clientId)); }
+        @JavascriptInterface public void googleSignOut() { ui.post(MainActivity.this::signOut); }
+    }
+
+    // ---------- Google sign-in (Credential Manager). Returns only an ID token to the web app; no password ever passes here ----------
+    private void signIn(final String id, String clientId) {
+        try {
+            GetSignInWithGoogleOption opt = new GetSignInWithGoogleOption.Builder(clientId).build();
+            GetCredentialRequest req = new GetCredentialRequest.Builder().addCredentialOption(opt).build();
+            CredentialManager cm = CredentialManager.create(this);
+            cm.getCredentialAsync(this, req, new CancellationSignal(), androidx.core.content.ContextCompat.getMainExecutor(this), new CredentialManagerCallback<GetCredentialResponse, GetCredentialException>() {
+                @Override public void onResult(GetCredentialResponse r) {
+                    Credential c = r.getCredential();
+                    if (c instanceof CustomCredential && GoogleIdTokenCredential.TYPE_GOOGLE_ID_TOKEN_CREDENTIAL.equals(c.getType())) {
+                        try {
+                            GoogleIdTokenCredential g = GoogleIdTokenCredential.createFrom(c.getData());
+                            js("window.__ab&&window.__ab.gsi(" + q(id) + "," + q(g.getIdToken()) + ",'')");
+                            return;
+                        } catch (Exception e) { /* fall through */ }
+                    }
+                    js("window.__ab&&window.__ab.gsi(" + q(id) + ",'','type')");
+                }
+                @Override public void onError(GetCredentialException e) {
+                    String code = e instanceof GetCredentialCancellationException ? "cancel" : e instanceof NoCredentialException ? "noaccount" : "error";
+                    js("window.__ab&&window.__ab.gsi(" + q(id) + ",''," + q(code + ":" + e.getClass().getSimpleName() + ":" + String.valueOf(e.getMessage())) + ")");
+                }
+            });
+        } catch (Throwable t) {
+            js("window.__ab&&window.__ab.gsi(" + q(id) + ",''," + q("error:" + t.getClass().getSimpleName()) + ")");
+        }
+    }
+
+    private void signOut() {
+        try {
+            CredentialManager.create(this).clearCredentialStateAsync(new ClearCredentialStateRequest(), new CancellationSignal(), androidx.core.content.ContextCompat.getMainExecutor(this),
+                new CredentialManagerCallback<Void, ClearCredentialException>() {
+                    @Override public void onResult(Void v) { }
+                    @Override public void onError(ClearCredentialException e) { }
+                });
+        } catch (Throwable t) { /* ignore */ }
     }
 
     private static String q(String s) { return JSONObject.quote(s == null ? "" : s); }

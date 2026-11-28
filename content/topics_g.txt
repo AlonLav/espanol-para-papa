@@ -1,0 +1,393 @@
+# Topics t39-t54: more sites, many linked to the life of Jesus
+
+@topic id=t39 | title=קאסר אל-יהוד: אתר הטבילה | es=Qasr al-Yahud: el lugar del bautismo | icon=💧 | tags=christianity,history,nature | blurb=האתר על נהר הירדן ליד יריחו שבו לפי המסורת הוטבל ישו בידי יוחנן המטביל.
+@core
+el bautismo | הטבילה | tags=site
+bautizar | להטביל
+el río Jordán | נהר הירדן | ה-J בתחילת Jordán נהגית ח׳: "חוֹרְדָן" | tags=site
+Juan el Bautista | יוחנן המטביל | tags=story
+la orilla | הגדה, החוף של הנהר | tags=site
+el agua | המים | למרות ה-el, המילה agua בנקבה: "el agua fría" | tags=site
+la túnica blanca | הגלימה הלבנה | tags=site
+los peregrinos | עולי הרגל | tags=site
+@extra
+Según la tradición, aquí Juan bautizó a Jesús. | לפי המסורת, כאן יוחנן הטביל את ישו. | tags=story
+Este lugar está en el río Jordán, cerca de Jericó. | המקום הזה נמצא על נהר הירדן, ליד יריחו. | tags=site
+Al otro lado del río está Jordania. | בצד השני של הנהר נמצאת ירדן. | tags=site
+Muchos peregrinos entran al agua con una túnica blanca. | עולי רגל רבים נכנסים למים עם גלימה לבנה. | tags=site
+El agua no es muy profunda, pero tengan cuidado. | המים לא עמוקים במיוחד, אבל היזהרו. | tags=site,respect
+Aquí hay iglesias de varias comunidades cristianas. | כאן יש כנסיות של כמה עדות נוצריות. | tags=story
+Pueden llenar una botella con agua del Jordán. | אפשר למלא בקבוק במי הירדן. | tags=site
+@explain
+Q: איך תסביר במשפט אחד מה קרה כאן לפי המסורת? | Aquí Juan bautizó a Jesús. | כאן יוחנן הטביל את ישו.
+Q: איך תגיד איפה נמצא המקום? | Está en el río Jordán, cerca de Jericó. | הוא על נהר הירדן, ליד יריחו.
+Q: איך תגיד מה נמצא בצד השני של הנהר? | Al otro lado está Jordania. | בצד השני נמצאת ירדן.
+Q: איך תבקש מהם להיזהר במים? | Tengan cuidado en el agua. | היזהרו במים.
+@simplify
+S: Según la tradición cristiana, en este lugar del río Jordán Juan el Bautista bautizó a Jesús, y por eso llegan peregrinos de todo el mundo. | לפי המסורת הנוצרית, במקום הזה בנהר הירדן יוחנן המטביל הטביל את ישו, ולכן מגיעים עולי רגל מכל העולם. => Aquí bautizaron a Jesús. | כאן הוטבל ישו.
+S: Muchos visitantes se ponen una túnica blanca, bajan por las escaleras y entran al agua del río para renovar su bautismo. | מבקרים רבים לובשים גלימה לבנה, יורדים במדרגות ונכנסים למי הנהר כדי לחדש את טבילתם. => Muchos entran al agua del río. | רבים נכנסים למי הנהר.
+S: El río aquí es estrecho, y en la otra orilla, muy cerca, se puede ver el lado de Jordania con sus propias iglesias. | הנהר כאן צר, ובגדה השנייה, קרוב מאוד, אפשר לראות את הצד הירדני עם הכנסיות שלו. => Jordania está muy cerca. | ירדן קרובה מאוד.
+
+@topic id=t40 | title=ירדנית: טבילה בכנרת | es=Yardenit: bautismo junto al Mar de Galilea | icon=🌊 | tags=christianity,nature | blurb=אתר טבילה מודרני ופופולרי במקום שבו הירדן יוצא מהכנרת.
+@core
+Yardenit | ירדנית| tags=site
+el lugar de bautismo | אתר הטבילה | tags=site
+el vestuario | חדר ההלבשה | tags=site
+la toalla | המגבת | tags=site
+alquilar | לשכור | tags=site
+el certificado | התעודה | tags=site
+bajar al agua | לרדת למים | tags=site
+@extra
+Yardenit está donde el río Jordán sale del Mar de Galilea. | ירדנית נמצאת במקום שבו נהר הירדן יוצא מהכנרת.| tags=site
+Aquí pueden bautizarse en el río. | כאן אפשר להיטבל בנהר. | tags=site
+Pueden alquilar una túnica blanca y una toalla. | אפשר לשכור גלימה לבנה ומגבת. | tags=site,num
+Hay vestuarios y duchas. | יש חדרי הלבשה ומקלחות. | tags=site
+Si quieren, les dan un certificado de bautismo. | אם רוצים, נותנים תעודת טבילה. | tags=site
+El agua es fresca y muy limpia. | המים קרירים ונקיים מאוד. | tags=site
+@explain
+Q: איך תסביר איפה נמצאת ירדנית? | Está donde el Jordán sale del Mar de Galilea. | היא במקום שבו הירדן יוצא מהכנרת.
+Q: איך תגיד שאפשר לשכור גלימה? | Pueden alquilar una túnica blanca. | אפשר לשכור גלימה לבנה.
+Q: איך תגיד שיש מקלחות? | Hay vestuarios y duchas. | יש חדרי הלבשה ומקלחות.
+Q: איך תגיד שאפשר להיטבל כאן? | Aquí pueden bautizarse en el río. | כאן אפשר להיטבל בנהר.
+@simplify
+S: En Yardenit hay escaleras para bajar al río, vestuarios, duchas y una tienda donde se pueden comprar recuerdos y botellas para el agua. | בירדנית יש מדרגות לירידה לנהר, חדרי הלבשה, מקלחות וחנות שבה אפשר לקנות מזכרות ובקבוקים למים. => Es un lugar cómodo para bautizarse. | זה מקום נוח להיטבל בו.
+S: Muchos grupos cristianos de América Latina vienen aquí con su pastor o su sacerdote para hacer una pequeña ceremonia en el agua. | קבוצות נוצריות רבות מאמריקה הלטינית מגיעות לכאן עם הכומר שלהן כדי לערוך טקס קטן במים. => Muchos grupos hacen aquí una ceremonia. | קבוצות רבות עורכות כאן טקס.
+
+@topic id=t41 | title=כפר כנא: נס היין | es=Caná: el milagro del vino | icon=🍷 | tags=christianity | blurb=הכפר ליד נצרת שבו לפי הבשורה ישו הפך מים ליין בחתונה.
+@core
+la boda | החתונה | tags=story
+el milagro | הנס | tags=story
+convertir | להפוך | tags=story
+el vino | היין | tags=food
+la pareja | הזוג | tags=talk
+renovar los votos | לחדש את נדרי הנישואין | tags=site
+los novios | החתן והכלה | tags=talk
+@extra
+Según el Evangelio, aquí Jesús convirtió el agua en vino. | לפי הבשורה, כאן ישו הפך מים ליין. | tags=story
+Fue en una boda, y es su primer milagro. | זה היה בחתונה, וזה הנס הראשון שלו. | tags=story
+Caná está muy cerca de Nazaret. | כנא נמצאת קרוב מאוד לנצרת. | tags=site
+Muchas parejas vienen aquí para renovar sus votos. | זוגות רבים באים לכאן כדי לחדש את נדרי הנישואין. | tags=site
+En las tiendas venden vino de Caná. | בחנויות מוכרים יין של כנא. | tags=food
+¿Ustedes cuántos años llevan casados? | כמה שנים אתם נשואים? | tags=talk
+@explain
+Q: איך תסביר מה קרה בכנא לפי הבשורה? | Aquí Jesús convirtió el agua en vino. | כאן ישו הפך מים ליין.
+Q: איך תגיד שזה היה בחתונה? | Fue en una boda. | זה היה בחתונה.
+Q: איך תגיד שזוגות באים לחדש נדרים? | Muchas parejas vienen a renovar sus votos. | זוגות רבים באים לחדש את נדריהם.
+Q: איך תשאל זוג כמה זמן הם נשואים? | ¿Cuántos años llevan casados? | כמה שנים אתם נשואים?
+@simplify
+S: Según el Evangelio de Juan, Jesús estaba con su madre en una boda en Caná, se terminó el vino y él convirtió el agua en vino. | לפי הבשורה על פי יוחנן, ישו היה עם אמו בחתונה בכנא, היין נגמר והוא הפך מים ליין. => Jesús convirtió el agua en vino. | ישו הפך מים ליין.
+S: Hoy en Caná hay iglesias de los católicos y de los ortodoxos, y muchas parejas cristianas vienen para recordar su boda y pedir una bendición. | היום בכנא יש כנסיות של הקתולים ושל האורתודוקסים, וזוגות נוצרים רבים באים לזכור את חתונתם ולבקש ברכה. => Las parejas vienen a pedir una bendición. | זוגות באים לבקש ברכה.
+
+@topic id=t42 | title=הר תבור | es=El Monte Tabor | icon=⛰️ | tags=christianity,nature | blurb=ההר העגול בגליל שבו לפי המסורת התרחשה ההשתנות של ישו.
+@core
+el monte | ההר | tags=site
+la Transfiguración | ההשתנות (ההתגלות על ההר) | tags=story
+la basílica | הבזיליקה | tags=site
+la cima | הפסגה | tags=site
+la curva | העיקול | tags=road
+la vista | הנוף | tags=site
+redondo | עגול
+@extra
+Según la tradición, aquí ocurrió la Transfiguración de Jesús. | לפי המסורת, כאן התרחשה ההשתנות של ישו. | tags=story
+La basílica de la cima se terminó en 1924. | הבזיליקה בפסגה הושלמה ב-1924. | tags=story,num
+El camino tiene muchas curvas. | בדרך יש הרבה עיקולים. | tags=road
+Arriba vamos en un taxi pequeño. | למעלה נוסעים במונית קטנה. | tags=road
+Desde la cima se ve todo el valle. | מהפסגה רואים את כל העמק. | tags=site
+El monte es redondo y está solo en el valle. | ההר עגול ועומד לבד בעמק. | tags=site
+@explain
+Q: איך תסביר מה קרה על הר תבור לפי המסורת? | Aquí ocurrió la Transfiguración de Jesús. | כאן התרחשה ההשתנות של ישו.
+Q: איך תגיד שרואים את כל העמק? | Desde la cima se ve todo el valle. | מהפסגה רואים את כל העמק.
+Q: איך תזהיר שיש הרבה עיקולים? | El camino tiene muchas curvas. | בדרך יש הרבה עיקולים.
+Q: איך תתאר את צורת ההר? | El monte es redondo. | ההר עגול.
+@simplify
+S: Los autobuses grandes no pueden subir por el camino estrecho, por eso los visitantes suben a la cima en taxis pequeños que esperan abajo. | אוטובוסים גדולים לא יכולים לעלות בדרך הצרה, ולכן המבקרים עולים לפסגה במוניות קטנות שמחכות למטה. => Se sube en taxis pequeños. | עולים במוניות קטנות.
+S: Desde la cima del Monte Tabor se ve el valle de Jezreel, los montes de Galilea y, en un día claro, también el Monte Hermón en el norte. | מפסגת הר תבור רואים את עמק יזרעאל, את הרי הגליל, וביום בהיר גם את החרמון בצפון. => Desde arriba se ve muy lejos. | מלמעלה רואים רחוק מאוד.
+
+@topic id=t43 | title=מגדלה | es=Magdala | icon=🛶 | tags=christianity,archaeology,judaism | blurb=העיר של מרים המגדלית על חוף הכנרת, עם בית כנסת מימי בית שני.
+@core
+María Magdalena | מרים המגדלית | tags=story
+la sinagoga antigua | בית הכנסת העתיק | tags=site
+la piedra | האבן | tags=site
+la excavación | החפירה | tags=site
+el pueblo de pescadores | כפר הדייגים | tags=story
+la capilla | הקפלה | tags=site
+@extra
+Magdala es el pueblo de María Magdalena. | מגדלה היא העיר של מרים המגדלית. | tags=story
+Aquí encontraron una sinagoga del tiempo de Jesús. | כאן מצאו בית כנסת מתקופת ישו. | tags=site
+La encontraron en el año 2009. | מצאו אותו בשנת 2009. | tags=num
+Esta piedra tiene una menorá muy antigua. | על האבן הזאת יש מנורה עתיקה מאוד.| tags=site
+Era un pueblo de pescadores junto al lago. | זה היה כפר דייגים ליד האגם. | tags=story
+En la capilla hay una barca y una vista al lago. | בקפלה יש סירה ונוף לאגם. | tags=site
+@explain
+Q: איך תסביר מי באה ממגדלה? | Magdala es el pueblo de María Magdalena. | מגדלה היא העיר של מרים המגדלית.
+Q: איך תגיד מה מצאו כאן? | Encontraron una sinagoga del tiempo de Jesús. | מצאו בית כנסת מתקופת ישו.
+Q: איך תתאר מה הייתה מגדלה? | Era un pueblo de pescadores. | זה היה כפר דייגים.
+Q: איך תגיד מתי מצאו את בית הכנסת? | La encontraron en el año 2009. | מצאו אותו בשנת 2009.
+@simplify
+S: Los arqueólogos encontraron aquí una sinagoga del siglo primero, y es muy probable que Jesús enseñara en lugares como este en la Galilea. | הארכיאולוגים מצאו כאן בית כנסת מהמאה הראשונה, וסביר מאוד שישו לימד במקומות כמו זה בגליל. => Es una sinagoga del tiempo de Jesús. | זה בית כנסת מתקופת ישו.
+S: En la sinagoga encontraron una piedra decorada con una menorá, uno de los dibujos más antiguos de la menorá del Templo de Jerusalén. | בבית הכנסת מצאו אבן מעוטרת במנורה, אחד הציורים העתיקים ביותר של מנורת המקדש בירושלים. => Encontraron una piedra con una menorá. | מצאו אבן עם מנורה.
+
+@topic id=t44 | title=עין כרם | es=Ein Karem | icon=🌸 | tags=christianity,jerusalem | blurb=כפר ציורי בירושלים, לפי המסורת מקום הולדתו של יוחנן המטביל.
+@core
+Ein Karem | עין כרם| tags=site
+el pueblo | הכפר | tags=site
+el nacimiento | הלידה | tags=story
+la Visitación | הביקור (של מרים אצל אלישבע) | tags=story
+la fuente | המעיין | tags=site
+el callejón | הסמטה | tags=site
+la galería de arte | הגלריה | tags=site
+@extra
+Ein Karem es un pueblo bonito dentro de Jerusalén. | עין כרם הוא כפר יפה בתוך ירושלים.| tags=site
+Según la tradición, aquí nació Juan el Bautista. | לפי המסורת, כאן נולד יוחנן המטביל. | tags=story
+Aquí María visitó a su prima Isabel. | כאן מרים ביקרה את קרובתה אלישבע. | tags=story
+Las calles suben y bajan, lleven zapatos cómodos. | הרחובות עולים ויורדים, נעלו נעליים נוחות. | tags=site,respect
+Hay buenos cafés y galerías de arte. | יש בתי קפה טובים וגלריות. | tags=food
+La fuente de la Virgen está en el centro del pueblo. | מעיין הבתולה נמצא במרכז הכפר. | tags=site
+@explain
+Q: איך תסביר מי נולד בעין כרם לפי המסורת? | Aquí nació Juan el Bautista. | כאן נולד יוחנן המטביל.
+Q: איך תגיד שמרים ביקרה כאן? | Aquí María visitó a su prima Isabel. | כאן מרים ביקרה את אלישבע.
+Q: איך תמליץ על נעליים נוחות? | Lleven zapatos cómodos. | נעלו נעליים נוחות.
+Q: איך תגיד שיש כאן בתי קפה? | Hay buenos cafés y galerías. | יש בתי קפה וגלריות טובים.
+@simplify
+S: En Ein Karem hay dos iglesias importantes: una recuerda el nacimiento de Juan el Bautista y la otra la visita de María a Isabel. | בעין כרם יש שתי כנסיות חשובות: אחת מזכירה את לידת יוחנן המטביל והשנייה את ביקור מרים אצל אלישבע. => Hay dos iglesias importantes. | יש שתי כנסיות חשובות.
+S: Ein Karem era un pueblo árabe antes de 1948, y hoy es un barrio tranquilo de Jerusalén con casas de piedra, jardines, restaurantes y artistas. | עין כרם הייתה כפר ערבי לפני 1948, והיום היא שכונה שקטה בירושלים עם בתי אבן, גנים, מסעדות ואמנים. => Hoy es un barrio tranquilo y bonito. | היום זו שכונה שקטה ויפה.
+
+@topic id=t45 | title=קבר הגן | es=La Tumba del Jardín | icon=🌳 | tags=christianity,jerusalem | blurb=גן שקט ליד שער שכם, שנוצרים פרוטסטנטים רבים רואים בו את מקום הקבורה של ישו.
+@core
+el jardín | הגן | tags=site
+la tumba | הקבר | tags=site
+la tumba vacía | הקבר הריק | tags=story
+los protestantes | הפרוטסטנטים | tags=story
+la resurrección | התחייה | tags=story
+tranquilo | שקט, רגוע | tags=site
+@extra
+La Tumba del Jardín está cerca de la Puerta de Damasco. | קבר הגן נמצא ליד שער שכם. | tags=site
+Muchos protestantes rezan aquí. | פרוטסטנטים רבים מתפללים כאן. | tags=story
+Para ellos, aquí puede estar la tumba de Jesús. | בעיניהם, כאן אולי נמצא קברו של ישו. | tags=story
+Los católicos y los ortodoxos rezan en el Santo Sepulcro. | הקתולים והאורתודוקסים מתפללים בכנסיית הקבר. | tags=story
+Es un jardín muy tranquilo. | זה גן שקט מאוד. | tags=site
+La entrada es gratis. | הכניסה בחינם. | tags=num
+@explain
+Q: איך תסביר מי מתפלל בקבר הגן? | Muchos protestantes rezan aquí. | פרוטסטנטים רבים מתפללים כאן.
+Q: איך תגיד איפה המקום נמצא? | Está cerca de la Puerta de Damasco. | הוא ליד שער שכם.
+Q: איך תגיד שהכניסה בחינם? | La entrada es gratis. | הכניסה בחינם.
+Q: איך תתאר את האווירה? | Es un jardín muy tranquilo. | זה גן שקט מאוד.
+@simplify
+S: Hay dos lugares que recuerdan la tumba de Jesús: la Iglesia del Santo Sepulcro, muy antigua, y este jardín, que muchos protestantes prefieren. | יש שני מקומות שמזכירים את קבר ישו: כנסיית הקבר העתיקה מאוד, והגן הזה, שפרוטסטנטים רבים מעדיפים. => Hay dos lugares para la tumba. | יש שני מקומות לקבר.
+S: El jardín está cuidado por una organización protestante de Inglaterra, y allí los grupos pueden sentarse, cantar y rezar con tranquilidad. | הגן מטופל על ידי ארגון פרוטסטנטי מאנגליה, ושם קבוצות יכולות לשבת, לשיר ולהתפלל בשקט. => Los grupos rezan aquí con tranquilidad. | קבוצות מתפללות כאן בשקט.
+
+@topic id=t46 | title=אבו גוש ואמאוס | es=Abu Gosh y Emaús | icon=🥙 | tags=christianity,food,culture | blurb=כפר ערבי ליד ירושלים, מפורסם בחומוס, בכנסיות ובקשר למסורת אמאוס.
+@core
+Abu Gosh | אבו גוש| tags=site
+el hummus | החומוס | tags=food
+el pueblo árabe | הכפר הערבי | tags=site
+el monasterio | המנזר | tags=site
+Emaús | אמאוס | tags=story
+el concierto | הקונצרט | tags=talk
+@extra
+Abu Gosh es famoso por su hummus. | אבו גוש מפורסם בחומוס שלו.| tags=food
+Es un pueblo árabe muy cerca de Jerusalén. | זה כפר ערבי קרוב מאוד לירושלים. | tags=site
+Aquí hay un monasterio con una iglesia de los cruzados. | יש כאן מנזר עם כנסייה מימי הצלבנים. | tags=story
+Algunos cristianos creen que aquí estaba Emaús. | יש נוצרים שמאמינים שכאן הייתה אמאוס. | tags=story
+En Emaús, Jesús se apareció a dos discípulos. | באמאוס ישו נגלה לשני תלמידים. | tags=story
+En la iglesia hay conciertos de música. | בכנסייה יש קונצרטים של מוזיקה. | tags=talk
+¿Vamos a comer hummus? | נלך לאכול חומוס?| tags=food
+@explain
+Q: איך תגיד במה אבו גוש מפורסם? | Abu Gosh es famoso por su hummus. | אבו גוש מפורסם בחומוס.
+Q: איך תסביר מה קרה באמאוס? | Jesús se apareció a dos discípulos. | ישו נגלה לשני תלמידים.
+Q: איך תגיד שיש כנסייה צלבנית? | Hay una iglesia de los cruzados. | יש כנסייה צלבנית.
+Q: איך תציע ללכת לאכול חומוס? | ¿Vamos a comer hummus? | נלך לאכול חומוס?
+@simplify
+S: Hay varios lugares que dicen ser la antigua Emaús, y uno de ellos está aquí, en Abu Gosh, junto a una hermosa iglesia de los cruzados. | יש כמה מקומות שטוענים שהם אמאוס העתיקה, ואחד מהם נמצא כאן באבו גוש, ליד כנסייה צלבנית יפה. => Hay varios lugares de Emaús. | יש כמה מקומות של אמאוס.
+S: Los habitantes de Abu Gosh son árabes musulmanes y tienen una relación buena con sus vecinos judíos, y muchos israelíes vienen los sábados a comer. | תושבי אבו גוש הם ערבים מוסלמים ויש להם יחסים טובים עם שכניהם היהודים, וישראלים רבים באים בשבת לאכול. => Muchos israelíes vienen a comer aquí. | ישראלים רבים באים לאכול כאן.
+
+@topic id=t47 | title=מגידו (ארמגדון) | es=Meguido (Armagedón) | icon=🏺 | tags=archaeology,history,christianity | blurb=תל עתיק עם שכבות של ערים רבות, שממנו בא השם "ארמגדון".
+@core
+Meguido | מגידו| tags=site
+Armagedón | ארמגדון | tags=story
+el tel | התל| tags=site
+las capas | השכבות | tags=story
+el túnel del agua | מנהרת המים | tags=site
+la batalla | הקרב | tags=story
+@extra
+Meguido es una colina con muchas ciudades antiguas, una encima de otra. | מגידו היא גבעה עם הרבה ערים עתיקות, אחת על השנייה.| tags=story
+De este nombre viene la palabra Armagedón. | מהשם הזה באה המילה ארמגדון. | tags=story
+En el Apocalipsis, aquí será la última batalla. | בספר ההתגלות, כאן יהיה הקרב האחרון. | tags=story
+Es Patrimonio de la Humanidad de la UNESCO. | זה אתר מורשת עולמית של אונסק״ו. | tags=story
+Vamos a bajar por el túnel del agua. | נרד דרך מנהרת המים. | tags=site
+@explain
+Q: איך תסביר מה זה מגידו? | Es una colina con muchas ciudades antiguas. | זו גבעה עם הרבה ערים עתיקות.
+Q: איך תגיד מאיפה בא השם ארמגדון? | De este nombre viene Armagedón. | מהשם הזה בא ארמגדון.
+Q: איך תגיד שנרד במנהרה? | Vamos a bajar por el túnel. | נרד דרך המנהרה.
+Q: איך תגיד שזה אתר אונסק״ו? | Es Patrimonio de la Humanidad. | זה אתר מורשת עולמית.
+@simplify
+S: Meguido estaba en un camino muy importante entre Egipto y Mesopotamia, por eso muchos pueblos lucharon aquí y construyeron ciudades durante miles de años. | מגידו שכנה על דרך חשובה מאוד בין מצרים למסופוטמיה, ולכן עמים רבים נלחמו כאן ובנו ערים במשך אלפי שנים. => Era un lugar muy importante. | זה היה מקום חשוב מאוד.
+S: En el libro del Apocalipsis aparece el nombre Armagedón, que viene de Har Meguido, la colina de Meguido, como lugar de la gran batalla final. | בספר ההתגלות מופיע השם ארמגדון, שבא מהר מגידו, כמקום הקרב הגדול האחרון. => Armagedón viene del nombre Meguido. | ארמגדון בא מהשם מגידו.
+
+@topic id=t48 | title=הר הכרמל וסטלה מאריס | es=El Monte Carmelo y Stella Maris | icon=⛪ | tags=christianity,judaism,nature | blurb=הר הכרמל, אליהו הנביא והמנזר הכרמליתי בחיפה, עם קשר לתרזה הקדושה מאווילה שבספרד.
+@core
+el profeta Elías | אליהו הנביא | tags=story
+la cueva | המערה | tags=site
+los carmelitas | הכרמליתים (מסדר נזירים) | tags=story
+el faro | המגדלור | tags=site
+Santa Teresa de Ávila | תרזה הקדושה מאווילה | tags=story
+el teleférico | הרכבל | tags=site
+@extra
+En el Monte Carmelo vivió el profeta Elías. | על הר הכרמל חי אליהו הנביא. | tags=story
+La orden de los carmelitas nació aquí. | מסדר הכרמליתים נולד כאן. | tags=story
+Santa Teresa de Ávila fue una monja carmelita española. | תרזה הקדושה מאווילה הייתה נזירה כרמליתית ספרדייה. | tags=story,talk
+Debajo del monasterio está la cueva de Elías. | מתחת למנזר נמצאת מערת אליהו. | tags=site
+Desde aquí se ve toda la bahía de Haifa. | מכאן רואים את כל מפרץ חיפה.| tags=site
+El teleférico baja hasta la playa. | הרכבל יורד עד החוף. | tags=site
+@explain
+Q: איך תגיד מי חי על הכרמל? | Aquí vivió el profeta Elías. | כאן חי אליהו הנביא.
+Q: איך תסביר את הקשר לספרד? | Santa Teresa de Ávila fue carmelita española. | תרזה מאווילה הייתה כרמליתית ספרדייה.
+Q: איך תגיד מה יש מתחת למנזר? | Debajo está la cueva de Elías. | מתחת נמצאת מערת אליהו.
+Q: איך תגיד שהרכבל יורד לחוף? | El teleférico baja hasta la playa. | הרכבל יורד עד החוף.
+@simplify
+S: La orden de los carmelitas empezó en el Monte Carmelo, y siglos después Santa Teresa de Ávila la renovó en España, por eso muchos españoles se emocionan aquí. | מסדר הכרמליתים התחיל על הר הכרמל, ומאות שנים אחר כך תרזה הקדושה מאווילה חידשה אותו בספרד, ולכן ספרדים רבים מתרגשים כאן. => Los carmelitas nacieron en el Carmelo. | הכרמליתים נולדו בכרמל.
+S: Según la Biblia, en el Monte Carmelo el profeta Elías desafió a los profetas de Baal, y fuego del cielo cayó sobre su altar. | לפי התנ"ך, על הר הכרמל אליהו הנביא התעמת עם נביאי הבעל, ואש מהשמיים ירדה על המזבח שלו. => Aquí Elías desafió a los profetas. | כאן אליהו התעמת עם הנביאים.
+
+@topic id=t49 | title=הסירה מימי ישו (גינוסר) | es=La barca de Jesús en Ginosar | icon=⛵ | tags=christianity,archaeology,history | blurb=סירת דייגים בת כאלפיים שנה שנמצאה בכנרת ומוצגת בקיבוץ גינוסר.
+@core
+la barca | הסירה | tags=site
+el barro | הבוץ | tags=story
+la sequía | הבצורת | tags=story
+el kibutz | הקיבוץ| tags=site
+la madera | העץ (החומר) | tags=story
+los pescadores | הדייגים | tags=story
+@extra
+Esta barca tiene casi dos mil años. | הסירה הזאת בת כמעט אלפיים שנה. | tags=story,num
+La encontraron en 1986, durante una sequía. | מצאו אותה ב-1986, בזמן בצורת. | tags=story,num
+Estaba en el barro, junto al lago. | היא הייתה בבוץ, ליד האגם. | tags=story
+Es una barca de pescadores del tiempo de Jesús. | זו סירת דייגים מתקופת ישו. | tags=story
+No sabemos quién la usó. | אנחנו לא יודעים מי השתמש בה. | tags=story
+Después podemos navegar en una barca de madera. | אחר כך אפשר לשוט בסירת עץ. | tags=site
+@explain
+Q: איך תגיד בת כמה הסירה? | Tiene casi dos mil años. | היא בת כמעט אלפיים שנה.
+Q: איך תגיד מתי מצאו אותה? | La encontraron en 1986. | מצאו אותה ב-1986.
+Q: איך תסביר מה היא הייתה? | Es una barca de pescadores. | זו סירת דייגים.
+Q: איך תציע לשוט בסירה? | Podemos navegar en una barca. | אפשר לשוט בסירה.
+@simplify
+S: En 1986 el nivel del lago bajó mucho por la sequía, y dos hermanos de un kibutz vieron en el barro los restos de una barca muy antigua. | ב-1986 מפלס האגם ירד מאוד בגלל הבצורת, ושני אחים מקיבוץ ראו בבוץ שרידים של סירה עתיקה מאוד. => La encontraron cuando bajó el lago. | מצאו אותה כשהאגם ירד.
+S: Los expertos trabajaron muchos días para sacar la barca del barro sin romperla, y después la pusieron en un líquido especial durante varios años. | המומחים עבדו ימים רבים כדי להוציא את הסירה מהבוץ בלי לשבור אותה, ואחר כך שמו אותה בנוזל מיוחד במשך כמה שנים. => Sacarla del barro fue muy difícil. | להוציא אותה מהבוץ היה קשה מאוד.
+
+@topic id=t50 | title=מגדל דוד | es=La Torre de David | icon=🏯 | tags=jerusalem,history | blurb=המצודה ליד שער יפו, היום מוזיאון לתולדות ירושלים עם מופע לילה.
+@core
+la ciudadela | המצודה | tags=site
+la torre | המגדל | tags=site
+el museo | המוזיאון | tags=site
+el espectáculo de noche | מופע הלילה | tags=site
+el foso | החפיר | tags=site
+la muralla | החומה | tags=site
+@extra
+La Torre de David está junto a la Puerta de Jaffa. | מגדל דוד נמצא ליד שער יפו. | tags=site
+Hoy es un museo de la historia de Jerusalén. | היום זה מוזיאון לתולדות ירושלים. | tags=story
+El nombre es antiguo, pero el rey David no vivió aquí. | השם עתיק, אבל דוד המלך לא חי כאן. | tags=story
+Las piedras más antiguas son del tiempo de Herodes. | האבנים העתיקות ביותר הן מימי הורדוס. | tags=story
+De noche hay un espectáculo de luz en las paredes. | בלילה יש מופע אור על הקירות. | tags=site,time
+Desde la torre se ve toda la Ciudad Vieja. | מהמגדל רואים את כל העיר העתיקה. | tags=site
+@explain
+Q: איך תגיד איפה מגדל דוד? | Está junto a la Puerta de Jaffa. | הוא ליד שער יפו.
+Q: איך תסביר מה יש בו היום? | Hoy es un museo de la historia. | היום זה מוזיאון היסטוריה.
+Q: איך תגיד שדוד לא חי כאן? | El rey David no vivió aquí. | דוד המלך לא חי כאן.
+Q: איך תספר על מופע הלילה? | De noche hay un espectáculo de luz. | בלילה יש מופע אור.
+@simplify
+S: Aunque se llama Torre de David, la ciudadela fue construida y reconstruida por Herodes, los cruzados, los mamelucos y los otomanos. | אף שהיא נקראת מגדל דוד, המצודה נבנתה ונבנתה מחדש בידי הורדוס, הצלבנים, הממלוכים והעות'מאנים. => Muchos pueblos construyeron la ciudadela. | עמים רבים בנו את המצודה.
+S: En el museo de la Torre de David hay salas modernas con mapas, modelos y videos que cuentan tres mil años de historia de Jerusalén. | במוזיאון מגדל דוד יש אולמות מודרניים עם מפות, דגמים וסרטונים שמספרים שלושת אלפים שנות היסטוריה של ירושלים. => El museo cuenta la historia de Jerusalén. | המוזיאון מספר את תולדות ירושלים.
+
+@topic id=t51 | title=מנהרות הכותל | es=Los túneles del Muro Occidental | icon=🔦 | tags=jerusalem,judaism,archaeology | blurb=סיור מתחת לאדמה לאורך הכותל, עם האבנים הענקיות מימי בית שני.
+@core
+el túnel | המנהרה | tags=site
+bajo tierra | מתחת לאדמה | tags=site
+la piedra enorme | האבן הענקית | tags=site
+la reserva | ההזמנה מראש | tags=time
+estrecho | צר | tags=site
+el grupo | הקבוצה | tags=site
+@extra
+Los túneles siguen el Muro Occidental bajo tierra. | המנהרות הולכות לאורך הכותל מתחת לאדמה. | tags=site
+Hay que reservar la visita con anticipación. | צריך להזמין את הסיור מראש. | tags=time
+Aquí hay una piedra enorme de muchas toneladas. | יש כאן אבן ענקית במשקל טונות רבות. | tags=story
+Estas piedras son del tiempo del Segundo Templo. | האבנים האלה מתקופת בית המקדש השני. | tags=story
+El túnel es estrecho en algunas partes. | המנהרה צרה בחלקים מסוימים. | tags=site
+Vamos siempre con el grupo y el guía. | הולכים תמיד עם הקבוצה והמדריך. | tags=site,respect
+@explain
+Q: איך תסביר מה הן מנהרות הכותל? | Siguen el Muro Occidental bajo tierra. | הן הולכות לאורך הכותל מתחת לאדמה.
+Q: איך תגיד שצריך להזמין מראש? | Hay que reservar con anticipación. | צריך להזמין מראש.
+Q: איך תגיד שיש אבן ענקית? | Aquí hay una piedra enorme. | יש כאן אבן ענקית.
+Q: איך תזהיר שהמנהרה צרה? | El túnel es estrecho. | המנהרה צרה.
+@simplify
+S: Lo que vemos en la plaza es solo una parte pequeña del muro, y en los túneles se puede caminar a lo largo de casi todo el resto. | מה שרואים ברחבה הוא רק חלק קטן מהכותל, ובמנהרות אפשר ללכת לאורך כמעט כל השאר. => En la plaza se ve solo una parte. | ברחבה רואים רק חלק.
+S: Dentro de los túneles hay un lugar que está muy cerca del sitio del antiguo Templo, y allí muchas mujeres judías vienen a rezar. | בתוך המנהרות יש מקום שקרוב מאוד למקום בית המקדש העתיק, ולשם נשים יהודיות רבות באות להתפלל. => Hay un lugar especial para rezar. | יש מקום מיוחד לתפילה.
+
+@topic id=t52 | title=הכנסת והמנורה | es=La Knéset y la Menorá | icon=🏛️ | tags=modern,jerusalem | blurb=הפרלמנט הישראלי בירושלים ומנורת הכנסת שמול הבניין.
+@core
+la Knéset | הכנסת| tags=site
+el parlamento | הפרלמנט | tags=story
+los diputados | חברי הכנסת | tags=story
+la menorá | המנורה| tags=site
+el regalo | המתנה | tags=story
+la visita guiada | הסיור המודרך | tags=site
+@extra
+La Knéset es el parlamento de Israel. | הכנסת היא הפרלמנט של ישראל.| tags=story
+Tiene ciento veinte diputados. | יש בה מאה ועשרים חברים. | tags=num
+Enfrente está la gran menorá de bronce. | מולה עומדת המנורה הגדולה מברונזה.| tags=site
+Fue un regalo del Parlamento británico en 1956. | היא הייתה מתנה מהפרלמנט הבריטי ב-1956. | tags=story,num
+La menorá muestra escenas de la historia judía. | המנורה מראה סצנות מתולדות העם היהודי.| tags=story
+Hay visitas guiadas en varios idiomas. | יש סיורים מודרכים בכמה שפות. | tags=site
+@explain
+Q: איך תסביר מה זו הכנסת? | Es el parlamento de Israel. | זה הפרלמנט של ישראל.
+Q: איך תגיד כמה חברים יש בה? | Tiene ciento veinte diputados. | יש בה מאה ועשרים חברים.
+Q: איך תגיד מאיפה הגיעה המנורה? | Fue un regalo del Parlamento británico. | היא הייתה מתנה מהפרלמנט הבריטי.
+Q: איך תגיד שיש סיורים בכמה שפות? | Hay visitas en varios idiomas. | יש סיורים בכמה שפות.
+@simplify
+S: La gran menorá que está frente al parlamento tiene muchas escenas talladas que cuentan momentos importantes de la historia del pueblo judío. | למנורה הגדולה שמול הפרלמנט יש סצנות מגולפות רבות שמספרות רגעים חשובים בתולדות העם היהודי. => La menorá cuenta la historia judía. | המנורה מספרת את ההיסטוריה היהודית.
+S: Dentro de la Knéset hay obras de arte del pintor Marc Chagall, y los visitantes pueden ver la sala donde se reúnen los diputados. | בתוך הכנסת יש יצירות של הצייר מארק שאגאל, והמבקרים יכולים לראות את האולם שבו מתכנסים חברי הכנסת. => En la Knéset hay arte de Chagall. | בכנסת יש אמנות של שאגאל.
+
+@topic id=t53 | title=הר הרצל | es=El Monte Herzl | icon=🇮🇱 | tags=modern,history,jerusalem | blurb=בית הקברות הלאומי בירושלים, עם קבר הרצל ומנהיגי המדינה.
+@core
+el cementerio nacional | בית הקברות הלאומי | tags=site
+la tumba | הקבר | tags=site
+el fundador | המייסד | tags=story
+el sionismo | הציונות | tags=story
+los soldados caídos | החיילים שנפלו | tags=respect
+la ceremonia | הטקס | tags=story
+@extra
+Aquí está la tumba de Teodoro Herzl. | כאן נמצא קברו של בנימין זאב הרצל.| tags=site
+Herzl es el padre del sionismo moderno. | הרצל הוא אבי הציונות המודרנית.| tags=story
+Aquí también están enterrados líderes de Israel. | כאן קבורים גם מנהיגי ישראל. | tags=story
+Hay un cementerio de soldados caídos. | יש בית קברות של חיילים שנפלו. | tags=respect
+Por favor, hablen en voz baja. | בבקשה, דברו בשקט. | tags=respect
+Aquí empieza la ceremonia del Día de la Independencia. | כאן מתחיל טקס יום העצמאות. | tags=story
+@explain
+Q: איך תגיד של מי הקבר כאן? | Aquí está la tumba de Herzl. | כאן קברו של הרצל.
+Q: איך תסביר מי היה הרצל? | Es el padre del sionismo. | הוא אבי הציונות.
+Q: איך תבקש לדבר בשקט? | Por favor, hablen en voz baja. | בבקשה דברו בשקט.
+Q: איך תגיד שיש בית קברות צבאי? | Hay un cementerio de soldados. | יש בית קברות של חיילים.
+@simplify
+S: En el Monte Herzl están enterrados Herzl, varios primeros ministros y presidentes de Israel, y miles de soldados que murieron en las guerras del país. | בהר הרצל קבורים הרצל, כמה ראשי ממשלה ונשיאים של ישראל, ואלפי חיילים שנפלו במלחמות המדינה. => Es el cementerio nacional de Israel. | זה בית הקברות הלאומי של ישראל.
+S: Cada año, al terminar el Día del Recuerdo, se hace en el Monte Herzl la ceremonia oficial que abre el Día de la Independencia, con antorchas. | בכל שנה, בסיום יום הזיכרון, נערך בהר הרצל הטקס הרשמי שפותח את יום העצמאות, עם משואות. => Aquí empieza la fiesta de la Independencia. | כאן מתחיל חג העצמאות.
+
+@topic id=t54 | title=טחנת מונטיפיורי ומשכנות שאננים | es=El molino de Montefiore | icon=🌬️ | tags=jerusalem,history,modern | blurb=השכונה הראשונה מחוץ לחומות והטחנה המפורסמת מול העיר העתיקה.
+@core
+el molino de viento | טחנת הרוח | tags=site
+el barrio | השכונה | tags=site
+fuera de las murallas | מחוץ לחומות | tags=story
+el filántropo | הנדבן | tags=story
+la vista | הנוף | tags=site
+el paseo | הטיילת | tags=site
+@extra
+Este fue el primer barrio fuera de las murallas. | זו הייתה השכונה הראשונה מחוץ לחומות. | tags=story
+Se construyó alrededor de 1860. | היא נבנתה בסביבות 1860. | tags=story,num
+Moisés Montefiore fue un filántropo judío de Inglaterra. | משה מונטיפיורי היה נדבן יהודי מאנגליה. | tags=story
+El molino de viento es el símbolo del barrio. | טחנת הרוח היא הסמל של השכונה. | tags=site
+Desde aquí hay una vista preciosa de la Ciudad Vieja. | מכאן יש נוף נהדר של העיר העתיקה. | tags=site
+Es un buen lugar para una foto. | זה מקום טוב לתמונה. | tags=site
+@explain
+Q: איך תסביר מה מיוחד בשכונה? | Fue el primer barrio fuera de las murallas. | זו הייתה השכונה הראשונה מחוץ לחומות.
+Q: איך תגיד מי היה מונטיפיורי? | Fue un filántropo judío de Inglaterra. | הוא היה נדבן יהודי מאנגליה.
+Q: איך תגיד מה הסמל של השכונה? | El molino es el símbolo del barrio. | הטחנה היא סמל השכונה.
+Q: איך תגיד שזה מקום טוב לתמונה? | Es un buen lugar para una foto. | זה מקום טוב לתמונה.
+@simplify
+S: Antes de este barrio, casi todos vivían dentro de las murallas, y al principio la gente tenía miedo de dormir fuera de la ciudad por la noche. | לפני השכונה הזאת כמעט כולם גרו בתוך החומות, ובהתחלה אנשים פחדו לישון מחוץ לעיר בלילה. => Antes todos vivían dentro de las murallas. | פעם כולם גרו בתוך החומות.
+S: Moisés Montefiore construyó el molino para que los vecinos pudieran hacer harina y trabajar, pero el molino nunca funcionó muy bien. | משה מונטיפיורי בנה את הטחנה כדי שהשכנים יוכלו לטחון קמח ולעבוד, אבל הטחנה אף פעם לא עבדה טוב במיוחד. => El molino no funcionó muy bien. | הטחנה לא עבדה טוב במיוחד.

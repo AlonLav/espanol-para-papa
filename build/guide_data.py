@@ -14,6 +14,8 @@ INTERESTS = [
     {'id': 'modern', 'label': 'ישראל המודרנית', 'icon': '🏙️'},
     {'id': 'culture', 'label': 'תרבות ואנשים', 'icon': '🎭'},
     {'id': 'latin', 'label': 'אמריקה הלטינית', 'icon': '🌎'},
+    {'id': 'sport', 'label': 'כדורגל וספורט', 'icon': '⚽'},
+    {'id': 'practical', 'label': 'שיחה ועניינים מעשיים', 'icon': '💬'},
 ]
 
 GUIDE = {

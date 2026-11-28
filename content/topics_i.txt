@@ -1,0 +1,172 @@
+# Topics t70-t75: football, money, the life of Jesus, questions from Spanish visitors, small talk, talking about Spain
+
+@topic id=t70 | title=כדורגל ספרדי | es=El fútbol español | icon=⚽ | tags=sport,practical,culture | blurb=לדבר על כדורגל עם תיירים מספרד: הקבוצות, השחקנים, וזכייתה של ספרד במונדיאל 2026.
+@core
+el fútbol | הכדורגל | tags=talk
+el partido | המשחק | tags=talk
+el equipo | הקבוצה | tags=talk
+el gol | הגול, השער | tags=talk
+el jugador | השחקן | tags=talk
+la selección | הנבחרת | tags=talk
+ganar | לנצח | tags=talk
+el campeón | האלוף | tags=talk
+el Mundial | המונדיאל, גביע העולם | tags=talk
+@extra
+¿De qué equipo es usted? | איזו קבוצה אתה אוהד? | tags=talk
+¿Es usted del Real Madrid o del Barça? | אתה אוהד של ריאל מדריד או של ברסה? | tags=talk
+¡España es campeona del mundo! | ספרד אלופת העולם! | tags=talk
+España ganó el Mundial de 2026. | ספרד זכתה במונדיאל 2026. | tags=talk,num
+La final fue contra Argentina, uno a cero. | הגמר היה נגד ארגנטינה, אחת-אפס. | tags=talk,num
+Ferran Torres marcó el gol en la prórroga. | פראן טורס הבקיע את השער בהארכה. | tags=talk
+Es el segundo Mundial de España, después de 2010. | זה המונדיאל השני של ספרד, אחרי 2010. | tags=talk,num
+El Barça ganó la Liga en 2026. | ברסה זכתה בליגה ב-2026. | tags=talk
+¿Vio el partido anoche? | ראית את המשחק אתמול בלילה? | tags=talk
+@explain
+Q: איך תשאל לקוח איזו קבוצה הוא אוהד? | ¿De qué equipo es usted? | איזו קבוצה אתה אוהד?
+Q: איך תברך ספרדי על הזכייה במונדיאל? | ¡Felicidades, España es campeona del mundo! | מזל טוב, ספרד אלופת העולם!
+Q: איך תגיד נגד מי היה הגמר? | La final fue contra Argentina. | הגמר היה נגד ארגנטינה.
+Q: איך תשאל אם ראו את המשחק? | ¿Vio el partido anoche? | ראית את המשחק אתמול?
+@simplify
+S: En la final del Mundial de 2026, en Nueva York, España ganó a Argentina uno a cero con un gol de Ferran Torres en la prórroga. | בגמר מונדיאל 2026 בניו יורק ספרד ניצחה את ארגנטינה אחת-אפס עם שער של פראן טורס בהארכה. => España ganó la final del Mundial. | ספרד ניצחה בגמר המונדיאל.
+S: En España casi todo el mundo tiene un equipo favorito, y los partidos entre el Real Madrid y el Barcelona se llaman el Clásico. | בספרד כמעט לכל אחד יש קבוצה אהובה, והמשחקים בין ריאל מדריד לברצלונה נקראים "הקלאסיקו". => El Real Madrid contra el Barça es el Clásico. | ריאל נגד ברסה זה הקלאסיקו.
+S: Si un cliente de Argentina viene después de la final, mejor no hablar mucho del partido, porque para ellos fue un día triste. | אם לקוח מארגנטינה מגיע אחרי הגמר, עדיף לא לדבר הרבה על המשחק, כי בשבילם זה היה יום עצוב. => Con argentinos, cuidado con la final. | עם ארגנטינאים, זהירות עם הגמר.
+
+@topic id=t71 | title=כסף, מטבע חוץ והמרה | es=Dinero y cambio de moneda | icon=💱 | tags=practical,modern | blurb=שקלים, אירו ודולר, המרת כסף, תשלום בכרטיס, טיפים והחזר מע״מ לתיירים.
+@core
+el shékel | השקל | tags=num
+el euro | האירו | tags=num
+el dólar | הדולר | tags=num
+cambiar dinero | להמיר כסף | tags=num
+la casa de cambio | הצ׳יינג׳, משרד ההמרה | tags=num
+el cajero automático | הכספומט | tags=num
+la tarjeta de crédito | כרטיס האשראי | tags=num
+en efectivo | במזומן | tags=num
+la propina | הטיפ | tags=num,food
+@extra
+La moneda de Israel es el shékel. | המטבע של ישראל הוא השקל. | tags=num
+El cambio del euro se puede ver en el teléfono. | את שער האירו אפשר לראות בטלפון. | tags=num
+¿Quiere pagar con tarjeta o en efectivo? | רוצה לשלם בכרטיס או במזומן? | tags=num
+Casi todos los lugares aceptan tarjeta. | כמעט כל המקומות מקבלים כרטיס. | tags=num
+Algunas casas de cambio no cobran comisión. | יש צ׳יינג׳ים שלא גובים עמלה. | tags=num
+En el aeropuerto el cambio es más caro. | בשדה התעופה ההמרה יקרה יותר. | tags=num
+En el restaurante la propina es del diez al quince por ciento. | במסעדה הטיפ הוא בין עשרה לחמישה עשר אחוז. | tags=num,food
+Los turistas pueden recuperar el IVA en el aeropuerto. | תיירים יכולים לקבל החזר מע״מ בשדה התעופה. | tags=num
+@explain
+Q: איך תגיד מה המטבע בישראל? | La moneda de Israel es el shékel. | המטבע של ישראל הוא השקל.
+Q: איך תשאל איך הלקוח רוצה לשלם? | ¿Quiere pagar con tarjeta o en efectivo? | רוצה לשלם בכרטיס או במזומן?
+Q: איך תמליץ לא להמיר בשדה התעופה? | En el aeropuerto el cambio es más caro. | בשדה התעופה ההמרה יקרה יותר.
+Q: איך תסביר כמה טיפ נותנים? | La propina es del diez por ciento. | הטיפ הוא עשרה אחוז.
+@simplify
+S: El precio del shékel cambia todos los días, así que es mejor mirar el cambio del día en el teléfono antes de cambiar dinero. | שער השקל משתנה כל יום, אז עדיף לבדוק בטלפון את השער של היום לפני שממירים כסף. => El cambio cambia todos los días. | השער משתנה כל יום.
+S: Los turistas no pagan IVA en el hotel, y en algunas tiendas pueden pedir un formulario para recuperar el IVA al salir del país. | תיירים לא משלמים מע״מ במלון, ובחלק מהחנויות אפשר לבקש טופס לקבלת החזר מע״מ ביציאה מהארץ. => Los turistas pueden recuperar el IVA. | תיירים יכולים לקבל החזר מע״מ.
+
+@topic id=t72 | title=חיי ישו: סקירה למדריך | es=La vida de Jesús: un recorrido | icon=✝️ | tags=christianity,history | blurb=מסלול חייו של ישו לפי הבשורות, מבית לחם ועד ירושלים, וכל אתר במקומו.
+@core
+el nacimiento | הלידה | tags=story
+el bautismo | הטבילה | tags=story
+los discípulos | התלמידים | tags=story
+el milagro | הנס | tags=story
+la predicación | ההטפה | tags=story
+la crucifixión | הצליבה | tags=story
+la resurrección | התחייה | tags=story
+los Evangelios | הבשורות | tags=story
+@extra
+Según los Evangelios, Jesús nació en Belén. | לפי הבשורות, ישו נולד בבית לחם. | tags=story
+Creció en Nazaret, en la Galilea. | הוא גדל בנצרת, בגליל. | tags=story
+Juan lo bautizó en el río Jordán. | יוחנן הטביל אותו בנהר הירדן. | tags=story
+Su primer milagro fue en Caná. | הנס הראשון שלו היה בכנא. | tags=story
+Vivió y enseñó en Cafarnaúm, junto al lago. | הוא חי ולימד בכפר נחום, ליד האגם. | tags=story
+Al final llegó a Jerusalén para la Pascua. | בסוף הוא הגיע לירושלים לחג הפסח. | tags=story
+Los cristianos creen que resucitó al tercer día. | הנוצרים מאמינים שהוא קם לתחייה ביום השלישי. | tags=story,respect
+Hoy podemos visitar muchos de estos lugares. | היום אפשר לבקר ברבים מהמקומות האלה. | tags=site
+@explain
+Q: איך תגיד איפה ישו נולד לפי הבשורות? | Según los Evangelios, nació en Belén. | לפי הבשורות הוא נולד בבית לחם.
+Q: איך תגיד איפה הוא גדל? | Creció en Nazaret, en la Galilea. | הוא גדל בנצרת, בגליל.
+Q: איך תגיד איפה היה הנס הראשון? | Su primer milagro fue en Caná. | הנס הראשון שלו היה בכנא.
+Q: איך תגיד במה הנוצרים מאמינים? | Creen que resucitó al tercer día. | הם מאמינים שקם ביום השלישי.
+@simplify
+S: La vida de Jesús según los Evangelios va de Belén a Nazaret, después al río Jordán y a la Galilea, y termina en Jerusalén. | חייו של ישו לפי הבשורות עוברים מבית לחם לנצרת, אחר כך לנהר הירדן ולגליל, ומסתיימים בירושלים. => Su vida va de Belén a Jerusalén. | חייו עוברים מבית לחם לירושלים.
+S: Muchos peregrinos hacen el viaje en el mismo orden: empiezan en la Galilea, donde Jesús enseñó, y terminan en Jerusalén. | עולי רגל רבים עושים את המסע באותו סדר: מתחילים בגליל, שם ישו לימד, ומסיימים בירושלים. => Empiezan en la Galilea y terminan en Jerusalén. | מתחילים בגליל ומסיימים בירושלים.
+
+@topic id=t73 | title=שאלות של תיירים מספרד (2025-2026) | es=Preguntas de turistas españoles | icon=❓ | tags=practical,modern | blurb=מה תיירים מספרד שואלים היום: אישור כניסה ETA-IL, שבת, תחבורה, שקעים, מים וביטחון.
+@core
+el permiso de entrada | אישור הכניסה | tags=road
+el pasaporte | הדרכון | tags=road
+el enchufe | השקע | tags=hotel
+el adaptador | המתאם | tags=hotel
+el agua del grifo | מי הברז | tags=food
+el transporte público | התחבורה הציבורית | tags=road
+seguro | בטוח | tags=talk
+la aplicación | האפליקציה | tags=talk
+@extra
+Desde 2025 hay que pedir el permiso ETA-IL antes del viaje. | מאז 2025 צריך לבקש אישור ETA-IL לפני הנסיעה. | tags=road,num
+El permiso se pide por internet y vale dos años. | מבקשים את האישור באינטרנט והוא תקף לשנתיים. | tags=road
+En Shabat casi no hay autobuses ni trenes. | בשבת כמעט אין אוטובוסים ורכבות. | tags=road,time
+En Shabat los taxis sí funcionan. | בשבת המוניות כן עובדות. | tags=road,time
+El agua del grifo se puede beber. | אפשר לשתות את מי הברז. | tags=food
+Los enchufes son como en Europa, pero a veces hace falta un adaptador. | השקעים כמו באירופה, אבל לפעמים צריך מתאם. | tags=hotel
+Para el taxi pueden usar una aplicación. | למונית אפשר להשתמש באפליקציה. | tags=road
+Sí, Jerusalén es una ciudad segura para los turistas. | כן, ירושלים היא עיר בטוחה לתיירים. | tags=talk
+@explain
+Q: איך תסביר שצריך אישור כניסה? | Hay que pedir el permiso ETA-IL. | צריך לבקש את אישור ETA-IL.
+Q: איך תגיד שבשבת אין אוטובוסים? | En Shabat casi no hay autobuses. | בשבת כמעט אין אוטובוסים.
+Q: איך תגיד שאפשר לשתות מהברז? | El agua del grifo se puede beber. | אפשר לשתות את מי הברז.
+Q: איך תגיד שמוניות עובדות בשבת? | En Shabat los taxis funcionan. | בשבת המוניות עובדות.
+@simplify
+S: Desde el primero de enero de 2025, los turistas de España y de muchos otros países tienen que pedir por internet un permiso electrónico antes de viajar a Israel. | מאז הראשון בינואר 2025, תיירים מספרד ומארצות רבות אחרות צריכים לבקש באינטרנט אישור אלקטרוני לפני הנסיעה לישראל. => Hay que pedir un permiso antes del viaje. | צריך לבקש אישור לפני הנסיעה.
+S: Desde el viernes por la tarde hasta el sábado por la noche casi no hay transporte público, pero los taxis y algunos autobuses especiales sí funcionan. | מיום שישי אחר הצהריים ועד מוצאי שבת כמעט אין תחבורה ציבורית, אבל מוניות וכמה קווים מיוחדים כן עובדים. => En Shabat es mejor tomar un taxi. | בשבת עדיף לקחת מונית.
+
+@topic id=t74 | title=שיחת חולין ושוברי קרח | es=Charla y temas para romper el hielo | icon=💬 | tags=practical,culture | blurb=משפטים קלים להתחלת שיחה עם לקוחות: מאיפה הם, משפחה, אוכל, מזג אוויר וטיולים.
+@core
+romper el hielo | לשבור את הקרח | tags=talk
+la charla | השיחה הקלילה | tags=talk
+¿De dónde son? | מאיפה אתם? | tags=talk,greet
+la primera vez | הפעם הראשונה | tags=talk
+el clima | מזג האוויר | tags=talk
+¿Qué tal el viaje? | איך הייתה הנסיעה? | tags=talk,greet
+¡Qué bien! | איזה יופי! | tags=talk
+¿En serio? | באמת? | tags=talk
+@extra
+¿Es la primera vez que vienen a Israel? | זו הפעם הראשונה שאתם באים לישראל? | tags=talk
+¿Qué es lo que más les gustó hasta ahora? | מה הכי אהבתם עד עכשיו? | tags=talk
+¿Ya probaron el hummus? | כבר טעמתם חומוס? | tags=talk,food
+¿Viajan en familia o con amigos? | אתם מטיילים עם המשפחה או עם חברים? | tags=talk
+Me encanta España, la gente es muy simpática. | אני אוהב מאוד את ספרד, האנשים נחמדים מאוד. | tags=talk
+Hoy hace un día precioso. | היום יום נהדר. | tags=talk
+¿A qué se dedica usted? | במה אתה עוסק? | tags=talk
+Mi trabajo es mostrar mi país, y me encanta. | העבודה שלי היא להראות את הארץ שלי, ואני אוהב אותה. | tags=talk
+@explain
+Q: איך תשאל אם זו הפעם הראשונה שלהם בארץ? | ¿Es la primera vez que vienen a Israel? | זו הפעם הראשונה שלכם בישראל?
+Q: איך תשאל מה הם הכי אהבו? | ¿Qué es lo que más les gustó? | מה הכי אהבתם?
+Q: איך תשאל במה הלקוח עוסק? | ¿A qué se dedica usted? | במה אתה עוסק?
+Q: איך תגיד שאתה אוהב את העבודה שלך? | Mi trabajo es mostrar mi país. | העבודה שלי היא להראות את הארץ שלי.
+@simplify
+S: Una buena forma de empezar una conversación es preguntar de qué ciudad son y contar algo que uno sabe de esa ciudad. | דרך טובה להתחיל שיחה היא לשאול מאיזו עיר הם ולספר משהו שאתה יודע על העיר הזאת. => Pregunte de qué ciudad son. | שאל מאיזו עיר הם.
+S: Con los turistas es mejor hablar de comida, de fútbol, de viajes y de la familia, y no empezar con temas de política o de religión. | עם תיירים עדיף לדבר על אוכל, כדורגל, טיולים ומשפחה, ולא להתחיל בנושאים של פוליטיקה או דת. => Mejor hablar de temas ligeros. | עדיף לדבר על נושאים קלילים.
+
+@topic id=t75 | title=לדבר על ספרד | es=Hablar de España | icon=🇪🇸 | tags=practical,culture,sephardic | blurb=ערים, אזורים ומאכלים של ספרד, כדי להראות עניין אמיתי בארץ של הלקוח.
+@core
+Madrid | מדריד | tags=talk
+Barcelona | ברצלונה | tags=talk
+Sevilla | סביליה | tags=talk
+Valencia | ולנסיה | tags=talk
+Andalucía | אנדלוסיה | tags=talk
+la paella | הפאייה | tags=food
+el jamón | הנקניק המיובש (חמון) | tags=food
+la siesta | המנוחה של הצהריים | tags=talk
+@extra
+¿De qué parte de España son? | מאיזה חלק של ספרד אתם? | tags=talk
+Madrid es la capital de España. | מדריד היא בירת ספרד. | tags=talk
+Me gustaría conocer Sevilla y Granada. | הייתי רוצה להכיר את סביליה וגרנדה. | tags=talk
+En Toledo vivían muchos judíos antes de 1492. | בטולדו חיו יהודים רבים לפני 1492. | tags=story,num
+La paella es de Valencia. | הפאייה היא מוולנסיה. | tags=food
+En España se cena muy tarde, ¿verdad? | בספרד אוכלים ארוחת ערב מאוד מאוחר, נכון? | tags=talk,food
+En Israel hay muchos sefardíes con raíces en España. | בישראל יש ספרדים רבים עם שורשים בספרד. | tags=story
+@explain
+Q: איך תשאל מאיזה אזור בספרד הם? | ¿De qué parte de España son? | מאיזה חלק בספרד אתם?
+Q: איך תגיד שתרצה להכיר את סביליה? | Me gustaría conocer Sevilla. | הייתי רוצה להכיר את סביליה.
+Q: איך תגיד מאיפה הפאייה? | La paella es de Valencia. | הפאייה מוולנסיה.
+Q: איך תספר על היהודים בטולדו? | En Toledo vivían muchos judíos. | בטולדו חיו יהודים רבים.
+@simplify
+S: España tiene muchas regiones con su propia cultura, y en algunas, como Cataluña, Galicia y el País Vasco, también se habla otra lengua además del español. | בספרד יש אזורים רבים עם תרבות משלהם, ובחלק מהם, כמו קטלוניה, גליסיה וחבל הבסקים, מדברים גם שפה נוספת מלבד ספרדית. => En España se hablan varias lenguas. | בספרד מדברים כמה שפות.
+S: Muchos españoles se emocionan al saber que en Jerusalén todavía hay familias que hablan ladino, el español antiguo de los judíos sefardíes. | ספרדים רבים מתרגשים לשמוע שבירושלים עדיין יש משפחות שמדברות לדינו, הספרדית העתיקה של היהודים הספרדים. => Aquí todavía se habla ladino. | כאן עדיין מדברים לדינו.

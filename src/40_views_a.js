@@ -36,7 +36,9 @@ function vHome() {
   const rec = recommendedTopics().slice(0, 1)[0];
   const cards = [hero];
   if (!setupDone()) cards.push(h('div', { class: 'card warm row sb' }, h('div', { class: 'grow' }, h('b', { text: '🔧 הכנה ראשונה של המחשב' }), h('div', { class: 'small', text: S.settings.setupSeen ? 'עוד לא הכול מוכן להקראה ברורה ולבדיקת הגייה.' : '5–10 דקות, פעם אחת: קול ספרדי ברור, מיקרופון וזיהוי דיבור.' })), h('button', { class: 'btn warm', text: 'להכנה', onclick: () => go('/setup') })));
-  if (S.lastSync && Date.now() - S.lastSync > 3 * DAY) cards.push(h('div', { class: 'card tint row sb' }, h('div', { class: 'grow small', text: '🔄 עברו ' + Math.floor((Date.now() - S.lastSync) / DAY) + ' ימים מהסנכרון האחרון עם ה' + (PLATFORM.android ? 'מחשב' : 'טלפון') + '.' }), h('button', { class: 'btn sm', text: 'לסנכרון', onclick: () => go('/sync') })));
+  if (window.__install) cards.push(h('div', { class: 'card tint row sb' }, h('div', { class: 'grow' }, h('b', { text: '🖥️ כפתור על שולחן העבודה' }), h('div', { class: 'small', text: 'התקן את האפליקציה במחשב, ותפתח אותה בלחיצה אחת כמו כל תוכנה.' })), h('button', { class: 'btn', text: 'התקן', onclick: async () => { const p = window.__install; window.__install = null; try { p.prompt(); await p.userChoice; } catch (e) { /* ignore */ } vHome(); } })));
+  if (!CLOUD.status().on && CLOUD.canSignIn() && !S.settings.cloudAsked) cards.push(h('div', { class: 'card warm row sb' }, h('div', { class: 'grow' }, h('b', { text: '☁️ סנכרון אוטומטי' }), h('div', { class: 'small', text: 'התחבר פעם אחת עם גוגל, וההתקדמות תעבור לבד בין הטלפון למחשב.' })), h('button', { class: 'btn warm', text: 'להתחברות', onclick: () => go('/sync') }), h('button', { class: 'btn ghost sm', text: 'לא עכשיו', onclick: () => { S.settings.cloudAsked = true; save(); vHome(); } })));
+  if (!CLOUD.status().on && S.lastSync && Date.now() - S.lastSync > 3 * DAY) cards.push(h('div', { class: 'card tint row sb' }, h('div', { class: 'grow small', text: '🔄 עברו ' + Math.floor((Date.now() - S.lastSync) / DAY) + ' ימים מהסנכרון האחרון עם ה' + (PLATFORM.android ? 'מחשב' : 'טלפון') + '.' }), h('button', { class: 'btn sm', text: 'לסנכרון', onclick: () => go('/sync') })));
   cards.push(pathCard(), goalCard());
   const learnedN = learnedIds().length;
   cards.push(h('div', { class: 'grid g3' },
@@ -175,8 +177,8 @@ function vTopics() {
       ...INTERESTS.map(i => h('button', { class: 'chip', 'aria-pressed': String(topicFilter === i.id), text: i.icon + ' ' + i.label, onclick: () => { topicFilter = i.id; vTopics(); } }))),
     h('div', { class: 'grid g2' }, ...list.map(t => {
       const d = topicDepth(t);
-      return h('button', { class: 'tile' + (rec.has(t.id) && !topicFilter ? ' rec' : ''), onclick: () => go('/topic/' + t.id) },
-        h('div', { class: 'row sb' }, h('div', { class: 'ic', text: t.icon }), rec.has(t.id) && h('span', { class: 'tag warm', text: 'מומלץ בשבילך' })),
+      return h('button', { class: 'tile', onclick: () => go('/topic/' + t.id) },
+        h('div', { class: 'row sb' }, h('div', { class: 'ic', text: t.icon }), t.id >= 't39' && !tp(t.id).core && h('span', { class: 'tag warm', text: 'חדש' })),
         h('b', { text: t.title }), h('div', { class: 'small muted' }, esSpan(t.es)), h('div', { class: 'sub', text: t.blurb }), bar(d, true));
     }))));
   const cs = $('.chips'); if (cs) cs.style.justifyContent = 'flex-start';

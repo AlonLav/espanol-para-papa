@@ -89,9 +89,9 @@ const TR = (() => {
     if (onsetUnits.length) {
       for (const u of onsetUnits.slice(0, -1)) onset += u.h[0] + u.h[1] + SHVA + u.h[2];
       carrier = onsetUnits[onsetUnits.length - 1].h;
-      if (glides.length) { onset += carrier[0] + carrier[1] + SHVA + carrier[2]; carrier = null; }
-    }
-    if (glides.length) carrier = ['', glides[0].v === 'i' ? 'י' : 'ו', ''];
+      if (glides.length) { onset += glides[0].v === 'u' ? carrier[0] + carrier[1] + carrier[2] + SHURUK : carrier[0] + carrier[1] + SHVA + carrier[2]; carrier = null; }
+    } else if (glides.length && glides[0].v === 'u') onset += 'א' + SHURUK;
+    if (glides.length) carrier = ['', glides[0].v === 'i' ? 'י' : 'א', ''];
     if (carrier == null && nucleus && !glides.length) carrier = ['', 'א', ''];
     let body = '';
     if (nucleus) {
@@ -112,7 +112,7 @@ const TR = (() => {
       else if (u.s === 'ch') coda += 'צ' + GERESH;
       else coda += (u.s !== 'r' || !u.h[0]) ? u.h[0] + u.h[1] + u.h[2] : u.h[0] + u.h[1];
     }
-    return onset + body + coda;
+    return (onset + body + coda).split(SHURUK + 'א' + HIRIQ + 'י').join(SHURUK + 'י');
   }
   const FINALS = { 'נ': 'ן', 'מ': 'ם', 'כ': 'ך', 'פ': 'ף', 'צ': 'ץ' };
   function finalForm(s) {
@@ -124,7 +124,12 @@ const TR = (() => {
   }
   function wordInfo(word) {
     const w = clean(word), syls = syllabify(tokenize(w)), st = stressIndex(w, syls);
-    const hs = syls.map(render); if (hs.length) hs[hs.length - 1] = finalForm(hs[hs.length - 1]);
+    const hs = syls.map(render);
+    if (hs.length) {
+      hs[hs.length - 1] = finalForm(hs[hs.length - 1]);
+      const last = syls[syls.length - 1], nuc = last.nuc.find(([r]) => r === 'nuc');
+      if (nuc && 'ae'.includes(nuc[1].v) && !last.nuc.some(([r]) => r === 'off') && !last.coda.some(u => u.h != null)) hs[hs.length - 1] += 'ה';
+    }
     return { s: hs, st };
   }
   const LEX = {};

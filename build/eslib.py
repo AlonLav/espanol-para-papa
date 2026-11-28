@@ -233,13 +233,20 @@ def _render_syllable(syl, is_first_in_word):
         last = onset_units[-1]
         carrier = last['h']   # (pre, base, post)
         if glides_on:
-            # consonant before glide gets shva
-            onset_str += carrier[0] + carrier[1] + SHVA + carrier[2]
+            g0 = glides_on[0]
+            if g0['v'] == 'u':
+                # u-glide reads clearer for Hebrew readers as "וּא": bueno -> בּוּאֶנוֹ, agua -> אַגוּאַה
+                onset_str += carrier[0] + carrier[1] + carrier[2] + SHURUK
+            else:
+                # consonant before an i-glide gets shva: bien -> בְּיֶן
+                onset_str += carrier[0] + carrier[1] + SHVA + carrier[2]
             carrier = None
+    elif glides_on and glides_on[0]['v'] == 'u':
+        onset_str += 'א' + SHURUK
     # glide as carrier
     if glides_on:
         g = glides_on[0]
-        carrier = ('', 'י' if g['v'] == 'i' else 'ו', '')
+        carrier = ('', 'י' if g['v'] == 'i' else 'א', '')
     if carrier is None and nucleus is not None and not glides_on:
         carrier = ('', 'א', '')
     # now attach nucleus vowel to carrier
@@ -281,7 +288,8 @@ def _render_syllable(syl, is_first_in_word):
             coda_str += 'צ' + GERESH
         else:
             coda_str += pre + base + post if u['s'] not in ('r',) or not pre else pre + base
-    return onset_str + body + coda_str
+    out = onset_str + body + coda_str
+    return out.replace(SHURUK + 'א' + HIRIQ + 'י', SHURUK + 'י')   # u+i diphthong: muy -> מוּי, cuidado -> קוּי…
 
 
 def word_info(word, override=None):
@@ -293,6 +301,10 @@ def word_info(word, override=None):
     hs = [_render_syllable(s, k == 0) for k, s in enumerate(syls)]
     if hs:
         hs[-1] = _final_forms(hs[-1])
+        last = syls[-1]
+        nuc = [v for r, v in last['nuc'] if r == 'nuc']
+        if nuc and nuc[0]['v'] in 'ae' and not [v for r, v in last['nuc'] if r == 'off'] and not [u for u in last['coda'] if u.get('h') is not None]:
+            hs[-1] += 'ה'   # final a/e: add a silent ה so the vowel is visible (hola -> אוֹלַה, noche -> נוֹצֶ'ה)
     return {'s': hs, 'st': st, 'n': len(syls), 'es_syl': [_orth_of(s) for s in syls]}
 
 
@@ -333,6 +345,17 @@ LEX_RAW = {
     'qumrán': 'קוּם·ˈרַן', 'bauhaus': 'ˈבַּאוּ·חַאוּס', 'eliyahu': 'אֶ·לִי·ˈיָ·הוּ', 'hanavi': 'הַ·נָ·ˈבִיא',
     'istambuli': 'אִיס·טַם·בּוּ·ˈלִי', 'halevi': 'הַ·לֵ·ˈוִי', 'yehuda': 'יְ·הוּ·ˈדָה', 'yosef': 'יוֹ·ˈסֵף',
     'getsemaní': 'גֶת·סֶ·מַ·ˈנִי', 'mahané': 'מַ·חֲ·ˈנֶה', 'yehudá': 'יְ·הוּ·ˈדָה', 'shuk': 'שׁוּק', 'aqsa': 'ˈאַק·סַ', 'vashem': 'וָ·ˈשֵׁם',
+    'yardenit': 'יַרְ·דֶה·ˈנִית', 'abu': 'ˈאַ·בּוּ', 'gosh': 'גוֹשׁ', 'knéset': 'ˈקְנֶ·סֶת', 'herzl': 'ˈהֶרְ·צְל', 'haifa': 'ˈחַי·פָה',
+    'kibutz': 'קִי·ˈבּוּץ', 'tel': 'טֶל', 'ein': 'עֵין', 'karem': 'ˈכֶּ·רֶם', 'qasr': 'קַסְר', 'yahud': 'יַ·ˈהוּד',
+    'hanikrá': 'הַ·נִיקְ·ˈרָה', 'mitzpé': 'מִצְ·ˈפֶּה', 'ramón': 'רָ·ˈמוֹן', 'timna': 'תִּמְ·ˈנָע', 'shean': 'שְׁ·ˈאָן', 'beit': 'בֵּית',
+    'guvrín': 'גּוּבְ·ˈרִין', 'maresha': 'מָ·רֵ·ˈשָׁה', 'yaakov': 'יַ·עֲ·ˈקֹב', 'hula': 'ˈחוּ·לָה', 'nahalat': 'נַ·חֲ·ˈלַת',
+    'binyamín': 'בִּנְ·יָ·ˈמִין', 'shearim': 'שְׁ·עָ·ˈרִים', 'ginosar': 'גִּי·נוֹ·ˈסָר', 'nimrod': 'נִים·ˈרוֹד', 'yafo': 'יָ·ˈפוֹ',
+    'eta': 'ˈאֶ·טָה', 'il': 'אִיל', 'wolt': 'ווֹלְט', 'gett': 'גֶט', 'moovit': 'ˈמוּ·בִית', 'rav': 'רַב', 'kav': 'קַו', 'waze': 'ווֵייז',
+    'chagall': 'שָׁ·ˈגָאל', 'marc': 'מַרְק', 'har': 'הַר', 'baal': 'ˈבַּ·עַל',
+    'rothschild': 'ˈרוֹטְ·שִׁילְד', 'mishná': 'מִשְׁ·ˈנָה', 'majtesh': 'מַ·ˈחְטֵשׁ', 'eilat': 'אֵי·ˈלַת', 'gurión': 'גּוּר·ˈיוֹן',
+    'kilómetros': 'קִי·ˈלוֹ·מֶה·טְרוֹס', 'kilómetro': 'קִי·ˈלוֹ·מֶה·טְרוֹ', 'banias': 'בַּאנְ·ˈיָאס',
+    'shékel': 'ˈשֶׁ·קֶל', 'shékels': 'ˈשֶׁ·קֶלְס', 'ferran': 'פֶ·ˈרַאן', 'barça': 'ˈבַּר·סָה',
+    'york': 'יוֹרְק',
     'rambam': 'רַם·ˈבַּם', 'abraham': 'אַ·בְּרַ·ˈאַם', 'báb': 'ˈבַּאב', 'tabgha': 'ˈטַב·גַ', 'hummus': 'ˈחוּ·מוּס', 'shekel': 'ˈשֶׁ·קֶל', 'shekels': 'ˈשֶׁ·קֶלְס', 'shakshuka': 'שַׁק·שׁוּ·ˈקָה',
 }
 LEX = {}

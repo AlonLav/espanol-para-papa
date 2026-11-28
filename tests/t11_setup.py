@@ -43,7 +43,7 @@ with sync_playwright() as p:
         s.close()
     # onboarding zero -> setup
     s=Session(p); pg=s.page; s.open()
-    for _ in range(3): pg.click('button:has-text("המשך")'); pg.wait_for_timeout(150)
+    for _ in range(2): pg.click('button:has-text("המשך")'); pg.wait_for_timeout(150)
     pg.click('button:has-text("מתחילים ללמוד")'); pg.wait_for_timeout(300)
     check('onboarding leads to setup', pg.evaluate("() => location.hash")=='#/setup')
     pg.click('button:has-text("אמשיך אחר כך")'); pg.wait_for_timeout(200)

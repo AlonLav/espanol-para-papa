@@ -83,7 +83,7 @@ with sync_playwright() as p:
     print(res)
     check('malicious: name sanitized', '<' not in res['name'] and '>' not in res['name'])
     check('malicious: ranges clamped', res['age'] is None or res['age']<=120)
-    check('malicious: interests filtered', res['ints']==['jerusalem'])
+    check('malicious: interests = all known', all(i in [x['id'] for x in pg2.evaluate('INTERESTS')] for i in res['ints']) and len(res['ints'])==len(pg2.evaluate('INTERESTS')))
     check('malicious: font/rate clamped', 0.85<=res['font']<=1.6 and 0.4<=res['rate']<=1.2 and res['uri']<=200)
     check('malicious: only valid ids kept', res['lessons']==['u1l1'] and res['srs']==[] and res['best']<=100)
     check('malicious: no prototype pollution/xss', res['polluted'] is None and res['xss'] is None)

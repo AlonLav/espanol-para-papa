@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.join(ROOT, 'build'))
 import contentlib, guide_data
 
 ALLOWED_TAGS = contentlib.TAGS
-APP_VERSION = '1.6.2'
+APP_VERSION = '1.7.0'
 
 def compact_words(ws):
     return [[w['st']] + w['s'] for w in ws]
@@ -106,6 +106,17 @@ def audio_texts(data):
         seen.add(k); out.append({'text': t.strip(), 'output_file': 'audio/' + hash8(k) + '.wav'})
     return out
 
+SW = """/* offline copy of the app; always tries the network first so updates arrive by themselves */
+const C = 'epp-__V__';
+self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(C).then(c => c.addAll(['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png']))); });
+self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== C).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
+self.addEventListener('fetch', e => {
+  const u = new URL(e.request.url);
+  if (e.request.method !== 'GET' || u.origin !== location.origin) return;
+  e.respondWith(fetch(e.request).then(r => { if (r.ok) { const cp = r.clone(); caches.open(C).then(c => c.put(e.request, cp)); } return r; }).catch(() => caches.match(e.request).then(m => m || caches.match('index.html'))));
+});
+"""
+
 def main():
     data = build_data()
     al = audio_texts(data)
@@ -121,13 +132,29 @@ def main():
     js = js.replace('__CONTENT_VERSION__', cver).replace('__APP_VERSION__', APP_VERSION)
     h_js = base64.b64encode(hashlib.sha256(js.encode('utf-8')).digest()).decode()
     h_css = base64.b64encode(hashlib.sha256(css.encode('utf-8')).digest()).decode()
-    csp = ("default-src 'none'; script-src 'sha256-%s'; style-src 'sha256-%s'; img-src data: blob:; media-src blob: file:; "
-           "connect-src 'none'; font-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'") % (h_js, h_css)
     tpl = open(os.path.join(ROOT, 'src', 'template.html'), encoding='utf-8').read()
     icon = 'data:image/png;base64,' + base64.b64encode(open(os.path.join(ROOT, 'brand', 'logo-128.png'), 'rb').read()).decode()
-    html = tpl.replace('__ICON__', icon).replace('__CSP__', csp).replace('__CSS__', css).replace('__DATA__', j).replace('__JS__', js)
+    api = "https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://generativelanguage.googleapis.com"
+    def page(web):
+        gsi = " https://accounts.google.com/gsi/" if web else ""
+        csp = ("default-src 'none'; script-src 'sha256-%s'%s; style-src 'sha256-%s'%s; img-src data: blob:%s; media-src blob: file:; "
+               "connect-src %s%s; font-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src %s; worker-src %s; manifest-src %s") % (
+            h_js, (" https://accounts.google.com/gsi/client" if web else ""), h_css, (" https://accounts.google.com/gsi/style" if web else ""),
+            (" 'self' https://*.googleusercontent.com" if web else ""), api, gsi, ("https://accounts.google.com/gsi/" if web else "'none'"), ("'self'" if web else "'none'"), ("'self'" if web else "'none'"))
+        head_extra = '<link rel="manifest" href="manifest.webmanifest">\n<meta name="robots" content="noindex, nofollow">\n<meta name="theme-color" content="#0f766e">\n<link rel="apple-touch-icon" href="icon-192.png">' if web else ''
+        return tpl.replace('__ICON__', icon).replace('__CSP__', csp).replace('<title>', head_extra + ('\n' if web else '') + '<title>', 1).replace('__CSS__', css).replace('__DATA__', j).replace('__JS__', js)
+    html = page(False)
     out = os.path.join(ROOT, 'dist', 'espanol-para-papa.html')
     open(out, 'w', encoding='utf-8').write(html)
+    wd = os.path.join(ROOT, 'dist', 'web'); os.makedirs(wd, exist_ok=True)
+    open(os.path.join(wd, 'index.html'), 'w', encoding='utf-8').write(page(True))
+    import shutil
+    for n in ('192', '512'): shutil.copyfile(os.path.join(ROOT, 'brand', 'logo-%s.png' % n), os.path.join(wd, 'icon-%s.png' % n))
+    json.dump({'name': 'Español para Papá – ספרדית לאבא', 'short_name': 'ספרדית לאבא', 'lang': 'he', 'dir': 'rtl', 'start_url': './', 'scope': './', 'display': 'standalone',
+               'background_color': '#f6f4ee', 'theme_color': '#0f766e', 'icons': [{'src': 'icon-192.png', 'sizes': '192x192', 'type': 'image/png'}, {'src': 'icon-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'any maskable'}]},
+              open(os.path.join(wd, 'manifest.webmanifest'), 'w', encoding='utf-8'), ensure_ascii=False)
+    open(os.path.join(wd, 'sw.js'), 'w', encoding='utf-8').write(SW.replace('__V__', APP_VERSION + '-' + cver))
+    open(os.path.join(wd, '.nojekyll'), 'w').write('')
     n_items = len(data['items']); n_les = sum(len(u['lessons']) for u in data['units'])
     print('built', out, '%d KB' % (len(html.encode('utf-8')) // 1024), '| units', len(data['units']), 'lessons', n_les, 'topics', len(data['topics']), 'banks', len(data['banks']), 'items', n_items, '| content', cver)
 

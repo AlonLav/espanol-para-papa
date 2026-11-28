@@ -94,10 +94,11 @@ function vMine() {
   const nMine = Object.keys(S.mine).length;
   mount(topbar('הנושאים שלי', () => go('/home')), h('div', { class: 'stack' }, foundationHint(),
     h('p', { class: 'muted', text: 'כאן בונים נושא משלך: האפליקציה מחפשת ביטויים מתאימים מכל החומר שבה (שיעורים, אתרים וספריית המילים), ואפשר להוסיף גם ביטויים משלך. מכל נושא נבנים שלבי לימוד, משחק, שיעור שמע ותרגול דיבור.' }),
-    h('button', { class: 'btn big block', text: '➕ נושא חדש', onclick: () => { ED = null; go('/mineedit/new'); } }),
+    h('button', { class: 'btn big block', text: '✨ נושא חדש עם בינה מלאכותית', onclick: () => go('/aitopic') }),
+    h('button', { class: 'btn sec block', text: '➕ נושא חדש מהחומר שבאפליקציה', onclick: () => { ED = null; go('/mineedit/new'); } }),
     S.custom.length ? h('div', { class: 'grid g2' }, ...S.custom.map(c => { const P = bp(c.id); return h('button', { class: 'tile', onclick: () => go('/minet/' + c.id) },
       h('div', { class: 'row sb' }, h('div', { class: 'ic', text: c.icon }), h('span', { class: 'tag ' + (P.done ? 'good' : ''), text: P.done ? '✓ ' + P.best + '%' : c.items.length + ' ביטויים' })),
-      h('b', { text: c.title }), h('div', { class: 'sub', text: c.src === 'pack' ? 'מחבילה שיובאה' : 'נבנה על ידך' })); }))
+      h('b', { text: c.title }), h('div', { class: 'sub', text: c.src === 'pack' ? 'מחבילה שיובאה' : c.src === 'ai' ? '✨ נבנה עם בינה מלאכותית' : 'נבנה על ידך' })); }))
       : h('div', { class: 'card tint center', text: 'עוד אין נושאים משלך. לחץ "נושא חדש" ונסה למשל: שוק, רפואה, כדורגל, יין, קניות.' }),
     h('div', { class: 'card stack' }, h('h3', { text: '📦 חבילות נושאים מוכנות' }),
       h('p', { class: 'small', text: 'אפשר להכין "חבילת נושא" (קובץ) על כל נושא שתרצה, בעזרת עוזר בינה מלאכותית כמו Claude, ולייבא אותה לכאן. הקובץ נבדק ומסונן לפני שהוא נכנס, והכול נשאר במחשב.' }),
@@ -715,12 +716,95 @@ function vSync() {
     ? ['בטלפון: "שלח" ← בחר וואטסאפ (לעצמך), שיתוף מהיר (Quick Share) או מייל.', 'במחשב: שמור את הקובץ, פתח באפליקציה "סנכרון" ← "קבל" ובחר אותו.', 'במחשב: "שלח בחזרה", ובטלפון "קבל". עכשיו שניהם זהים.']
     : ['במחשב: "שלח". הקובץ נשמר בהורדות. שלח אותו לטלפון בוואטסאפ ווב, בשיתוף מהיר או במייל.', 'בטלפון: באפליקציה "סנכרון" ← "קבל" ובחר את הקובץ (מהוואטסאפ, מההורדות או מהמייל).', 'בטלפון: "שלח בחזרה", ובמחשב "קבל". עכשיו שניהם זהים.'];
   mount(topbar('סנכרון מחשב וטלפון', () => go('/home')), h('div', { class: 'stack' },
+    cloudCard(false),
+    h('h3', { text: CLOUD.status().on ? 'גיבוי בקובץ (לא חובה)' : 'או: סנכרון בקובץ, בלי חשבון' }),
     h('div', { class: 'card tint stack' }, h('b', { text: 'מה מסתנכרן?' }), h('div', { class: 'small', text: 'הכול: שלבים ושיעורים שעברת, חזרות וקצב הלמידה, נושאים שבנית או ייבאת, ביטויים שהוספת, שיעורי בית ושאלות. המיזוג חכם: שום התקדמות לא נמחקת, ומכל מכשיר נלקח המצב המתקדם יותר.' }),
-      h('div', { class: 'small muted', text: '🔒 בלי ענן ובלי שרת: אתה שולח קובץ קטן בעצמך, כמו תמונה.' })),
+      h('div', { class: 'small muted', text: '🔒 בדרך הזאת אין ענן: אתה שולח קובץ קטן בעצמך, כמו תמונה.' })),
     h('div', { class: 'grid g2' },
       h('button', { class: 'tile', onclick: syncSend }, h('div', { class: 'ic', text: '📤' }), h('b', { text: 'שלח ל' + other() }), h('div', { class: 'sub', text: 'יוצר קובץ סנכרון עם כל ההתקדמות מכאן' })),
       h('button', { class: 'tile', onclick: () => fileIn.click() }, h('div', { class: 'ic', text: '📥' }), h('b', { text: 'קבל מ' + other() }), h('div', { class: 'sub', text: 'בחר את קובץ הסנכרון שקיבלת, והוא ימוזג אוטומטית' }))),
     fileIn,
     h('div', { class: 'card stack' }, h('h3', { text: 'איך עושים את זה (פעם בכמה ימים)' }), ...steps.map((t, i) => h('div', { class: 'li' }, h('span', { class: 'check on', text: String(i + 1) }), h('div', { class: 'grow small', text: t })))),
     h('div', { class: 'small muted center', text: S.lastSync ? 'סנכרון אחרון: ' + new Date(S.lastSync).toLocaleString('he-IL') : 'עוד לא בוצע סנכרון.' })));
+}
+
+/* ----- ✨ AI topic builder: write a subject, get a full topic (words, sentences, conversation lines) ----- */
+const AI_IDEAS = ['מסעדה כשרה', 'מזג האוויר בישראל', 'קניות בשוק', 'רכבת קלה בירושלים', 'יין ישראלי', 'חגי תשרי', 'חוף הים בתל אביב', 'בתי חולים ועזרה ראשונה'];
+let aiQ = '', aiRes = null, aiBusy = false;
+function vAiTopic() {
+  const at = location.hash;
+  const inp = h('input', { class: 'field', maxlength: '120', value: aiQ, placeholder: 'לדוגמה: היין בגולן, חנוכה, שעות פתיחה של אתרים', 'aria-label': 'נושא חדש' });
+  inp.addEventListener('input', () => { aiQ = inp.value; });
+  const run = async () => {
+    aiQ = inp.value.trim();
+    if (aiQ.length < 2) { toast('כתוב נושא, אפילו כמה מילים.'); return; }
+    if (!AI.online()) { toast('צריך חיבור לאינטרנט כדי לבנות נושא חדש.'); return; }
+    aiBusy = true; aiRes = null; draw();
+    try { aiRes = await AI.buildTopic(aiQ); }
+    catch (e) {
+      const m = String(e && e.message || '');
+      toast(m === 'refused' ? 'על הנושא הזה לא נבנה שיעור. נסה נושא אחר שקשור לעבודה עם תיירים.' : m === 'personal' ? 'בלי מספרים ארוכים או פרטים אישיים בנושא.' : m === 'thin' ? 'לא יצא מספיק חומר טוב. נסה לנסח את הנושא אחרת.' : 'הבנייה לא הצליחה כרגע (אולי אין אינטרנט). נסה שוב בעוד דקה.', 5000);
+    }
+    aiBusy = false;
+    if (location.hash === at) draw();
+  };
+  inp.addEventListener('keydown', e => { if (e.key === 'Enter') run(); });
+  const saveIt = () => {
+    if (!aiRes) return;
+    if (S.custom.length >= 60) { toast('אפשר עד 60 נושאים. מחק נושא ישן קודם.'); return; }
+    const ids = [];
+    for (const p of [...aiRes.phrases, ...aiRes.talk]) {
+      const id = mineId(p.es, p.he);
+      S.mine[id] = S.mine[id] || { es: p.es, he: p.he, tip: p.tip || '', src: 'pack', t: Date.now() };
+      registerMine(id, S.mine[id]); ids.push(id);
+    }
+    const title = aiRes.title || cleanTxt(aiQ, 40);
+    const c = { id: newCid(), title: S.custom.some(x => x.title === title) ? title + ' (2)' : title, icon: aiRes.icon, items: [...new Set(ids)].slice(0, 120), created: Date.now(), src: 'ai' };
+    S.custom.push(c); save(true); aiRes = null; aiQ = '';
+    toast('הנושא נשמר ✓'); go('/minet/' + c.id);
+  };
+  const row = p => h('div', { class: 'li' }, h('div', { class: 'grow' }, esSpan(p.es), h('div', { class: 'small muted', text: p.he })), playBtns(p.es));
+  function draw() {
+    if (location.hash !== at) return;
+    mount(topbar('✨ נושא חדש עם בינה מלאכותית', () => go('/mine')), h('div', { class: 'stack' },
+      h('div', { class: 'card stack' },
+        h('p', { text: 'כתוב על מה תרצה לדבר עם תיירים, והאפליקציה תבנה לך נושא שלם: מילים, משפטים להסבר ושאלות לשיחה. כל ביטוי נבדק לפני שהוא נשמר.' }),
+        inp,
+        h('div', { class: 'chips', id: 'aich' }, ...AI_IDEAS.map(t => h('button', { class: 'chip', text: t, onclick: () => { inp.value = t; aiQ = t; } }))),
+        h('button', { class: 'btn big block', text: aiBusy ? '⏳ בונה את הנושא… (עד דקה)' : '✨ בנה נושא', disabled: aiBusy ? 'disabled' : null, onclick: run }),
+        h('div', { class: 'small muted', text: '🌐 צריך אינטרנט. נשלח רק הנושא שכתבת, בלי שום פרט עליך.' })),
+      aiRes && h('div', { class: 'card stack' },
+        h('h2', { text: aiRes.icon + ' ' + (aiRes.title || aiQ) }),
+        h('h3', { text: 'מילים ומשפטים' }), h('div', { class: 'list' }, ...aiRes.phrases.map(row)),
+        aiRes.talk.length > 0 && h('h3', { text: '💬 לשיחה עם האורחים' }), aiRes.talk.length > 0 && h('div', { class: 'list' }, ...aiRes.talk.map(row)),
+        h('div', { class: 'row' }, h('button', { class: 'btn big', text: '💾 שמור ולמד את הנושא', onclick: saveIt }), h('button', { class: 'btn ghost', text: '🔁 נסה שוב', onclick: run })))));
+    const c = $('#aich'); if (c) c.style.justifyContent = 'flex-start';
+  }
+  draw();
+}
+
+/* ----- Google account card (automatic sync) ----- */
+function cloudCard(compact) {
+  const stt = CLOUD.status();
+  if (stt.on) {
+    return h('div', { class: 'card tint stack' },
+      h('b', { text: '☁️ מחובר לחשבון גוגל: הסנכרון אוטומטי' }),
+      h('div', { class: 'small', text: stt.last ? 'סונכרן לאחרונה: ' + new Date(stt.last).toLocaleString('he-IL') : 'מסנכרן…' }),
+      stt.err && h('div', { class: 'small muted', text: 'הסנכרון האחרון לא הצליח (אולי אין אינטרנט). ננסה שוב לבד.' }),
+      !compact && h('div', { class: 'row' },
+        h('button', { class: 'btn sm', text: '🔄 סנכרן עכשיו', onclick: async () => { toast('מסנכרן…'); const ok = await CLOUD.syncNow({ redraw: true }); toast(ok ? 'הסנכרון הושלם ✓' : 'הסנכרון לא הצליח. בדוק את האינטרנט ונסה שוב.'); if (location.hash === '#/sync') vSync(); } }),
+        h('button', { class: 'btn ghost sm', text: 'נתק במכשיר הזה', onclick: async () => { if (await confirmBox('לנתק את החשבון במכשיר הזה? ההתקדמות כאן נשמרת, רק הסנכרון האוטומטי ייעצר.', 'נתק')) { CLOUD.signOut(); vSync(); } } })));
+  }
+  if (!CLOUD.canSignIn()) return null;
+  const host = h('div', { class: 'gbtn' });
+  const go2 = async () => {
+    try { await CLOUD.signIn(PLATFORM.android ? null : host); toast('מחובר ✓ מעכשיו ההתקדמות מסתנכרנת לבד בין הטלפון למחשב.', 5000); route(); }
+    catch (e) { const m = String(e && e.message || ''); if (!/cancel/.test(m)) toast(/noaccount/.test(m) ? 'לא נמצא חשבון גוגל בטלפון. הוסף חשבון בהגדרות הטלפון ונסה שוב.' : 'ההתחברות לא הצליחה. בדוק את האינטרנט ונסה שוב.', 5000); }
+  };
+  const card = h('div', { class: 'card warm stack' },
+    h('b', { text: '☁️ סנכרון אוטומטי בין הטלפון למחשב' }),
+    h('div', { class: 'small', text: 'מתחברים פעם אחת עם חשבון הגוגל, באותו חשבון בשני המכשירים, ומאז ההתקדמות עוברת לבד. הנתונים נשמרים בחשבון שלך בלבד.' }),
+    PLATFORM.android ? h('button', { class: 'btn', text: 'התחבר עם גוגל', onclick: go2 }) : host);
+  if (!PLATFORM.android) setTimeout(go2, 0);
+  return card;
 }

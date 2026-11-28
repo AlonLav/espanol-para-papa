@@ -59,8 +59,8 @@ const ID_ITEM = /^[im][0-9a-f]{8}$/, ID_MINE = /^m[0-9a-f]{8}$/, ID_BANK = /^b\d
 function freshState() {
   return {
     app: APP_ID, schema: SCHEMA, created: Date.now(), updated: Date.now(),
-    profile: { name: '', age: null, interests: [], dailyMin: 10, onboarded: false, start: 'zero' },
-    settings: { theme: 'auto', font: 1, rate: 0.85, showTr: true, voiceURI: '', online: false, pace: 'auto', setupSeen: false, accent: 'es', recVoice: true, audioSeen: false },
+    profile: { name: '', age: null, interests: INTERESTS.map(i => i.id), dailyMin: 10, onboarded: false, start: 'zero' },
+    settings: { theme: 'auto', font: 1, rate: 0.85, showTr: true, voiceURI: '', online: false, pace: 'auto', setupSeen: false, accent: 'es', recVoice: true, audioSeen: false, cloudAsked: false },
     progress: { lessons: {}, topics: {}, dialogs: {}, banks: {} },
     mine: {}, custom: [], srs: {}, stats: { days: {}, recent: [], total: { n: 0, ok: 0 } }, hw: [], questions: [], lastBackup: 0, lastSync: 0, syncFrom: ''
   };
@@ -87,7 +87,8 @@ function sanitize(o) {
   s.created = num(o.created, 0, 4e12, Date.now());
   s.profile.name = looksPersonal(P.name) ? '' : str(P.name, 30).replace(/[<>&"]/g, '');
   s.profile.age = P.age == null ? null : num(P.age, 5, 120, null);
-  s.profile.interests = Array.isArray(P.interests) ? P.interests.filter(x => INTERESTS.some(i => i.id === x)).slice(0, 20) : [];
+  /* every topic is relevant: interests are no longer asked, all are included */
+  s.profile.interests = INTERESTS.map(i => i.id);
   s.profile.dailyMin = [5, 10, 15, 20, 30].includes(P.dailyMin) ? P.dailyMin : 10;
   s.profile.onboarded = !!P.onboarded;
   s.profile.start = ['zero', 'some', 'more'].includes(P.start) ? P.start : 'zero';
@@ -101,6 +102,7 @@ function sanitize(o) {
   s.settings.accent = T.accent === 'latam' ? 'latam' : 'es';
   s.settings.recVoice = T.recVoice !== false;
   s.settings.audioSeen = !!T.audioSeen;
+  s.settings.cloudAsked = !!T.cloudAsked;
   s.settings.pace = ['auto', 'slow', 'normal', 'fast'].includes(T.pace) ? T.pace : 'auto';
   const MI = o.mine && typeof o.mine === 'object' ? o.mine : {};
   for (const id of Object.keys(MI).slice(0, 3000)) {
@@ -114,7 +116,7 @@ function sanitize(o) {
   const icon = x => typeof x === 'string' && /^\p{Extended_Pictographic}/u.test(x) ? [...x].slice(0, 2).join('') : '⭐';
   s.custom = (Array.isArray(o.custom) ? o.custom : []).slice(0, 60).map(c => ({
     id: ID_CUSTOM.test(c && c.id) ? c.id : 'c' + hash8(String(Math.random())).slice(0, 6), title: cleanTxt(c && c.title, 40) || 'נושא שלי', icon: icon(c && c.icon),
-    items: [...new Set((Array.isArray(c && c.items) ? c.items : []).filter(okItem))].slice(0, 120), created: num(c && c.created, 0, 4e12, 0), src: c && c.src === 'pack' ? 'pack' : 'me'
+    items: [...new Set((Array.isArray(c && c.items) ? c.items : []).filter(okItem))].slice(0, 120), created: num(c && c.created, 0, 4e12, 0), src: c && (c.src === 'pack' || c.src === 'ai') ? c.src : 'me'
   })).filter(c => c.items.length > 0);
   { const seenC = new Set(); s.custom = s.custom.filter(c => !seenC.has(c.id) && seenC.add(c.id)); }
   const PR = o.progress || {};
@@ -133,7 +135,7 @@ function sanitize(o) {
   for (const id of Object.keys(SR).slice(0, 5000)) {
     if (!okItem(id)) continue;
     const v = SR[id] || {};
-    s.srs[id] = { b: num(v.b, 0, 7, 0), d: num(v.d, 0, 4e12, 0), r: num(v.r, 0, 99999, 0), l: num(v.l, 0, 99999, 0), n: num(v.n, 0, 99999, 0), ok: num(v.ok, 0, 99999, 0), t: num(v.t, 0, 4e12, 0) };
+    s.srs[id] = { b: num(v.b, 0, 7, 0), d: num(v.d, 0, 4e12, 0), r: num(v.r, 0, 99999, 0), l: num(v.l, 0, 99999, 0), n: num(v.n, 0, 99999, 0), ok: num(v.ok, 0, 99999, 0), t: num(v.t, 0, 4e12, 0), p: num(v.p, 0, 100, 0) };
   }
   const ST = o.stats || {};
   for (const k of Object.keys(ST.days || {}).slice(-400)) {
@@ -170,6 +172,7 @@ function save(now) {
   S.updated = Date.now();
   const w = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); storageOK = true; } catch (e) { storageOK = false; showBanner(); } };
   if (now) { clearTimeout(saveTimer); w(); } else { clearTimeout(saveTimer); saveTimer = setTimeout(w, 150); }
+  if (window.__cloudChanged) window.__cloudChanged();
 }
 window.addEventListener('pagehide', () => save(true));
 document.addEventListener('visibilitychange', () => { if (document.hidden) save(true); });

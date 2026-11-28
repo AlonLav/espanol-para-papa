@@ -13,7 +13,8 @@ if (PLATFORM.android) {
       if (list.length && r.onresult) r.onresult({ results: [list.map(t => ({ transcript: String(t) }))] }); if (r.onend) r.onend(); },
     err(id, code) { const r = cbs[id]; delete cbs[id]; if (r && r.onerror) r.onerror({ error: String(code || 'error') }); if (r && r.onend) r.onend(); },
     mt(id, text) { const f = cbs[id]; delete cbs[id]; if (f) f(text == null ? '' : String(text)); },
-    voices() { if (window.speechSynthesis && window.speechSynthesis._vc) window.speechSynthesis._vc(); }
+    voices() { if (window.speechSynthesis && window.speechSynthesis._vc) window.speechSynthesis._vc(); },
+    gsi(id, tok, err) { const w = window.__ab.gsiWait || {}, f = w[id]; delete w[id]; if (f) f(tok ? String(tok) : '', String(err || '')); }
   };
   const voiceList = () => { try { return JSON.parse(AB.ttsVoices() || '[]').map(v => ({ name: v.name, lang: v.lang, localService: !!v.local, voiceURI: v.name, default: false })); } catch (e) { return []; } };
   window.SpeechSynthesisUtterance = function (t) { this.text = String(t); this.lang = 'es-ES'; this.rate = 1; this.pitch = 1; this.voice = null; this.onend = null; this.onerror = null; };
