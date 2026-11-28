@@ -179,14 +179,14 @@ const AI = (() => {
     'he = natural modern Hebrew meaning of the Spanish. tip (optional, Hebrew, max 120 characters) only for a real pronunciation trap or regional variant.',
     'Do not use the characters < > | in any field.'
   ].join('\n');
-  async function call(model, subject) {
+  async function call(model, subject, req) {
     const ac = typeof AbortController === 'function' ? new AbortController() : null;
     const t = setTimeout(() => ac && ac.abort(), 35000);
     try {
       const r = await fetch('https://generativelanguage.googleapis.com/v1beta/models/' + model + ':generateContent', {
         method: 'POST', signal: ac ? ac.signal : undefined, cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer',
         headers: { 'content-type': 'application/json', 'x-goog-api-key': K() },
-        body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: prompt(subject) }] }], generationConfig: { responseMimeType: 'application/json', responseSchema: SCHEMA_OUT, temperature: 0.4 } })
+        body: JSON.stringify(req || { contents: [{ role: 'user', parts: [{ text: prompt(subject) }] }], generationConfig: { responseMimeType: 'application/json', responseSchema: SCHEMA_OUT, temperature: 0.4 } })
       });
       const j = await r.json().catch(() => null);
       if (!r.ok) { const e = new Error('ai ' + r.status); e.status = r.status; throw e; }
@@ -194,11 +194,11 @@ const AI = (() => {
       return JSON.parse(parts.map(p => p.text).join(''));
     } finally { clearTimeout(t); }
   }
-  async function generate(subject) {
+  async function generate(subject, req, models) {
     let last;
     /* busy or retired models are skipped quickly; the whole thing gives up after about two minutes */
-    for (let round = 0; round < 2; round++) for (const m of MODELS) {
-      try { return await call(m, subject); } catch (e) {
+    for (let round = 0; round < 2; round++) for (const m of (models || MODELS)) {
+      try { return await call(m, subject, req); } catch (e) {
         last = e;
         if (e.status === 403) throw e;
         await new Promise(r => setTimeout(r, 400));
@@ -222,5 +222,32 @@ const AI = (() => {
     if (res.phrases.length + res.talk.length < 6) throw new Error('thin');
     return res;
   }
-  return { buildTopic, online: () => typeof fetch === 'function' && navigator.onLine !== false };
+  /* live conversation: Gemini plays a tourist, answers in short Spanish, and coaches in Hebrew */
+  const CHAT_SCHEMA = { type: 'OBJECT', properties: {
+    reply_es: { type: 'STRING' }, reply_he: { type: 'STRING' }, feedback_he: { type: 'STRING' }, better_es: { type: 'STRING' },
+    suggest_es: { type: 'STRING' }, suggest_he: { type: 'STRING' }, done: { type: 'BOOLEAN' } }, required: ['reply_es', 'reply_he', 'feedback_he', 'suggest_es', 'suggest_he'] };
+  function chatSystem(sc, level) {
+    return ['You are a role-play partner in a Spanish learning app. The learner is an Israeli man in Jerusalem, a taxi driver and tour guide, Hebrew speaker, ' + (level || 'beginner') + ' in Spanish.',
+      'You play: ' + sc.role + '. Situation: ' + sc.situation + '.',
+      'Speak natural, friendly, neutral Spanish. Use usted to him. Keep every reply_es SHORT: one or two sentences, at most 18 words, simple words, present tense where possible. Ask one question at a time so he has something to answer.',
+      'His messages come from speech recognition: ignore missing accents, punctuation and small recognition errors. If he answers in Hebrew or English, gently continue in Spanish.',
+      'feedback_he: one short, warm Hebrew sentence about his last answer (praise what was good; if there was a mistake, say what). better_es: his last answer rewritten in correct natural Spanish (empty if it was already good or if this is the first turn).',
+      'suggest_es / suggest_he: one simple sentence he could say next, in Spanish with its Hebrew meaning.',
+      'reply_he: the Hebrew meaning of reply_es.',
+      'Never ask for or mention personal details such as phone numbers, addresses, emails or money accounts. No politics. Stay polite and positive. After about 10 exchanges, end the conversation kindly and set done=true.',
+      'Do not use the characters < > | in any field.'].join('\n');
+  }
+  async function chatTurn(sc, history, level) {
+    const contents = [{ role: 'user', parts: [{ text: '(Start the conversation: greet me and ask your first question.)' }] }]
+      .concat(history.map(m => ({ role: m.who === 'ai' ? 'model' : 'user', parts: [{ text: m.text }] })));
+    const req = { systemInstruction: { parts: [{ text: chatSystem(sc, level) }] }, contents, generationConfig: { responseMimeType: 'application/json', responseSchema: CHAT_SCHEMA, temperature: 0.7 } };
+    const out = await generate('', req, ['gemini-flash-lite-latest', 'gemini-flash-latest', 'gemini-2.5-flash-lite', 'gemini-2.5-flash']);
+    const t = (x, n) => cleanTxt(typeof x === 'string' ? x : '', n).replace(/[|]/g, '');
+    const r = { reply_es: t(out.reply_es, 240), reply_he: t(out.reply_he, 300), feedback_he: t(out.feedback_he, 240), better_es: t(out.better_es, 240), suggest_es: t(out.suggest_es, 160), suggest_he: t(out.suggest_he, 200), done: !!out.done };
+    if (!r.reply_es || looksPersonal(r.reply_es)) throw new Error('empty');
+    if (r.suggest_es && !validPhrase(r.suggest_es, r.suggest_he || 'א')) r.suggest_es = '';
+    if (r.better_es && !validPhrase(r.better_es, 'א')) r.better_es = '';
+    return r;
+  }
+  return { buildTopic, chatTurn, online: () => typeof fetch === 'function' && navigator.onLine !== false };
 })();

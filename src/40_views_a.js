@@ -42,6 +42,8 @@ function vHome() {
   cards.push(pathCard(), goalCard());
   const learnedN = learnedIds().length;
   cards.push(h('div', { class: 'grid g3' },
+    tile('🤖', 'שיחה חיה עם AI', 'מדברים עם תייר וירטואלי', () => go('/chat')),
+    tile('🎵', 'שירים ומוזיקה', 'לומדים עם קצב', () => go('/music')),
     tile('🗣️', 'תרגם ואמור', 'כתוב או אמור בעברית, שמע בספרדית', () => go('/translate')),
     tile('🔢', 'מספרים עד 1000', 'מחשבון, שמע ובחר, הקלד', () => go('/numbers')),
     tile('🚕', 'מצב נהג', 'ביטויים מהירים לפי מצב', () => go('/driver')),

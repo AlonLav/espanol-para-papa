@@ -11,7 +11,7 @@ with sync_playwright() as p:
     pg.evaluate("() => { S.profile.onboarded=true; S.profile.name='דוד'; save(true); }")
     go(pg, '/home'); s.shot('n01_home')
     check('home goal card', pg.locator('.goal').count() == 1)
-    check('home has 15 tiles', pg.locator('.tile').count() == 15, pg.locator('.tile').count())
+    check('home has 17 tiles', pg.locator('.tile').count() == 17, pg.locator('.tile').count())
     # word library
     go(pg, '/words'); s.shot('n02_words')
     check('24 banks listed', pg.locator('.grid .tile').count() == 24, pg.locator('.grid .tile').count())

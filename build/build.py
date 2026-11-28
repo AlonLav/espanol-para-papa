@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.join(ROOT, 'build'))
 import contentlib, guide_data
 
 ALLOWED_TAGS = contentlib.TAGS
-APP_VERSION = '1.7.2'
+APP_VERSION = '1.8.0'
 
 def compact_words(ws):
     return [[w['st']] + w['s'] for w in ws]
@@ -112,7 +112,7 @@ self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.o
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== C).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {
   const u = new URL(e.request.url);
-  if (e.request.method !== 'GET' || u.origin !== location.origin) return;
+  if (e.request.method !== 'GET' || u.origin !== location.origin || u.pathname.includes('/download/') || u.pathname.endsWith('.pdf')) return;
   e.respondWith(fetch(e.request).then(r => { if (r.ok) { const cp = r.clone(); caches.open(C).then(c => c.put(e.request, cp)); } return r; }).catch(() => caches.match(e.request).then(m => m || caches.match('index.html'))));
 });
 """
@@ -155,6 +155,7 @@ def main():
               open(os.path.join(wd, 'manifest.webmanifest'), 'w', encoding='utf-8'), ensure_ascii=False)
     open(os.path.join(wd, 'sw.js'), 'w', encoding='utf-8').write(SW.replace('__V__', APP_VERSION + '-' + cver))
     open(os.path.join(wd, '.nojekyll'), 'w').write('')
+    shutil.copyfile(os.path.join(ROOT, 'web_extra', 'install.html'), os.path.join(wd, 'install.html'))
     open(os.path.join(wd, 'robots.txt'), 'w').write('User-agent: *\nDisallow: /\n')
     n_items = len(data['items']); n_les = sum(len(u['lessons']) for u in data['units'])
     print('built', out, '%d KB' % (len(html.encode('utf-8')) // 1024), '| units', len(data['units']), 'lessons', n_les, 'topics', len(data['topics']), 'banks', len(data['banks']), 'items', n_items, '| content', cver)

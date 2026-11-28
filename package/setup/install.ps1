@@ -1,16 +1,13 @@
 ﻿# =====================================================================
 #  Espanol para Papa - installer / updater (readable, no hidden steps)
 #  What it does:
-#   1. Copies the app (one HTML file) to %LOCALAPPDATA%\EspanolParaPapa  (current user only)
-#   2. Creates "ספרדית לאבא" shortcuts on the Desktop and in the Start menu that open the app in Google Chrome
+#   1. Creates "ספרדית לאבא" shortcuts (Desktop + Start menu) that open the app in its own Chrome window.
+#      The app lives at its website, so it updates by itself and can sync with the phone through your Google account.
+#   2. Keeps an offline copy too: Start menu > "ספרדית לאבא (בלי אינטרנט)".
 #   3. With your approval (Windows admin prompt), asks Windows Update to add the official Microsoft
-#      Spanish (Mexico, Spain) and Hebrew text-to-speech voices
-#   4. Optional, with your approval: downloads Piper (open-source offline speech engine) and a natural
-#      Spanish (Spain) voice, and pre-records every phrase of the app into the 'audio' folder
-#   5. Opens the app on its first-time setup page (microphone + Chrome speech-recognition pack)
+#      Spanish (Mexico, Spain) and Hebrew text-to-speech voices.
 #  What it does NOT do: no services, no scheduled tasks, no firewall or network changes, no remote access,
-#  no accounts, no passwords or keys, nothing sent anywhere.
-#  Downloads (only if you approve): github.com/rhasspy/piper and huggingface.co/rhasspy/piper-voices. Learning progress stays inside Chrome on this PC.
+#  no passwords or keys, nothing sent anywhere by this installer.
 # =====================================================================
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Windows.Forms
@@ -60,27 +57,29 @@ try {
     $r = Msg "לא נמצא Google Chrome במחשב. האפליקציה עובדת הכי טוב בכרום (הקראה, מיקרופון וזיהוי דיבור).`n`nלפתוח את דף ההורדה הרשמי של כרום? (אחרי ההתקנה של כרום, הפעל שוב את INSTALL)" 'YesNo' 'Warning'
     if ($r -eq 'Yes') { Start-Process 'https://www.google.com/chrome/' }
   }
-  $Uri = ([System.Uri]$App).AbsoluteUri
-  $AudioDirEarly = Join-Path $Dest 'audio'
-  if (@(Get-ChildItem -LiteralPath $AudioDirEarly -Filter *.wav -ErrorAction SilentlyContinue).Count -gt 0) { $Uri = $Uri + '?audio=1' }
+  $Site = 'https://alonlav.github.io/espanol-para-papa-web/'
+  $Offline = ([System.Uri]$App).AbsoluteUri
 
-  # ---- 3. shortcuts (Desktop + Start menu) ----
+  # ---- 3. shortcuts: the main one opens the website as an app window; the offline copy is in the Start menu ----
   $Shell = New-Object -ComObject WScript.Shell
+  function Make-Link([string]$dir, [string]$name, [string]$target, [string]$args1) {
+    $lnk = $Shell.CreateShortcut((Join-Path $dir $name))
+    $lnk.TargetPath = $target; if ($args1) { $lnk.Arguments = $args1 }
+    if (Test-Path -LiteralPath $Icon) { $lnk.IconLocation = "$Icon,0" }
+    $lnk.WorkingDirectory = $Dest; $lnk.Description = 'Español para Papá - ספרדית לאבא'; $lnk.Save()
+  }
   foreach ($dir in @([Environment]::GetFolderPath('Desktop'), [Environment]::GetFolderPath('Programs'))) {
     if (-not $dir) { continue }
-    foreach ($name in @('ספרדית לאבא.lnk', 'Espanol para Papa.lnk')) {
-      try {
-        $lnk = $Shell.CreateShortcut((Join-Path $dir $name))
-        if ($Chrome) { $lnk.TargetPath = $Chrome; $lnk.Arguments = '"' + $Uri + '"'; $lnk.IconLocation = "$Chrome,0" }
-        else { $lnk.TargetPath = $App }
-        if (Test-Path -LiteralPath $Icon) { $lnk.IconLocation = "$Icon,0" }
-        $lnk.WorkingDirectory = $Dest
-        $lnk.Description = 'Español para Papá - ספרדית לאבא'
-        $lnk.Save()
-        break
-      } catch { Write-Host "Shortcut name '$name' failed, trying another name." }
-    }
+    Remove-Item -LiteralPath (Join-Path $dir 'Espanol para Papa.lnk') -ErrorAction SilentlyContinue
+    try {
+      if ($Chrome) { Make-Link $dir 'ספרדית לאבא.lnk' $Chrome ('--app="' + $Site + '"') }
+      else { Make-Link $dir 'ספרדית לאבא.lnk' 'explorer.exe' ('"' + $Site + '"') }
+    } catch { Write-Host "Shortcut failed in $dir" }
   }
+  try {
+    $prog = [Environment]::GetFolderPath('Programs')
+    if ($Chrome) { Make-Link $prog 'ספרדית לאבא (בלי אינטרנט).lnk' $Chrome ('"' + $Offline + '"') } else { Make-Link $prog 'ספרדית לאבא (בלי אינטרנט).lnk' $App '' }
+  } catch { }
   Write-Host 'Shortcuts created.'
 
   # ---- 4. Windows voices (optional, needs admin approval + internet) ----
@@ -106,83 +105,13 @@ try {
     }
   }
 
-  # ---- 5. natural recorded Spanish (Spain) voice: Piper, open-source text-to-speech that runs offline on this PC ----
-  $AudioDir = Join-Path $Dest 'audio'
-  $List = Join-Path $Root 'app\audio-list.jsonl'
-  $AudioNote = ''
-  if (Test-Path -LiteralPath $List) {
-    $all = [System.IO.File]::ReadAllLines($List, [System.Text.Encoding]::UTF8) | Where-Object { $_.Trim() }
-    New-Item -ItemType Directory -Force -Path $AudioDir | Out-Null
-    $todo = @($all | Where-Object { $_ -match '"output_file":\s*"audio/([0-9a-f]{8})\.wav"' -and -not (Test-Path -LiteralPath (Join-Path $AudioDir ($Matches[1] + '.wav'))) })
-    if ($todo.Count -gt 0) {
-      $first = -not (Test-Path -LiteralPath (Join-Path $Dest 'piper\piper.exe'))
-      $q = if ($first) { "להוסיף לאפליקציה קול ספרדי טבעי מספרד?`n`n• הורדה חד-פעמית של כ-90MB: מנוע הדיבור הפתוח Piper וקול ספרדי (ספרד).`n• אחר כך המחשב מקליט את כל $($todo.Count) הביטויים (בערך 5–15 דקות).`n• מאותו רגע הקול עובד בלי אינטרנט, וכלום לא נשלח לשום מקום.`n`nאפשר לדלג ולהשתמש בקול של Windows." } else { "יש $($todo.Count) ביטויים חדשים בגרסה הזאת. להקליט אותם עכשיו בקול הספרדי הטבעי? (כמה דקות, בלי אינטרנט)" }
-      if ((Msg $q 'YesNo' 'Question') -eq 'Yes') {
-        try {
-          $ProgressPreference = 'SilentlyContinue'
-          [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
-          $Exe = Join-Path $Dest 'piper\piper.exe'
-          if (-not (Test-Path -LiteralPath $Exe)) {
-            Write-Host 'Downloading the Piper speech engine (open source)...'
-            $zip = Join-Path $env:TEMP 'piper_windows_amd64.zip'
-            Invoke-WebRequest -UseBasicParsing -Uri 'https://github.com/rhasspy/piper/releases/download/2023.11.14-2/piper_windows_amd64.zip' -OutFile $zip
-            Expand-Archive -LiteralPath $zip -DestinationPath $Dest -Force
-            Remove-Item -LiteralPath $zip -ErrorAction SilentlyContinue
-          }
-          if (-not (Test-Path -LiteralPath $Exe)) { $f = Get-ChildItem -LiteralPath $Dest -Recurse -Filter 'piper.exe' -ErrorAction SilentlyContinue | Select-Object -First 1; if ($f) { $Exe = $f.FullName } }
-          $VoiceDir = Join-Path $Dest 'piper\voices'
-          New-Item -ItemType Directory -Force -Path $VoiceDir | Out-Null
-          $Model = Join-Path $VoiceDir 'es_ES-davefx-medium.onnx'
-          $Base = 'https://huggingface.co/rhasspy/piper-voices/resolve/v1.0.0/es/es_ES/davefx/medium/es_ES-davefx-medium.onnx'
-          if (-not (Test-Path -LiteralPath $Model)) {
-            Write-Host 'Downloading the Spanish (Spain) voice...'
-            Invoke-WebRequest -UseBasicParsing -Uri ($Base + '.json') -OutFile ($Model + '.json')
-            Invoke-WebRequest -UseBasicParsing -Uri $Base -OutFile ($Model + '.part')
-            Move-Item -LiteralPath ($Model + '.part') -Destination $Model -Force
-          }
-          if (-not (Test-Path -LiteralPath $Exe)) { throw 'piper.exe was not found after download.' }
-          $In = Join-Path $Dest 'audio-todo.jsonl'
-          [System.IO.File]::WriteAllLines($In, [string[]]$todo, (New-Object System.Text.UTF8Encoding $false))
-          Write-Host "Recording $($todo.Count) phrases with the natural Spanish voice. Please wait..."
-          $Log = Join-Path $Dest 'piper-log.txt'
-          $pr = Start-Process -FilePath $Exe -ArgumentList ('--model "' + $Model + '" --json-input --length_scale 1.08 --sentence_silence 0.15') `
-                -WorkingDirectory $Dest -RedirectStandardInput $In -RedirectStandardError $Log -RedirectStandardOutput (Join-Path $Dest 'piper-out.txt') -NoNewWindow -PassThru
-          $total = $all.Count
-          while (-not $pr.HasExited) {
-            $n = @(Get-ChildItem -LiteralPath $AudioDir -Filter *.wav -ErrorAction SilentlyContinue).Count
-            Write-Host ("`r  {0} / {1}" -f $n, $total) -NoNewline
-            Start-Sleep -Seconds 2
-          }
-          Write-Host ''
-          Remove-Item -LiteralPath $In -ErrorAction SilentlyContinue
-          $n = @(Get-ChildItem -LiteralPath $AudioDir -Filter *.wav -ErrorAction SilentlyContinue).Count
-          if ($n -ge [Math]::Floor($total * 0.9)) { $AudioNote = "הקול הספרדי הטבעי מוכן ($n ביטויים)." }
-          else { $AudioNote = "הוקלטו $n מתוך $total ביטויים. אפשר להריץ שוב את INSTALL כדי להשלים. (פרטים: piper-log.txt)" }
-        } catch {
-          $AudioNote = 'הקול הטבעי לא הותקן (' + $_.Exception.Message + '). האפליקציה תשתמש בקול של Windows. אפשר לנסות שוב מאוחר יותר עם INSTALL.'
-        }
-      }
-    } else { $AudioNote = 'הקול הספרדי הטבעי כבר מותקן.' }
-  }
-
-  # ---- 6. open the app on its setup page (and refresh shortcuts if the natural voice was just added) ----
-  if (-not $Uri.Contains('?audio=1') -and @(Get-ChildItem -LiteralPath $AudioDir -Filter *.wav -ErrorAction SilentlyContinue).Count -gt 0) {
-    $Uri = $Uri + '?audio=1'
-    foreach ($dir in @([Environment]::GetFolderPath('Desktop'), [Environment]::GetFolderPath('Programs'))) {
-      foreach ($name in @('ספרדית לאבא.lnk', 'Espanol para Papa.lnk')) {
-        $path = Join-Path $dir $name
-        if ($Chrome -and (Test-Path -LiteralPath $path)) { try { $l = $Shell.CreateShortcut($path); $l.Arguments = '"' + $Uri + '"'; $l.Save() } catch { } }
-      }
-    }
-  }
-  $Open = $Uri + '#/setup'
-  if ($Chrome) { Start-Process -FilePath $Chrome -ArgumentList ('"' + $Open + '"') } else { Start-Process -FilePath $App }
-
-  $done = if ($Updating) { 'העדכון הותקן. ההתקדמות נשמרה.' } else { 'ההתקנה הסתיימה.' }
-  Msg "$done`n`n$VoiceNote`n$AudioNote`n`nהאפליקציה נפתחת עכשיו במסך 'הכנה ראשונה': שם מאשרים מיקרופון ומורידים את חבילת זיהוי הדיבור של כרום.`n`nבפעם הבאה: לחיצה כפולה על 'ספרדית לאבא' בשולחן העבודה." 'OK' 'Information' | Out-Null
+  # ---- 5. open the app ----
+  if ($Chrome) { Start-Process -FilePath $Chrome -ArgumentList ('--app="' + $Site + '"') } else { Start-Process $Site }
+  $done = if ($Updating) { 'העדכון הותקן.' } else { 'ההתקנה הסתיימה.' }
+  Msg "$done`n$VoiceNote`n`nהאפליקציה נפתחת עכשיו בחלון משלה.`nבפעם הראשונה: במסך 'סנכרון' לחץ 'התחבר עם גוגל', עם אותו חשבון גוגל שמחובר בטלפון. מאז ההתקדמות עוברת לבד.`n`nבפעם הבאה: לחיצה כפולה על 'ספרדית לאבא' בשולחן העבודה.`n`nאם למדת בגרסה הקודמת במחשב: פתח מתפריט התחל את 'ספרדית לאבא (בלי אינטרנט)', שמור גיבוי לקובץ (במסך ההתקדמות), ואז באפליקציה החדשה: סנכרון ← קבל ← בחר את הקובץ." 'OK' 'Information' | Out-Null
   exit 0
 }
 catch {
-  Msg ("משהו השתבש בהתקנה:`n" + $_.Exception.Message + "`n`nאפשר גם פשוט לפתוח את הקובץ app\espanol-para-papa.html בכרום.") 'OK' 'Error' | Out-Null
+  Msg ("משהו השתבש בהתקנה:`n" + $_.Exception.Message + "`n`nאפשר גם פשוט לפתוח בכרום את הכתובת: https://alonlav.github.io/espanol-para-papa-web/") 'OK' 'Error' | Out-Null
   exit 1
 }

@@ -348,6 +348,7 @@ public class MainActivity extends Activity implements TextToSpeech.OnInitListene
         @JavascriptInterface public void shareFile(String name, String content) { ui.post(() -> share(name, content)); }
         @JavascriptInterface public void openTtsSettings() { ui.post(MainActivity.this::openTtsSettings); }
         @JavascriptInterface public String gsiAvailable() { return "yes"; }
+        @JavascriptInterface public void openUrl(String url) { ui.post(() -> openExternal(url)); }
         @JavascriptInterface public void googleSignIn(String id, String clientId) { ui.post(() -> signIn(id, clientId)); }
         @JavascriptInterface public void googleSignOut() { ui.post(MainActivity.this::signOut); }
     }
@@ -378,6 +379,16 @@ public class MainActivity extends Activity implements TextToSpeech.OnInitListene
         } catch (Throwable t) {
             js("window.__ab&&window.__ab.gsi(" + q(id) + ",''," + q("error:" + t.getClass().getSimpleName()) + ")");
         }
+    }
+
+    /* only YouTube searches (music suggestions) may be opened, and they open outside the app */
+    private void openExternal(String url) {
+        try {
+            Uri u = Uri.parse(url);
+            String host = u.getHost();
+            if (!"https".equals(u.getScheme()) || host == null || !(host.equals("www.youtube.com") || host.equals("youtube.com"))) return;
+            startActivity(new Intent(Intent.ACTION_VIEW, u));
+        } catch (Exception e) { /* no app to open it */ }
     }
 
     private void signOut() {

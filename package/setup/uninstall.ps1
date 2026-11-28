@@ -5,10 +5,10 @@
 $ErrorActionPreference = 'Continue'
 Add-Type -AssemblyName System.Windows.Forms
 $opts = ([System.Windows.Forms.MessageBoxOptions]::RtlReading -bor [System.Windows.Forms.MessageBoxOptions]::RightAlign)
-$r = [System.Windows.Forms.MessageBox]::Show("להסיר את האפליקציה 'ספרדית לאבא' ואת הקיצורים?`n`nההתקדמות בלימוד שמורה בכרום ולא תימחק. כדאי לשמור גיבוי מתוך האפליקציה לפני כן.", 'ספרדית לאבא', 'YesNo', 'Question', 'Button2', $opts)
+$r = [System.Windows.Forms.MessageBox]::Show("להסיר את האפליקציה 'ספרדית לאבא' ואת הקיצורים?`n`nההתקדמות בלימוד שמורה בכרום (ובחשבון הגוגל אם חיברת) ולא תימחק. כדאי לשמור גיבוי מתוך האפליקציה לפני כן.", 'ספרדית לאבא', 'YesNo', 'Question', 'Button2', $opts)
 if ("$r" -ne 'Yes') { exit 0 }
 foreach ($dir in @([Environment]::GetFolderPath('Desktop'), [Environment]::GetFolderPath('Programs'))) {
-  foreach ($name in @('ספרדית לאבא.lnk', 'Espanol para Papa.lnk')) { Remove-Item -LiteralPath (Join-Path $dir $name) -ErrorAction SilentlyContinue }
+  foreach ($name in @('ספרדית לאבא.lnk', 'Espanol para Papa.lnk', 'ספרדית לאבא (בלי אינטרנט).lnk')) { Remove-Item -LiteralPath (Join-Path $dir $name) -ErrorAction SilentlyContinue }
 }
 $Dest = Join-Path $env:LOCALAPPDATA 'EspanolParaPapa'
 Remove-Item -LiteralPath (Join-Path $Dest 'espanol-para-papa.html') -ErrorAction SilentlyContinue

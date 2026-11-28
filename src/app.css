@@ -211,3 +211,15 @@ a.btn{text-decoration:none}
 .logo{border-radius:22%;box-shadow:0 4px 14px rgba(0,0,0,.18)}
 .stars{color:#e0a100;font-size:1.25rem;letter-spacing:2px}
 button.wd{border:0;cursor:pointer;font:inherit}
+
+.es-line{font-size:1.25rem;font-weight:600;direction:ltr;text-align:left}
+.bub{border-radius:18px;padding:12px 14px;max-width:92%}
+.bub.ai{background:var(--card);border:1px solid var(--line);align-self:flex-start}
+.bub.me{background:var(--brand-soft);align-self:flex-end;text-align:left}
+.chatlog{display:flex;flex-direction:column}
+.coach{background:var(--bg2);border-radius:12px;padding:10px 12px}
+.typing{color:var(--muted)}
+.sm-mic{width:64px;height:64px;font-size:1.6rem}
+.chatin .row .field{flex:1;min-width:0}
+.song .sl{border-radius:12px;padding:10px;cursor:pointer;transition:background .2s}
+.song .sl.now{background:var(--accent-soft);box-shadow:0 0 0 2px var(--accent)}
