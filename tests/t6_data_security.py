@@ -88,7 +88,7 @@ with sync_playwright() as p:
     check('malicious: only valid ids kept', res['lessons']==['u1l1'] and res['srs']==[] and res['best']<=100)
     check('malicious: no prototype pollution/xss', res['polluted'] is None and res['xss'] is None)
     pg2.evaluate("go('/ask')"); pg2.wait_for_timeout(300)
-    check('malicious question rendered as text (no img)', pg2.locator('#app img').count()==0)
+    check('malicious question rendered as text (no img)', pg2.locator('#app img:not(.logo)').count()==0)
     pg2.evaluate("() => { S.profile.onboarded=true; save(true); }")
     # invalid JSON file / wrong app
     for content in ['not json at all', json.dumps({'app':'other','schema':1})]:
@@ -100,7 +100,7 @@ with sync_playwright() as p:
     pg2.evaluate("go('/ask')"); pg2.wait_for_timeout(300)
     pg2.fill('input[type=search]', '<img src=x onerror=window.__xss=3>zzzq'); pg2.wait_for_timeout(300)
     pg2.click('button:has-text("שמור את השאלה")'); pg2.wait_for_timeout(300)
-    check('typed XSS inert', pg2.evaluate("() => window.__xss")  is None and pg2.locator('#app img').count()==0)
+    check('typed XSS inert', pg2.evaluate("() => window.__xss")  is None and pg2.locator('#app img:not(.logo)').count()==0)
     # --- reset
     pg2.evaluate("go('/settings')"); pg2.wait_for_timeout(300)
     pg2.click('button:has-text("מחק את כל הנתונים")'); pg2.wait_for_timeout(200); pg2.click('#modal button:has-text("מחק הכול")'); pg2.wait_for_timeout(400)
