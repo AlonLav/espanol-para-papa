@@ -385,7 +385,9 @@ const accentRow = () => h('div', { class: 'stack' }, h('label', { class: 'lbl', 
 let setupWatch = false;
 async function vSetup() {
   TTS.refresh();
+  const at = location.hash;
   const st = setupStatus(), mic = await micState(), cv = chromeVer();
+  if (location.hash !== at) return; /* the person moved on while we were checking */
   if (!setupWatch) { setupWatch = true; window.addEventListener('focus', () => { if (location.hash === '#/setup') { TTS.refresh(); ASR.check().then(() => { if (location.hash === '#/setup') vSetup(); }); } }); }
   const step = (n, ok, title, body) => h('div', { class: 'card stack setup' + (ok ? ' ok' : '') },
     h('div', { class: 'row' }, h('span', { class: 'check' + (ok ? ' on' : ''), text: ok ? '✓' : String(n) }), h('h3', { class: 'grow', text: title }), ok && h('span', { class: 'tag good', text: 'מוכן' })), ...body);
@@ -553,7 +555,9 @@ function saveMine(es, he, topicTitle) {
 }
 let trQ = '';
 async function vTranslate() {
+  const at = location.hash;
   await Promise.all([MT.check(), HEASR.check()]);
+  if (location.hash !== at) return; /* the person moved on while we were checking */
   const ta = h('textarea', { class: 'field', rows: '3', maxlength: '170', 'aria-label': 'משפט בעברית', placeholder: 'כתוב בעברית מה אתה רוצה לומר. למשל: איפה אפשר לקנות מים?' });
   ta.value = trQ; ta.addEventListener('input', () => { trQ = ta.value; });
   const out = h('div', { class: 'stack' });

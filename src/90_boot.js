@@ -24,6 +24,6 @@ window.addEventListener('unhandledrejection', e => { console.error('app rejectio
   try { localStorage.getItem(KEY); } catch (e) { storageOK = false; showBanner(); }
   ASR.check().catch(() => { ASR.status = 'unsupported'; });
   /* probe for recorded audio only when the installer said it exists (avoids a harmless 'file not found' line otherwise) */
-  if (/[?&]audio=1/.test(location.search) || S.settings.audioSeen) AUDIO.probe().then(ok => { if (ok !== S.settings.audioSeen) { S.settings.audioSeen = ok; save(); } if (ok && ['home', 'setup', 'check', 'settings'].includes((location.hash.split('/')[1] || 'home'))) route(); });
+  if (/[?&]audio=1/.test(location.search) || S.settings.audioSeen) AUDIO.probe().then(ok => { if (ok !== S.settings.audioSeen) { S.settings.audioSeen = ok; save(); } if (ok && !RUN.reject && ['home', 'setup', 'check', 'settings'].includes((location.hash.split('/')[1] || 'home'))) route(); });
   route();
 })();

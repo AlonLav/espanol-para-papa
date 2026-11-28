@@ -16,6 +16,7 @@ import android.speech.tts.UtteranceProgressListener;
 import android.speech.tts.Voice;
 import android.webkit.JavascriptInterface;
 import android.webkit.PermissionRequest;
+import android.webkit.RenderProcessGoneDetail;
 import android.webkit.ValueCallback;
 import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
@@ -61,7 +62,8 @@ public class MainActivity extends Activity implements TextToSpeech.OnInitListene
     private final Handler ui = new Handler(Looper.getMainLooper());
     private WebView web;
     private TextToSpeech tts;
-    private boolean ttsReady = false;
+    private boolean ttsReady = false, ttsInitDone = false;
+    private final ArrayList<Runnable> ttsPending = new ArrayList<>();
     private ValueCallback<Uri[]> fileCallback;
     private Runnable micGranted, micDenied;
     private Translator translator;
@@ -86,6 +88,13 @@ public class MainActivity extends Activity implements TextToSpeech.OnInitListene
             @Override
             public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
                 return assetLoader.shouldInterceptRequest(request.getUrl());
+            }
+
+            @Override
+            public boolean onRenderProcessGone(WebView view, RenderProcessGoneDetail detail) {
+                // the page engine was stopped by Android (low memory): rebuild the screen instead of crashing; progress is saved
+                ui.post(MainActivity.this::recreate);
+                return true;
             }
 
             @Override
@@ -124,8 +133,7 @@ public class MainActivity extends Activity implements TextToSpeech.OnInitListene
         web.addJavascriptInterface(new Bridge(), "AndroidBridge");
         tts = new TextToSpeech(this, this);
         checkTranslationModel();
-        if (savedInstanceState != null) web.restoreState(savedInstanceState);
-        else web.loadUrl(APP_URL);
+        if (savedInstanceState == null || web.restoreState(savedInstanceState) == null) web.loadUrl(APP_URL);
     }
 
     @Override
@@ -138,7 +146,8 @@ public class MainActivity extends Activity implements TextToSpeech.OnInitListene
     @Override
     public void onInit(int status) {
         ttsReady = status == TextToSpeech.SUCCESS;
-        if (!ttsReady) return;
+        ttsInitDone = true;
+        if (!ttsReady) { for (Runnable r : ttsPending) r.run(); ttsPending.clear(); return; }
         tts.setOnUtteranceProgressListener(new UtteranceProgressListener() {
             @Override public void onStart(String id) { }
             @Override public void onDone(String id) { js("window.__ab&&window.__ab.done(" + q(id) + ")"); }
@@ -146,9 +155,13 @@ public class MainActivity extends Activity implements TextToSpeech.OnInitListene
             @Override public void onStop(String id, boolean interrupted) { js("window.__ab&&window.__ab.done(" + q(id) + ")"); }
         });
         js("window.__ab&&window.__ab.voices()");
+        ArrayList<Runnable> p = new ArrayList<>(ttsPending);
+        ttsPending.clear();
+        for (Runnable r : p) r.run();
     }
 
     private void speak(String id, String text, String lang, String rate, String voiceName) {
+        if (!ttsInitDone) { ttsPending.add(() -> speak(id, text, lang, rate, voiceName)); return; }
         if (!ttsReady) { js("window.__ab&&window.__ab.done(" + q(id) + ")"); return; }
         Voice chosen = null;
         try {

@@ -120,7 +120,8 @@ function mergeInto(local, inc) {
   }
   if (inc.updated > local.updated) m.stats.recent = inc.stats.recent.slice();
   for (const id in inc.mine) if (!m.mine[id]) { m.mine[id] = inc.mine[id]; registerMine(id, inc.mine[id]); }
-  for (const c of inc.custom) { const a = m.custom.find(x => x.id === c.id); if (a) a.items = [...new Set([...a.items, ...c.items])].slice(0, 120); else if (m.custom.length < 60) m.custom.push(c); }
+  /* same topic id, or the same title made separately on each device (e.g. 'התרגומים שלי'): join them */
+  for (const c of inc.custom) { const a = m.custom.find(x => x.id === c.id) || m.custom.find(x => x.title === c.title); if (a) a.items = [...new Set([...a.items, ...c.items])].slice(0, 120); else if (m.custom.length < 60) m.custom.push(c); }
   for (const g of ['lessons', 'topics', 'dialogs', 'banks']) for (const id in inc.progress[g]) {
     const a = m.progress[g][id], b = inc.progress[g][id];
     m.progress[g][id] = a ? Object.assign({}, a, { done: a.done || b.done, best: Math.max(a.best, b.best), tries: Math.max(a.tries, b.tries), last: Math.max(a.last, b.last), core: a.core || b.core, extra: a.extra || b.extra, explain: Math.max(a.explain, b.explain), simplify: Math.max(a.simplify, b.simplify), known: a.known || b.known }) : b;
@@ -128,7 +129,15 @@ function mergeInto(local, inc) {
   for (const id in inc.srs) { const a = m.srs[id], b = inc.srs[id]; if (!a || b.t > a.t) m.srs[id] = b; }
   for (const k in inc.stats.days) { const a = m.stats.days[k], b = inc.stats.days[k]; m.stats.days[k] = a ? { n: Math.max(a.n, b.n), ok: Math.max(a.ok, b.ok) } : b; }
   m.stats.total = { n: Math.max(m.stats.total.n, inc.stats.total.n), ok: Math.max(m.stats.total.ok, inc.stats.total.ok) };
-  const hid = new Set(m.hw.map(w => w.id)); inc.hw.forEach(w => { if (!hid.has(w.id)) m.hw.push(w); });
+  /* homework: one card per lesson; keep the version with more tasks done */
+  const hid = new Set(m.hw.map(w => w.id));
+  inc.hw.forEach(w => {
+    if (hid.has(w.id)) { const a = m.hw.find(x => x.id === w.id); w.tasks.forEach((t, i) => { if (t.done && a.tasks[i]) a.tasks[i].done = true; }); a.done = a.tasks.every(t => t.done); return; }
+    const twin = m.hw.find(x => x.lesson === w.lesson && !x.done);
+    const doneN = x => x.tasks.filter(t => t.done).length;
+    if (twin && !w.done) { if (doneN(w) > doneN(twin)) m.hw[m.hw.indexOf(twin)] = w; return; }
+    m.hw.push(w);
+  });
   const qs = new Set(m.questions.map(q => q.q)); inc.questions.forEach(q => { if (!qs.has(q.q)) m.questions.push(q); });
   m.lastBackup = Math.max(local.lastBackup, inc.lastBackup);
   return m;
