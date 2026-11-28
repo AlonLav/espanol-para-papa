@@ -109,6 +109,7 @@ def audio_texts(data):
 def main():
     data = build_data()
     al = audio_texts(data)
+    os.makedirs(os.path.join(ROOT, 'dist'), exist_ok=True)
     with open(os.path.join(ROOT, 'dist', 'audio-list.jsonl'), 'w', encoding='utf-8') as fh:
         for o in al: fh.write(json.dumps(o, ensure_ascii=False) + '\n')
     print('audio list:', len(al), 'lines')
