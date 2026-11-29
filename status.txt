@@ -1,0 +1,7 @@
+success run=13 ref=main sha=ee3f1390a1bfa5679ef81f15e8dec18c3722d122
+total 31664
+drwxr-xr-x  2 runner runner     4096 Nov 29 11:07 .
+drwxr-xr-x 15 runner runner     4096 Nov 29 11:06 ..
+-rw-r--r--  1 runner runner 32064171 Nov 29 11:07 EspanolParaPapa-Android.apk
+-rw-r--r--  1 runner runner   342679 Nov 29 11:06 EspanolParaPapa-Windows.zip
+-rw-r--r--  1 runner runner     2784 Nov 29 11:07 build.log
