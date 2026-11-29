@@ -1,9 +1,9 @@
 /* ===== router & boot ===== */
-const ROUTES = { home: vHome, lessons: vLessons, lesson: vLesson, practice: vPractice, topics: vTopics, topic: vTopic, driver: vDriver, dialogs: vDialogs, guide: vGuide, ask: vAsk, homework: vHomework, progress: vProgress, settings: vSettings, more: vMore, words: vWords, bank: vBank, mine: vMine, minet: vMineTopic, mineedit: vMineEdit, audio: vAudio, check: vCheck, setup: vSetup, translate: vTranslate, numbers: vNumbers, sync: vSync, aitopic: vAiTopic, chat: vChat, music: vMusic, welcome: () => { OB.step = 0; vOnboard(); } };
+const ROUTES = { home: vHome, lessons: vLessons, lesson: vLesson, practice: vPractice, topics: vTopics, topic: vTopic, driver: vDriver, dialogs: vDialogs, guide: vGuide, ask: vAsk, homework: vHomework, progress: vProgress, settings: vSettings, more: vMore, words: vWords, bank: vBank, mine: vMine, minet: vMineTopic, mineedit: vMineEdit, audio: vAudio, check: vCheck, setup: vSetup, translate: vTranslate, numbers: vNumbers, sync: vSync, aitopic: vAiTopic, chat: vChat, music: vMusic, interp: vInterp, live: vLive, welcome: () => { OB.step = 0; vOnboard(); } };
 const NAV = [['home', '🏠', 'בית'], ['lessons', '📚', 'שיעורים'], ['practice', '🎯', 'תרגול'], ['topics', '📍', 'נושאים'], ['more', '☰', 'עוד']];
 function drawNav(cur) {
   const nav = $('#nav'); nav.hidden = false;
-  const active = { home: 'home', lessons: 'lessons', lesson: 'lessons', practice: 'practice', dialogs: 'practice', chat: 'practice', music: 'practice', topics: 'topics', topic: 'topics', words: 'lessons', bank: 'lessons', audio: 'practice' }[cur] || 'more';
+  const active = { home: 'home', lessons: 'lessons', lesson: 'lessons', practice: 'practice', dialogs: 'practice', chat: 'practice', music: 'practice', interp: 'more', live: 'more', topics: 'topics', topic: 'topics', words: 'lessons', bank: 'lessons', audio: 'practice' }[cur] || 'more';
   nav.replaceChildren(...NAV.map(([k, ic, lb]) => h('button', { class: 'nav-item', 'aria-current': k === active ? 'page' : null, onclick: () => go('/' + k) }, h('span', { class: 'ic', text: ic }), h('span', { text: lb }))));
 }
 function route() {

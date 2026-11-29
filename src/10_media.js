@@ -68,7 +68,7 @@ const TTS = {
     const u = this.usable(); if (!u.length) return null;
     return u.find(v => v.voiceURI === S.settings.voiceURI) || this.ranked()[0];
   },
-  he() { const u = this.heVoices.filter(v => S.settings.online || v.localService); return u[0] || null; },
+  he(any) { const u = this.heVoices.filter(v => any || S.settings.online || v.localService); return u.find(v => v.localService) || u[0] || null; },
   hasOnlineOnly() { return this.voices.length > 0 && !this.usable().length; },
   /* split long text into short sentence chunks: Chrome cuts utterances that run longer than ~14 seconds */
   chunks(text) {
@@ -96,7 +96,7 @@ const TTS = {
       if (my !== this.seq) return;
     }
     if (!this.supported) { toast('הדפדפן לא תומך בהקראה.'); return; }
-    const v = opt.he ? this.he() : this.best();
+    const v = opt.he ? this.he(opt.anyVoice) : this.best();
     if (!v) {
       if (opt.he) return;
       toast(this.hasOnlineOnly() ? 'יש רק קול אונליין. אפשר להפעיל אותו בהגדרות (הטקסט נשלח לגוגל), או להתקין קול ספרדי מקומי.' : 'לא נמצא קול ספרדי מקומי. ראה "בדיקת קול ומיקרופון" להוראות התקנה.', 5200);

@@ -223,3 +223,17 @@ button.wd{border:0;cursor:pointer;font:inherit}
 .chatin .row .field{flex:1;min-width:0}
 .song .sl{border-radius:12px;padding:10px;cursor:pointer;transition:background .2s}
 .song .sl.now{background:var(--accent-soft);box-shadow:0 0 0 2px var(--accent)}
+.interp-mic{min-height:88px;font-size:1.3rem}
+.interp-mic.live{background:var(--accent);animation:pulse 1.2s infinite}
+.interp-res{text-align:center}
+.modal-full{position:fixed;inset:0;z-index:60;background:var(--bg);display:flex;align-items:center;justify-content:center;padding:24px}
+.guest-es{font-size:clamp(2rem,9vw,3.6rem);font-weight:700;line-height:1.25;color:var(--ink);text-align:center}
+.rowc{justify-content:center}
+.interp-res .big-es,.interp-res .tr{text-align:center;justify-content:center}
+.live-btns{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.live-btns .btn{min-height:96px;display:flex;flex-direction:column;gap:4px;align-items:center;justify-content:center}
+.live-btns small{font-weight:400;opacity:.85}
+.live-guest{background:var(--accent)}
+.live-st{text-align:center;font-weight:700;font-size:1.15rem;padding:10px;border-radius:12px;background:var(--brand-soft)}
+.live-st.guest{background:var(--accent-soft);font-size:1.4rem}
+.live-out{display:flex;align-items:center;gap:8px;justify-content:space-between;border-top:1px dashed var(--line);padding-top:6px}

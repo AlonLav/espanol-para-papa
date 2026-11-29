@@ -3,6 +3,8 @@ async function playSeq(arr, slow) { for (const t of arr) { await TTS.speak(t, { 
 function vMore() {
   const hwOpen = S.hw.filter(w => !w.done).length;
   mount(topbar('עוד', false), h('div', { class: 'grid g2' },
+    tile('🗣️', 'מתורגמן', 'שיחה חיה בשתי השפות', () => go('/live')),
+    tile('🔁', 'תרגום עברית ספרדית', 'מדברים בעברית, הטלפון אומר בספרדית', () => go('/interp')),
     tile('🚕', 'מצב נהג', 'ביטויים מהירים', () => go('/driver')), tile('💬', 'שיחות', 'תרגול עם אורחים', () => go('/dialogs')),
     tile('🧭', 'מדריך קשיים וניבים', 'מה קשה ואיך מתגברים', () => go('/guide')), tile('🔎', 'שאל או חפש', 'מילים, ביטויים, שאלות', () => go('/ask')),
     tile('📝', 'שיעורי בית', hwOpen ? hwOpen + ' פתוחים' : 'הכול מסודר', () => go('/homework'), false, dueBadge(hwOpen)),

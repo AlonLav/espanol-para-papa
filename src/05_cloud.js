@@ -249,5 +249,31 @@ const AI = (() => {
     if (r.better_es && !validPhrase(r.better_es, 'א')) r.better_es = '';
     return r;
   }
-  return { buildTopic, chatTurn, online: () => typeof fetch === 'function' && navigator.onLine !== false };
+  /* Hebrew -> Spanish interpreter for talking to guests: natural, polite, with a back-translation to check the meaning */
+  const TR_SCHEMA = { type: 'OBJECT', properties: { es: { type: 'STRING' }, back_he: { type: 'STRING' }, note_he: { type: 'STRING' } }, required: ['es', 'back_he'] };
+  async function translateHe(he) {
+    const req = { systemInstruction: { parts: [{ text: ['You translate for an Israeli taxi driver and tour guide speaking to Spanish-speaking tourists.',
+      'Translate the Hebrew text into natural, polite, neutral Spanish understood in Spain and Latin America. Address the listener with usted (or ustedes if he speaks to a group). The speaker is male.',
+      'Keep the meaning and tone; keep it short and easy to say. Keep names of places in their usual Spanish form (Jerusalén, Belén, Nazaret, el Muro Occidental, el Mar Muerto).',
+      'back_he: translate your Spanish back into Hebrew, so he can check the meaning.',
+      'note_he: optional, one short Hebrew tip only if something important changed (e.g. a word with no direct equivalent); otherwise empty.',
+      'If the text is not Hebrew, still translate it to Spanish. Do not add anything that was not said. Do not use the characters < > | .'].join('\n') }] },
+      contents: [{ role: 'user', parts: [{ text: he }] }], generationConfig: { responseMimeType: 'application/json', responseSchema: TR_SCHEMA, temperature: 0.2 } };
+    const out = await generate('', req, ['gemini-flash-lite-latest', 'gemini-flash-latest', 'gemini-2.5-flash-lite', 'gemini-2.5-flash']);
+    const t = (x, n) => cleanTxt(typeof x === 'string' ? x : '', n).replace(/[|<>]/g, '');
+    const r = { es: t(out.es, 300), back: t(out.back_he, 300), note: t(out.note_he, 200) };
+    if (!r.es) throw new Error('empty');
+    return r;
+  }
+  /* Spanish -> Hebrew, for what the guest says */
+  const TRE_SCHEMA = { type: 'OBJECT', properties: { he: { type: 'STRING' } }, required: ['he'] };
+  async function translateEs(es) {
+    const req = { systemInstruction: { parts: [{ text: 'Translate what a Spanish-speaking tourist said to his Israeli taxi driver / tour guide into natural modern Hebrew. The text comes from speech recognition: fix obvious recognition errors silently. Keep it short and faithful; do not add anything. Return only the Hebrew in field he. Do not use the characters < > | .' }] },
+      contents: [{ role: 'user', parts: [{ text: es }] }], generationConfig: { responseMimeType: 'application/json', responseSchema: TRE_SCHEMA, temperature: 0.2 } };
+    const out = await generate('', req, ['gemini-flash-lite-latest', 'gemini-flash-latest', 'gemini-2.5-flash-lite']);
+    const he = cleanTxt(typeof out.he === 'string' ? out.he : '', 400).replace(/[|<>]/g, '');
+    if (!he) throw new Error('empty');
+    return he;
+  }
+  return { buildTopic, chatTurn, translateHe, translateEs, online: () => typeof fetch === 'function' && navigator.onLine !== false };
 })();
