@@ -233,7 +233,11 @@ public class MainActivity extends Activity implements TextToSpeech.OnInitListene
         i.putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM);
         i.putExtra(RecognizerIntent.EXTRA_LANGUAGE, lang == null || lang.isEmpty() ? "es-ES" : lang);
         i.putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 3);
-        i.putExtra(RecognizerIntent.EXTRA_PREFER_OFFLINE, true);
+        String l = lang == null || lang.isEmpty() ? "es-ES" : lang;
+        i.putExtra(RecognizerIntent.EXTRA_LANGUAGE_PREFERENCE, l);
+        // Do not force offline: when the phone has no offline pack for a language (often Hebrew), Google's dialog fails with
+        // "voice search not available". Google still uses the offline pack by itself when it is installed and there is no network.
+        i.putExtra(RecognizerIntent.EXTRA_PREFER_OFFLINE, false);
         i.putExtra(RecognizerIntent.EXTRA_PROMPT, lang != null && lang.startsWith("he") ? "דבר בעברית" : "Habla ahora · דבר עכשיו");
         return i;
     }

@@ -196,7 +196,7 @@ async function vLive() {
     if (!said) {
       LIVE.on = false; LIVE.who = ''; LIVE.misses++;
       if (LIVE.auto && LIVE.misses < 2) { draw(); return turn(who); }
-      LIVE.auto = false; draw(); toast('לא שמעתי. לחץ על הכפתור ודבר שוב.'); return;
+      LIVE.auto = false; draw(); toast(PLATFORM.android ? 'לא שמעתי. לחץ ודבר שוב. אם מופיע "החיפוש הקולי לא זמין": בדוק שיש אינטרנט, או הורד עברית וספרדית בהגדרות של אפליקציית Google ← קול ← זיהוי דיבור אופליין.' : 'לא שמעתי. לחץ על הכפתור ודבר שוב.', 7000); return;
     }
     LIVE.misses = 0; LIVE.who = 'tr';
     const m = { who, said, out: '', t: Date.now() }; LIVE.log.push(m); draw();
